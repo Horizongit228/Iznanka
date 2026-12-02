@@ -214,5 +214,86 @@
     "h": 1,
     "d": 1,
     "kind": "skin"
+  },
+  {
+    "name": "crown",
+    "u": 86,
+    "v": 0,
+    "w": 4,
+    "h": 2,
+    "d": 4,
+    "kind": "skin"
+  },
+  {
+    "name": "face_ridge",
+    "u": 102,
+    "v": 0,
+    "w": 2,
+    "h": 5,
+    "d": 1,
+    "kind": "ridge"
+  },
+  {
+    "name": "shoulder",
+    "u": 84,
+    "v": 20,
+    "w": 5,
+    "h": 4,
+    "d": 5,
+    "kind": "muscle"
+  },
+  {
+    "name": "thorn_base",
+    "u": 104,
+    "v": 20,
+    "w": 2,
+    "h": 5,
+    "d": 2,
+    "kind": "ridge"
+  },
+  {
+    "name": "thorn_tip",
+    "u": 112,
+    "v": 20,
+    "w": 1,
+    "h": 3,
+    "d": 1,
+    "kind": "claw"
+  },
+  {
+    "name": "long_tendril",
+    "u": 40,
+    "v": 86,
+    "w": 2,
+    "h": 15,
+    "d": 2,
+    "kind": "vine"
+  },
+  {
+    "name": "tendril_tip",
+    "u": 50,
+    "v": 86,
+    "w": 1,
+    "h": 12,
+    "d": 1,
+    "kind": "ridge"
+  },
+  {
+    "name": "tendon",
+    "u": 58,
+    "v": 86,
+    "w": 1,
+    "h": 8,
+    "d": 1,
+    "kind": "ridge"
+  },
+  {
+    "name": "eye",
+    "u": 64,
+    "v": 86,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "kind": "eye"
   }
 ]
