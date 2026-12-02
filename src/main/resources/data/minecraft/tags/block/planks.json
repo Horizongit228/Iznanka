@@ -1,6 +1,13 @@
 {
   "replace": false,
   "values": [
-    "iznanka:rotten_planks"
+    "iznanka:rotten_planks",
+    "iznanka:rotten_spruce_planks",
+    "iznanka:rotten_birch_planks",
+    "iznanka:rotten_jungle_planks",
+    "iznanka:rotten_acacia_planks",
+    "iznanka:rotten_dark_oak_planks",
+    "iznanka:rotten_mangrove_planks",
+    "iznanka:rotten_cherry_planks"
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "iznanka:block/withered_large_fern"
+    },
+    "half=upper": {
+      "model": "iznanka:block/withered_large_fern_top"
+    }
+  }
+}

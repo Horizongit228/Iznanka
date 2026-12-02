@@ -2,6 +2,20 @@
   "replace": false,
   "values": [
     "iznanka:dead_log",
-    "iznanka:rotten_planks"
+    "iznanka:rotten_planks",
+    "iznanka:rotten_spruce_planks",
+    "iznanka:dead_spruce_log",
+    "iznanka:rotten_birch_planks",
+    "iznanka:dead_birch_log",
+    "iznanka:rotten_jungle_planks",
+    "iznanka:dead_jungle_log",
+    "iznanka:rotten_acacia_planks",
+    "iznanka:dead_acacia_log",
+    "iznanka:rotten_dark_oak_planks",
+    "iznanka:dead_dark_oak_log",
+    "iznanka:rotten_mangrove_planks",
+    "iznanka:dead_mangrove_log",
+    "iznanka:rotten_cherry_planks",
+    "iznanka:dead_cherry_log"
   ]
 }

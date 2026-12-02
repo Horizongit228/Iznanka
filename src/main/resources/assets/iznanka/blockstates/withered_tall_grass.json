@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "iznanka:block/withered_tall_grass"
+    },
+    "half=upper": {
+      "model": "iznanka:block/withered_tall_grass_top"
+    }
+  }
+}

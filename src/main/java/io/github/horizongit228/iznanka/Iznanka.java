@@ -4,7 +4,8 @@ import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerChunkEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.state.property.Property;
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.minecraft.block.*;
@@ -75,6 +76,56 @@ public final class Iznanka implements ModInitializer {
     public static final Block LIVING_TENDRIL_BLOCK = register("living_tendril_block", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
     public static final Block RED_ICHOR_BLOCK = register("red_ichor_block", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
     public static final Block HIVE_SHELL = register("hive_shell", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
+    public static final Block WITHERED_GRASS = register("withered_grass", new WitheredPlantBlock(AbstractBlock.Settings.copy(Blocks.SHORT_GRASS)));
+    public static final Block WITHERED_FERN = register("withered_fern", new WitheredPlantBlock(AbstractBlock.Settings.copy(Blocks.SHORT_GRASS)));
+    public static final Block INFECTED_DEAD_BUSH = register("infected_dead_bush", new WitheredPlantBlock(AbstractBlock.Settings.copy(Blocks.SHORT_GRASS)));
+    public static final Block WITHERED_TALL_GRASS = register("withered_tall_grass", new WitheredTallPlantBlock(AbstractBlock.Settings.copy(Blocks.TALL_GRASS)));
+    public static final Block WITHERED_LARGE_FERN = register("withered_large_fern", new WitheredTallPlantBlock(AbstractBlock.Settings.copy(Blocks.LARGE_FERN)));
+    public static final Block DEAD_SPRUCE_LEAVES = register("dead_spruce_leaves", new LeavesBlock(AbstractBlock.Settings.copy(Blocks.SPRUCE_LEAVES)));
+    public static final Block ROTTEN_SPRUCE_PLANKS = register("rotten_spruce_planks", new Block(AbstractBlock.Settings.copy(Blocks.SPRUCE_PLANKS)));
+    public static final Block DEAD_SPRUCE_LOG = register("dead_spruce_log", new PillarBlock(AbstractBlock.Settings.copy(Blocks.SPRUCE_LOG)));
+    public static final Block DEAD_BIRCH_LEAVES = register("dead_birch_leaves", new LeavesBlock(AbstractBlock.Settings.copy(Blocks.BIRCH_LEAVES)));
+    public static final Block ROTTEN_BIRCH_PLANKS = register("rotten_birch_planks", new Block(AbstractBlock.Settings.copy(Blocks.BIRCH_PLANKS)));
+    public static final Block DEAD_BIRCH_LOG = register("dead_birch_log", new PillarBlock(AbstractBlock.Settings.copy(Blocks.BIRCH_LOG)));
+    public static final Block DEAD_JUNGLE_LEAVES = register("dead_jungle_leaves", new LeavesBlock(AbstractBlock.Settings.copy(Blocks.JUNGLE_LEAVES)));
+    public static final Block ROTTEN_JUNGLE_PLANKS = register("rotten_jungle_planks", new Block(AbstractBlock.Settings.copy(Blocks.JUNGLE_PLANKS)));
+    public static final Block DEAD_JUNGLE_LOG = register("dead_jungle_log", new PillarBlock(AbstractBlock.Settings.copy(Blocks.JUNGLE_LOG)));
+    public static final Block DEAD_ACACIA_LEAVES = register("dead_acacia_leaves", new LeavesBlock(AbstractBlock.Settings.copy(Blocks.ACACIA_LEAVES)));
+    public static final Block ROTTEN_ACACIA_PLANKS = register("rotten_acacia_planks", new Block(AbstractBlock.Settings.copy(Blocks.ACACIA_PLANKS)));
+    public static final Block DEAD_ACACIA_LOG = register("dead_acacia_log", new PillarBlock(AbstractBlock.Settings.copy(Blocks.ACACIA_LOG)));
+    public static final Block DEAD_DARK_OAK_LEAVES = register("dead_dark_oak_leaves", new LeavesBlock(AbstractBlock.Settings.copy(Blocks.DARK_OAK_LEAVES)));
+    public static final Block ROTTEN_DARK_OAK_PLANKS = register("rotten_dark_oak_planks", new Block(AbstractBlock.Settings.copy(Blocks.DARK_OAK_PLANKS)));
+    public static final Block DEAD_DARK_OAK_LOG = register("dead_dark_oak_log", new PillarBlock(AbstractBlock.Settings.copy(Blocks.DARK_OAK_LOG)));
+    public static final Block DEAD_MANGROVE_LEAVES = register("dead_mangrove_leaves", new LeavesBlock(AbstractBlock.Settings.copy(Blocks.MANGROVE_LEAVES)));
+    public static final Block ROTTEN_MANGROVE_PLANKS = register("rotten_mangrove_planks", new Block(AbstractBlock.Settings.copy(Blocks.MANGROVE_PLANKS)));
+    public static final Block DEAD_MANGROVE_LOG = register("dead_mangrove_log", new PillarBlock(AbstractBlock.Settings.copy(Blocks.MANGROVE_LOG)));
+    public static final Block DEAD_CHERRY_LEAVES = register("dead_cherry_leaves", new LeavesBlock(AbstractBlock.Settings.copy(Blocks.CHERRY_LEAVES)));
+    public static final Block ROTTEN_CHERRY_PLANKS = register("rotten_cherry_planks", new Block(AbstractBlock.Settings.copy(Blocks.CHERRY_PLANKS)));
+    public static final Block DEAD_CHERRY_LOG = register("dead_cherry_log", new PillarBlock(AbstractBlock.Settings.copy(Blocks.CHERRY_LOG)));
+    public static final Block INFECTED_POLISHED_GRANITE = register("infected_polished_granite", new Block(AbstractBlock.Settings.copy(Blocks.POLISHED_GRANITE)));
+    public static final Block INFECTED_POLISHED_DIORITE = register("infected_polished_diorite", new Block(AbstractBlock.Settings.copy(Blocks.POLISHED_DIORITE)));
+    public static final Block INFECTED_POLISHED_ANDESITE = register("infected_polished_andesite", new Block(AbstractBlock.Settings.copy(Blocks.POLISHED_ANDESITE)));
+    public static final Block INFECTED_SMOOTH_STONE = register("infected_smooth_stone", new Block(AbstractBlock.Settings.copy(Blocks.SMOOTH_STONE)));
+    public static final Block INFECTED_CHISELED_STONE_BRICKS = register("infected_chiseled_stone_bricks", new Block(AbstractBlock.Settings.copy(Blocks.CHISELED_STONE_BRICKS)));
+    public static final Block INFECTED_COBBLED_DEEPSLATE = register("infected_cobbled_deepslate", new Block(AbstractBlock.Settings.copy(Blocks.COBBLED_DEEPSLATE)));
+    public static final Block INFECTED_POLISHED_DEEPSLATE = register("infected_polished_deepslate", new Block(AbstractBlock.Settings.copy(Blocks.POLISHED_DEEPSLATE)));
+    public static final Block INFECTED_DEEPSLATE_BRICKS = register("infected_deepslate_bricks", new Block(AbstractBlock.Settings.copy(Blocks.DEEPSLATE_BRICKS)));
+    public static final Block INFECTED_CRACKED_DEEPSLATE_BRICKS = register("infected_cracked_deepslate_bricks", new Block(AbstractBlock.Settings.copy(Blocks.CRACKED_DEEPSLATE_BRICKS)));
+    public static final Block INFECTED_DEEPSLATE_TILES = register("infected_deepslate_tiles", new Block(AbstractBlock.Settings.copy(Blocks.DEEPSLATE_TILES)));
+    public static final Block INFECTED_CRACKED_DEEPSLATE_TILES = register("infected_cracked_deepslate_tiles", new Block(AbstractBlock.Settings.copy(Blocks.CRACKED_DEEPSLATE_TILES)));
+    public static final Block INFECTED_CHISELED_DEEPSLATE = register("infected_chiseled_deepslate", new Block(AbstractBlock.Settings.copy(Blocks.CHISELED_DEEPSLATE)));
+    public static final Block INFECTED_POLISHED_TUFF = register("infected_polished_tuff", new Block(AbstractBlock.Settings.copy(Blocks.POLISHED_TUFF)));
+    public static final Block INFECTED_TUFF_BRICKS = register("infected_tuff_bricks", new Block(AbstractBlock.Settings.copy(Blocks.TUFF_BRICKS)));
+    public static final Block INFECTED_CHISELED_TUFF = register("infected_chiseled_tuff", new Block(AbstractBlock.Settings.copy(Blocks.CHISELED_TUFF)));
+    public static final Block INFECTED_CHISELED_TUFF_BRICKS = register("infected_chiseled_tuff_bricks", new Block(AbstractBlock.Settings.copy(Blocks.CHISELED_TUFF_BRICKS)));
+    public static final Block INFECTED_MUD_BRICKS = register("infected_mud_bricks", new Block(AbstractBlock.Settings.copy(Blocks.MUD_BRICKS)));
+    public static final Block INFECTED_PACKED_MUD = register("infected_packed_mud", new Block(AbstractBlock.Settings.copy(Blocks.PACKED_MUD)));
+    public static final Block INFECTED_CUT_SANDSTONE = register("infected_cut_sandstone", new Block(AbstractBlock.Settings.copy(Blocks.CUT_SANDSTONE)));
+    public static final Block INFECTED_CHISELED_SANDSTONE = register("infected_chiseled_sandstone", new Block(AbstractBlock.Settings.copy(Blocks.CHISELED_SANDSTONE)));
+    public static final Block INFECTED_CUT_RED_SANDSTONE = register("infected_cut_red_sandstone", new Block(AbstractBlock.Settings.copy(Blocks.CUT_RED_SANDSTONE)));
+    public static final Block INFECTED_CHISELED_RED_SANDSTONE = register("infected_chiseled_red_sandstone", new Block(AbstractBlock.Settings.copy(Blocks.CHISELED_RED_SANDSTONE)));
+    public static final Block INFECTED_OBSIDIAN = register("infected_obsidian", new Block(AbstractBlock.Settings.copy(Blocks.OBSIDIAN)));
+    public static final Block INFECTED_BLACKSTONE = register("infected_blackstone", new Block(AbstractBlock.Settings.copy(Blocks.BLACKSTONE)));
     public static final Item RIFT_KEY = Registry.register(Registries.ITEM, id("rift_key"),
             new Item(new Item.Settings().maxCount(1)));
     public static final EntityType<VecnaEntity> VECNA = Registry.register(Registries.ENTITY_TYPE, id("vecna"),
@@ -130,10 +181,66 @@ public final class Iznanka implements ModInitializer {
         CORRUPTION.put(Blocks.TERRACOTTA, DECAYED_TERRACOTTA);
         CORRUPTION.put(Blocks.MOSS_BLOCK, DEAD_MOSS);
 
+        CORRUPTION.put(Blocks.SHORT_GRASS, WITHERED_GRASS);
+        CORRUPTION.put(Blocks.FERN, WITHERED_FERN);
+        CORRUPTION.put(Blocks.DEAD_BUSH, INFECTED_DEAD_BUSH);
+        CORRUPTION.put(Blocks.TALL_GRASS, WITHERED_TALL_GRASS);
+        CORRUPTION.put(Blocks.LARGE_FERN, WITHERED_LARGE_FERN);
+        CORRUPTION.put(Blocks.SPRUCE_LEAVES, DEAD_SPRUCE_LEAVES);
+        CORRUPTION.put(Blocks.SPRUCE_PLANKS, ROTTEN_SPRUCE_PLANKS);
+        CORRUPTION.put(Blocks.SPRUCE_LOG, DEAD_SPRUCE_LOG);
+        CORRUPTION.put(Blocks.BIRCH_LEAVES, DEAD_BIRCH_LEAVES);
+        CORRUPTION.put(Blocks.BIRCH_PLANKS, ROTTEN_BIRCH_PLANKS);
+        CORRUPTION.put(Blocks.BIRCH_LOG, DEAD_BIRCH_LOG);
+        CORRUPTION.put(Blocks.JUNGLE_LEAVES, DEAD_JUNGLE_LEAVES);
+        CORRUPTION.put(Blocks.JUNGLE_PLANKS, ROTTEN_JUNGLE_PLANKS);
+        CORRUPTION.put(Blocks.JUNGLE_LOG, DEAD_JUNGLE_LOG);
+        CORRUPTION.put(Blocks.ACACIA_LEAVES, DEAD_ACACIA_LEAVES);
+        CORRUPTION.put(Blocks.ACACIA_PLANKS, ROTTEN_ACACIA_PLANKS);
+        CORRUPTION.put(Blocks.ACACIA_LOG, DEAD_ACACIA_LOG);
+        CORRUPTION.put(Blocks.DARK_OAK_LEAVES, DEAD_DARK_OAK_LEAVES);
+        CORRUPTION.put(Blocks.DARK_OAK_PLANKS, ROTTEN_DARK_OAK_PLANKS);
+        CORRUPTION.put(Blocks.DARK_OAK_LOG, DEAD_DARK_OAK_LOG);
+        CORRUPTION.put(Blocks.MANGROVE_LEAVES, DEAD_MANGROVE_LEAVES);
+        CORRUPTION.put(Blocks.MANGROVE_PLANKS, ROTTEN_MANGROVE_PLANKS);
+        CORRUPTION.put(Blocks.MANGROVE_LOG, DEAD_MANGROVE_LOG);
+        CORRUPTION.put(Blocks.CHERRY_LEAVES, DEAD_CHERRY_LEAVES);
+        CORRUPTION.put(Blocks.CHERRY_PLANKS, ROTTEN_CHERRY_PLANKS);
+        CORRUPTION.put(Blocks.CHERRY_LOG, DEAD_CHERRY_LOG);
+        CORRUPTION.put(Blocks.POLISHED_GRANITE, INFECTED_POLISHED_GRANITE);
+        CORRUPTION.put(Blocks.POLISHED_DIORITE, INFECTED_POLISHED_DIORITE);
+        CORRUPTION.put(Blocks.POLISHED_ANDESITE, INFECTED_POLISHED_ANDESITE);
+        CORRUPTION.put(Blocks.SMOOTH_STONE, INFECTED_SMOOTH_STONE);
+        CORRUPTION.put(Blocks.CHISELED_STONE_BRICKS, INFECTED_CHISELED_STONE_BRICKS);
+        CORRUPTION.put(Blocks.COBBLED_DEEPSLATE, INFECTED_COBBLED_DEEPSLATE);
+        CORRUPTION.put(Blocks.POLISHED_DEEPSLATE, INFECTED_POLISHED_DEEPSLATE);
+        CORRUPTION.put(Blocks.DEEPSLATE_BRICKS, INFECTED_DEEPSLATE_BRICKS);
+        CORRUPTION.put(Blocks.CRACKED_DEEPSLATE_BRICKS, INFECTED_CRACKED_DEEPSLATE_BRICKS);
+        CORRUPTION.put(Blocks.DEEPSLATE_TILES, INFECTED_DEEPSLATE_TILES);
+        CORRUPTION.put(Blocks.CRACKED_DEEPSLATE_TILES, INFECTED_CRACKED_DEEPSLATE_TILES);
+        CORRUPTION.put(Blocks.CHISELED_DEEPSLATE, INFECTED_CHISELED_DEEPSLATE);
+        CORRUPTION.put(Blocks.POLISHED_TUFF, INFECTED_POLISHED_TUFF);
+        CORRUPTION.put(Blocks.TUFF_BRICKS, INFECTED_TUFF_BRICKS);
+        CORRUPTION.put(Blocks.CHISELED_TUFF, INFECTED_CHISELED_TUFF);
+        CORRUPTION.put(Blocks.CHISELED_TUFF_BRICKS, INFECTED_CHISELED_TUFF_BRICKS);
+        CORRUPTION.put(Blocks.MUD_BRICKS, INFECTED_MUD_BRICKS);
+        CORRUPTION.put(Blocks.PACKED_MUD, INFECTED_PACKED_MUD);
+        CORRUPTION.put(Blocks.CUT_SANDSTONE, INFECTED_CUT_SANDSTONE);
+        CORRUPTION.put(Blocks.CHISELED_SANDSTONE, INFECTED_CHISELED_SANDSTONE);
+        CORRUPTION.put(Blocks.CUT_RED_SANDSTONE, INFECTED_CUT_RED_SANDSTONE);
+        CORRUPTION.put(Blocks.CHISELED_RED_SANDSTONE, INFECTED_CHISELED_RED_SANDSTONE);
+        CORRUPTION.put(Blocks.OBSIDIAN, INFECTED_OBSIDIAN);
+        CORRUPTION.put(Blocks.BLACKSTONE, INFECTED_BLACKSTONE);
+
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> ITEMS.values().forEach(item -> entries.add(item)));
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> entries.add(RIFT_KEY));
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.SPAWN_EGGS).register(entries -> entries.add(VECNA_EGG));
+        Registry.register(Registries.ITEM_GROUP, id("main"), FabricItemGroup.builder()
+            .icon(() -> new ItemStack(HIVE_CORE))
+            .displayName(Text.translatable("itemGroup.iznanka.main"))
+            .entries((context, entries) -> {
+                ITEMS.values().forEach(item -> entries.add(item));
+                entries.add(RIFT_KEY);
+                entries.add(VECNA_EGG);
+            }).build());
         ServerChunkEvents.CHUNK_LOAD.register(Iznanka::corrupt);
         ServerTickEvents.END_WORLD_TICK.register(Iznanka::atmosphere);
         UseItemCallback.EVENT.register((player, world, hand) -> {
@@ -165,18 +272,19 @@ public final class Iznanka implements ModInitializer {
                 Block replacement = CORRUPTION.get(old.getBlock());
                 if (replacement == null) continue;
                 BlockState next = replacement.getDefaultState();
-                if (replacement == DEAD_LOG && old.contains(PillarBlock.AXIS))
-                    next = next.with(PillarBlock.AXIS, old.get(PillarBlock.AXIS));
-                if (replacement == DEAD_LEAVES) {
-                    if (old.contains(LeavesBlock.DISTANCE)) next = next.with(LeavesBlock.DISTANCE, old.get(LeavesBlock.DISTANCE));
-                    if (old.contains(LeavesBlock.PERSISTENT)) next = next.with(LeavesBlock.PERSISTENT, old.get(LeavesBlock.PERSISTENT));
-                    if (old.contains(LeavesBlock.WATERLOGGED)) next = next.with(LeavesBlock.WATERLOGGED, old.get(LeavesBlock.WATERLOGGED));
-                }
+                for (Property<?> property : old.getProperties()) next = transfer(old, next, property);
                 section.setBlockState(x,y,z,next);
             }
         }
         chunk.setNeedsSaving(true);
         state.add(key);
+    }
+
+    private static <T extends Comparable<T>> BlockState transfer(BlockState old, BlockState next, Property<T> property) {
+        if (next.contains(property) && next.get(property) != old.get(property)) {
+            return next.with(property, old.get(property));
+        }
+        return next;
     }
 
     private static boolean travel(ServerPlayerEntity player) {

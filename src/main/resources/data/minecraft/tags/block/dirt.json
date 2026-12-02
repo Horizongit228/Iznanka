@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:dead_grass",
+    "iznanka:infected_dirt",
+    "iznanka:rotted_coarse_dirt",
+    "iznanka:rooted_flesh_soil",
+    "iznanka:withered_podzol"
+  ]
+}

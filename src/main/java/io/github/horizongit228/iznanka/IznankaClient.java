@@ -1,6 +1,8 @@
 package io.github.horizongit228.iznanka;
 
 import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
+import net.minecraft.client.render.RenderLayer;
 import net.fabricmc.fabric.api.client.rendering.v1.DimensionRenderingRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.render.DimensionEffects;
@@ -16,6 +18,7 @@ public final class IznankaClient implements ClientModInitializer {
                     }
                     @Override public boolean useThickFog(int x,int z) { return true; }
                 });
+        BlockRenderLayerMap.INSTANCE.putBlocks(RenderLayer.getCutout(), Iznanka.DEAD_LEAVES, Iznanka.WITHERED_GRASS, Iznanka.WITHERED_FERN, Iznanka.INFECTED_DEAD_BUSH, Iznanka.WITHERED_TALL_GRASS, Iznanka.WITHERED_LARGE_FERN, Iznanka.DEAD_SPRUCE_LEAVES, Iznanka.DEAD_BIRCH_LEAVES, Iznanka.DEAD_JUNGLE_LEAVES, Iznanka.DEAD_ACACIA_LEAVES, Iznanka.DEAD_DARK_OAK_LEAVES, Iznanka.DEAD_MANGROVE_LEAVES, Iznanka.DEAD_CHERRY_LEAVES);
         EntityModelLayerRegistry.registerModelLayer(VecnaModel.LAYER, VecnaModel::modelData);
         EntityRendererRegistry.register(Iznanka.VECNA, VecnaRenderer::new);
     }

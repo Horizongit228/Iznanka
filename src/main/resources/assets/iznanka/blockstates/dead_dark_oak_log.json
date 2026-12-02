@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "iznanka:block/dead_dark_oak_log"
+    },
+    "axis=x": {
+      "model": "iznanka:block/dead_dark_oak_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "iznanka:block/dead_dark_oak_log",
+      "x": 90
+    }
+  }
+}

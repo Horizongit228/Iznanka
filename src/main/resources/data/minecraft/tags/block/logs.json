@@ -1,6 +1,13 @@
 {
   "replace": false,
   "values": [
-    "iznanka:dead_log"
+    "iznanka:dead_log",
+    "iznanka:dead_spruce_log",
+    "iznanka:dead_birch_log",
+    "iznanka:dead_jungle_log",
+    "iznanka:dead_acacia_log",
+    "iznanka:dead_dark_oak_log",
+    "iznanka:dead_mangrove_log",
+    "iznanka:dead_cherry_log"
   ]
 }

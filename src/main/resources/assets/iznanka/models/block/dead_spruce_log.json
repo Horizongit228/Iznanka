@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "iznanka:block/dead_spruce_log_top",
+    "side": "iznanka:block/dead_spruce_log"
+  }
+}

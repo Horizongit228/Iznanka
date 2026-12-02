@@ -1,6 +1,7 @@
 import groovy.json.JsonSlurper
 import java.awt.image.BufferedImage
 import javax.imageio.ImageIO
+import java.util.zip.ZipFile
 
 def palette = project.layout.projectDirectory.file('textures/palette.json')
 def output = project.layout.buildDirectory.dir('generated/iznankaTextures')
@@ -12,8 +13,38 @@ tasks.register('generateIznankaTextures') {
         def target = new File(output.get().asFile, 'assets/iznanka/textures/block')
         target.mkdirs()
         def entries = new JsonSlurper().parse(palette.asFile)
+        // Loom downloads the original client JAR; derive recolored textures locally.
+        File clientJar = new File(project.gradle.gradleUserHomeDir, "caches/fabric-loom/${project.minecraft_version}/minecraft-client.jar")
+        if (!clientJar.isFile()) {
+            def candidates = project.fileTree(new File(project.gradle.gradleUserHomeDir,'caches/fabric-loom')) { include '**/minecraft-client.jar' }.files
+            clientJar = candidates.find { it.parentFile.name == project.minecraft_version } ?: clientJar
+        }
+        if (!clientJar.isFile()) throw new GradleException('Minecraft client jar not found for texture generation: '+clientJar)
+        def vanilla = new ZipFile(clientJar)
+        try {
         def clamp = { double v -> Math.max(0d, Math.min(1d,v)) }
         entries.each { spec ->
+            if (spec.source) {
+                String name = 'assets/minecraft/textures/block/'+spec.source+'.png'
+                def entry = vanilla.getEntry(name)
+                if (entry == null) throw new GradleException('Vanilla texture missing: '+name)
+                BufferedImage original
+                vanilla.getInputStream(entry).withCloseable { stream -> original=ImageIO.read(stream) }
+                BufferedImage tinted = new BufferedImage(original.width,original.height,BufferedImage.TYPE_INT_ARGB)
+                for(int y=0;y<original.height;y++) for(int x=0;x<original.width;x++) {
+                    int argb=original.getRGB(x,y), alpha=(argb>>>24)&255
+                    int rr=(argb>>>16)&255,gg=(argb>>>8)&255,bb=argb&255
+                    double l=0.2126*rr+0.7152*gg+0.0722*bb
+                    // Preserve masonry joints, leaf silhouettes, and grass blades; only shift the palette.
+                    double n=spec.tint=='plant'?0.78:0.91
+                    int red=(int)Math.min(255,l*n+15+rr*0.06)
+                    int green=(int)Math.min(255,l*n*0.73+8)
+                    int blue=(int)Math.min(255,l*n*0.72+10)
+                    tinted.setRGB(x,y,(alpha<<24)|(red<<16)|(green<<8)|blue)
+                }
+                ImageIO.write(tinted,'PNG',new File(target,spec.id+'.png'))
+                return
+            }
             int frames = spec.frames as int
             String id = spec.id
             String style = spec.style
@@ -81,7 +112,9 @@ tasks.register('generateIznankaTextures') {
             def check=ImageIO.read(png)
             if(check.width!=16 || check.height!=frames*16) throw new GradleException('Invalid texture: '+id)
         }
-        if(entries.size()!=43) throw new GradleException('Unexpected number of Iznanka textures')
+        } finally { vanilla.close() }
+        if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
+        if(entries.size()!=102) throw new GradleException('Unexpected number of Iznanka textures')
     }
 }
 project.sourceSets.main.resources.srcDir(project.files(output).builtBy(project.tasks.named('generateIznankaTextures')))

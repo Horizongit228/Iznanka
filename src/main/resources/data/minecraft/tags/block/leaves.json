@@ -1,6 +1,13 @@
 {
   "replace": false,
   "values": [
-    "iznanka:dead_leaves"
+    "iznanka:dead_leaves",
+    "iznanka:dead_spruce_leaves",
+    "iznanka:dead_birch_leaves",
+    "iznanka:dead_jungle_leaves",
+    "iznanka:dead_acacia_leaves",
+    "iznanka:dead_dark_oak_leaves",
+    "iznanka:dead_mangrove_leaves",
+    "iznanka:dead_cherry_leaves"
   ]
 }

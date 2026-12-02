@@ -4,217 +4,279 @@
     "style": "earth",
     "low": "40272a",
     "high": "865044",
-    "frames": 1
+    "frames": 1,
+    "source": "grass_block_top",
+    "tint": "plant"
   },
   {
     "id": "infected_dirt",
     "style": "earth",
     "low": "372426",
     "high": "69403b",
-    "frames": 1
+    "frames": 1,
+    "source": "dirt",
+    "tint": "material"
   },
   {
     "id": "infected_stone",
     "style": "stone",
     "low": "343035",
     "high": "753c45",
-    "frames": 1
+    "frames": 1,
+    "source": "stone",
+    "tint": "material"
   },
   {
     "id": "infected_deepslate",
     "style": "stone",
     "low": "232129",
     "high": "5c333b",
-    "frames": 1
+    "frames": 1,
+    "source": "deepslate",
+    "tint": "material"
   },
   {
     "id": "dead_log",
     "style": "bark",
     "low": "302027",
     "high": "865044",
-    "frames": 1
+    "frames": 1,
+    "source": "oak_log",
+    "tint": "material"
   },
   {
     "id": "dead_leaves",
     "style": "leaf",
     "low": "30252a",
     "high": "914039",
-    "frames": 1
+    "frames": 1,
+    "source": "oak_leaves",
+    "tint": "plant"
   },
   {
     "id": "rotten_planks",
     "style": "plank",
     "low": "3b2929",
     "high": "85504a",
-    "frames": 1
+    "frames": 1,
+    "source": "oak_planks",
+    "tint": "material"
   },
   {
     "id": "ash_sand",
     "style": "grain",
     "low": "504145",
     "high": "926f68",
-    "frames": 1
+    "frames": 1,
+    "source": "sand",
+    "tint": "material"
   },
   {
     "id": "blood_sand",
     "style": "grain",
     "low": "652e2a",
     "high": "ab4f3d",
-    "frames": 1
+    "frames": 1,
+    "source": "red_sand",
+    "tint": "material"
   },
   {
     "id": "infected_gravel",
     "style": "pebble",
     "low": "393038",
     "high": "845c62",
-    "frames": 1
+    "frames": 1,
+    "source": "gravel",
+    "tint": "material"
   },
   {
     "id": "infected_clay",
     "style": "earth",
     "low": "453842",
     "high": "885261",
-    "frames": 1
+    "frames": 1,
+    "source": "clay",
+    "tint": "material"
   },
   {
     "id": "rotted_coarse_dirt",
     "style": "pebble",
     "low": "332326",
     "high": "755046",
-    "frames": 1
+    "frames": 1,
+    "source": "coarse_dirt",
+    "tint": "material"
   },
   {
     "id": "rooted_flesh_soil",
     "style": "vein",
     "low": "492a29",
     "high": "a44b41",
-    "frames": 1
+    "frames": 1,
+    "source": "rooted_dirt",
+    "tint": "material"
   },
   {
     "id": "withered_podzol",
     "style": "leaf",
     "low": "3c2829",
     "high": "845047",
-    "frames": 1
+    "frames": 1,
+    "source": "podzol_top",
+    "tint": "material"
   },
   {
     "id": "infected_mud",
     "style": "earth",
     "low": "28212c",
     "high": "65404e",
-    "frames": 1
+    "frames": 1,
+    "source": "mud",
+    "tint": "material"
   },
   {
     "id": "corroded_granite",
     "style": "pebble",
     "low": "513039",
     "high": "975c58",
-    "frames": 1
+    "frames": 1,
+    "source": "granite",
+    "tint": "material"
   },
   {
     "id": "corroded_diorite",
     "style": "pebble",
     "low": "575055",
     "high": "987c77",
-    "frames": 1
+    "frames": 1,
+    "source": "diorite",
+    "tint": "material"
   },
   {
     "id": "corroded_andesite",
     "style": "stone",
     "low": "40383f",
     "high": "81535c",
-    "frames": 1
+    "frames": 1,
+    "source": "andesite",
+    "tint": "material"
   },
   {
     "id": "infected_tuff",
     "style": "stone",
     "low": "353237",
     "high": "77614c",
-    "frames": 1
+    "frames": 1,
+    "source": "tuff",
+    "tint": "material"
   },
   {
     "id": "infected_calcite",
     "style": "stone",
     "low": "69565a",
     "high": "bb9290",
-    "frames": 1
+    "frames": 1,
+    "source": "calcite",
+    "tint": "material"
   },
   {
     "id": "infected_dripstone",
     "style": "bark",
     "low": "51312d",
     "high": "9c6151",
-    "frames": 1
+    "frames": 1,
+    "source": "dripstone_block",
+    "tint": "material"
   },
   {
     "id": "corroded_cobblestone",
     "style": "cobble",
     "low": "34303a",
     "high": "81525a",
-    "frames": 1
+    "frames": 1,
+    "source": "cobblestone",
+    "tint": "material"
   },
   {
     "id": "dead_mossy_cobblestone",
     "style": "cobble",
     "low": "383138",
     "high": "8e4a42",
-    "frames": 1
+    "frames": 1,
+    "source": "mossy_cobblestone",
+    "tint": "material"
   },
   {
     "id": "ruined_stone_bricks",
     "style": "brick",
     "low": "40353c",
     "high": "8a6266",
-    "frames": 1
+    "frames": 1,
+    "source": "stone_bricks",
+    "tint": "material"
   },
   {
     "id": "cracked_infected_bricks",
     "style": "brick",
     "low": "423139",
     "high": "a35c55",
-    "frames": 1
+    "frames": 1,
+    "source": "cracked_stone_bricks",
+    "tint": "material"
   },
   {
     "id": "ruined_mossy_bricks",
     "style": "brick",
     "low": "343138",
     "high": "784b40",
-    "frames": 1
+    "frames": 1,
+    "source": "mossy_stone_bricks",
+    "tint": "material"
   },
   {
     "id": "burnt_bricks",
     "style": "brick",
     "low": "572e30",
     "high": "a65c4d",
-    "frames": 1
+    "frames": 1,
+    "source": "bricks",
+    "tint": "material"
   },
   {
     "id": "infected_sandstone",
     "style": "layer",
     "low": "70514a",
     "high": "b48575",
-    "frames": 1
+    "frames": 1,
+    "source": "sandstone",
+    "tint": "material"
   },
   {
     "id": "infected_red_sandstone",
     "style": "layer",
     "low": "66372e",
     "high": "ad6a4e",
-    "frames": 1
+    "frames": 1,
+    "source": "red_sandstone",
+    "tint": "material"
   },
   {
     "id": "decayed_terracotta",
     "style": "layer",
     "low": "583b3a",
     "high": "9a6259",
-    "frames": 1
+    "frames": 1,
+    "source": "terracotta",
+    "tint": "material"
   },
   {
     "id": "dead_moss",
     "style": "leaf",
     "low": "3d252b",
     "high": "7c4641",
-    "frames": 1
+    "frames": 1,
+    "source": "moss_block",
+    "tint": "material"
   },
   {
     "id": "flesh_block",
@@ -291,13 +353,548 @@
     "style": "ring",
     "low": "33212a",
     "high": "a05c4b",
-    "frames": 1
+    "frames": 1,
+    "source": "oak_log_top",
+    "tint": "material"
   },
   {
     "id": "dead_grass_side",
     "style": "side",
     "low": "372426",
     "high": "865044",
+    "frames": 1,
+    "source": "grass_block_side",
+    "tint": "plant"
+  },
+  {
+    "id": "withered_grass",
+    "source": "short_grass",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "withered_fern",
+    "source": "fern",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_dead_bush",
+    "source": "dead_bush",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "withered_tall_grass",
+    "source": "tall_grass_bottom",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "withered_tall_grass_top",
+    "source": "tall_grass_top",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "withered_large_fern",
+    "source": "large_fern_bottom",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "withered_large_fern_top",
+    "source": "large_fern_top",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_spruce_leaves",
+    "source": "spruce_leaves",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "rotten_spruce_planks",
+    "source": "spruce_planks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_spruce_log",
+    "source": "spruce_log",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_spruce_log_top",
+    "source": "spruce_log_top",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_birch_leaves",
+    "source": "birch_leaves",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "rotten_birch_planks",
+    "source": "birch_planks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_birch_log",
+    "source": "birch_log",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_birch_log_top",
+    "source": "birch_log_top",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_jungle_leaves",
+    "source": "jungle_leaves",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "rotten_jungle_planks",
+    "source": "jungle_planks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_jungle_log",
+    "source": "jungle_log",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_jungle_log_top",
+    "source": "jungle_log_top",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_acacia_leaves",
+    "source": "acacia_leaves",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "rotten_acacia_planks",
+    "source": "acacia_planks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_acacia_log",
+    "source": "acacia_log",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_acacia_log_top",
+    "source": "acacia_log_top",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_dark_oak_leaves",
+    "source": "dark_oak_leaves",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "rotten_dark_oak_planks",
+    "source": "dark_oak_planks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_dark_oak_log",
+    "source": "dark_oak_log",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_dark_oak_log_top",
+    "source": "dark_oak_log_top",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_mangrove_leaves",
+    "source": "mangrove_leaves",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "rotten_mangrove_planks",
+    "source": "mangrove_planks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_mangrove_log",
+    "source": "mangrove_log",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_mangrove_log_top",
+    "source": "mangrove_log_top",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_cherry_leaves",
+    "source": "cherry_leaves",
+    "tint": "plant",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "rotten_cherry_planks",
+    "source": "cherry_planks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_cherry_log",
+    "source": "cherry_log",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "dead_cherry_log_top",
+    "source": "cherry_log_top",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_polished_granite",
+    "source": "polished_granite",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_polished_diorite",
+    "source": "polished_diorite",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_polished_andesite",
+    "source": "polished_andesite",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_smooth_stone",
+    "source": "smooth_stone",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_chiseled_stone_bricks",
+    "source": "chiseled_stone_bricks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_cobbled_deepslate",
+    "source": "cobbled_deepslate",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_polished_deepslate",
+    "source": "polished_deepslate",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_deepslate_bricks",
+    "source": "deepslate_bricks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_cracked_deepslate_bricks",
+    "source": "cracked_deepslate_bricks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_deepslate_tiles",
+    "source": "deepslate_tiles",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_cracked_deepslate_tiles",
+    "source": "cracked_deepslate_tiles",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_chiseled_deepslate",
+    "source": "chiseled_deepslate",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_polished_tuff",
+    "source": "polished_tuff",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_tuff_bricks",
+    "source": "tuff_bricks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_chiseled_tuff",
+    "source": "chiseled_tuff",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_chiseled_tuff_bricks",
+    "source": "chiseled_tuff_bricks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_mud_bricks",
+    "source": "mud_bricks",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_packed_mud",
+    "source": "packed_mud",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_cut_sandstone",
+    "source": "cut_sandstone",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_chiseled_sandstone",
+    "source": "chiseled_sandstone",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_cut_red_sandstone",
+    "source": "cut_red_sandstone",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_chiseled_red_sandstone",
+    "source": "chiseled_red_sandstone",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_obsidian",
+    "source": "obsidian",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "infected_blackstone",
+    "source": "blackstone",
+    "tint": "material",
+    "style": "stone",
+    "low": "493337",
+    "high": "a48783",
     "frames": 1
   }
 ]
