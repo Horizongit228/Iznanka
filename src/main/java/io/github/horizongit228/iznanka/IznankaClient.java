@@ -12,6 +12,7 @@ import net.minecraft.util.math.Vec3d;
 public final class IznankaClient implements ClientModInitializer {
     @Override public void onInitializeClient() {
         IznankaSettings.VISUAL.load();
+        PauseMenuSettings.register();
         var key=net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper.registerKeyBinding(new net.minecraft.client.option.KeyBinding("key.iznanka.settings",net.minecraft.client.util.InputUtil.Type.KEYSYM,org.lwjgl.glfw.GLFW.GLFW_KEY_F8,"key.categories.iznanka"));
         net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.END_CLIENT_TICK.register(mc->{while(key.wasPressed())if(mc.currentScreen==null)mc.setScreen(new IznankaOptionsScreen(null));});
         DimensionRenderingRegistry.registerDimensionEffects(Iznanka.id("upside_down"),

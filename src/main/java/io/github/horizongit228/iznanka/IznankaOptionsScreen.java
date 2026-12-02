@@ -29,5 +29,5 @@ public final class IznankaOptionsScreen extends Screen {
         ctx.drawCenteredTextWithShadow(textRenderer,Text.translatable("config.iznanka.server_hint"),width/2,height/2+57,0xffc7a6ad);
     }
     @Override public void close(){if(client!=null)client.setScreen(parent);}
-    @Override public boolean shouldPause(){return false;}
+    @Override public boolean shouldPause(){return parent!=null&&parent.shouldPause();}
 }
