@@ -1074,5 +1074,18 @@
   "advancement.iznanka.curse_started.description": "Become Vecna's target.",
   "advancement.iznanka.curse_escaped.title": "The Way Home",
   "advancement.iznanka.curse_escaped.description": "Break the curse with music.",
-  "rift.iznanka.disabled": "Natural rift generation is disabled. /iznanka settings natural_rifts 1"
+  "rift.iznanka.disabled": "Natural rift generation is disabled. /iznanka settings natural_rifts 1",
+  "subtitles.iznanka.mind.roar": "Mind Flayer roars",
+  "subtitles.iznanka.mind.pulse": "Neural node pulses",
+  "subtitles.iznanka.mind.sever": "Hive link breaks",
+  "block.iznanka.mind_node": "Mind Flayer Node",
+  "config.iznanka.mind_sky": "Mind Flayer sky silhouette",
+  "mind.iznanka.start": "The Shadow rises over the Upside Down. Break the hive link by destroying its neural nodes.",
+  "mind.iznanka.node": "Neural node: %s, %s, %s.",
+  "mind.iznanka.hud": "Mind Flayer: nodes %s/%s · %s sec.",
+  "mind.iznanka.win": "The link is broken. The Shadow retreats.",
+  "mind.iznanka.end": "The Shadow dissolves into the fog. The hive survives.",
+  "mind.iznanka.no_site": "Requires open ground in the Upside Down, an enabled event and non-Peaceful difficulty.",
+  "advancement.iznanka.mind_severed.title": "Mind of the Swarm",
+  "advancement.iznanka.mind_severed.description": "Break the Mind Flayer's link by destroying all its neural nodes."
 }

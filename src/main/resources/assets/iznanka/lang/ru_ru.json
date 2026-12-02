@@ -1074,5 +1074,18 @@
   "advancement.iznanka.curse_started.description": "Стать целью Векны.",
   "advancement.iznanka.curse_escaped.title": "Дорога домой",
   "advancement.iznanka.curse_escaped.description": "Разорви проклятие музыкой.",
-  "rift.iznanka.disabled": "Естественная генерация разломов отключена. /iznanka settings natural_rifts 1"
+  "rift.iznanka.disabled": "Естественная генерация разломов отключена. /iznanka settings natural_rifts 1",
+  "subtitles.iznanka.mind.roar": "Рёв Истязателя разума",
+  "subtitles.iznanka.mind.pulse": "Нервный узел пульсирует",
+  "subtitles.iznanka.mind.sever": "Связь сети разрывается",
+  "block.iznanka.mind_node": "Узел Истязателя разума",
+  "config.iznanka.mind_sky": "Силуэт Истязателя в небе",
+  "mind.iznanka.start": "Над Изнанкой поднялась Тень. Разорви связь с сетью, уничтожив нервные узлы.",
+  "mind.iznanka.node": "Нервный узел: %s, %s, %s.",
+  "mind.iznanka.hud": "Истязатель разума: узлы %s/%s · %s сек.",
+  "mind.iznanka.win": "Связь разорвана. Тень отступает.",
+  "mind.iznanka.end": "Тень растворяется в тумане. Сеть не уничтожена.",
+  "mind.iznanka.no_site": "Нужна свободная площадка в Изнанке, включённое событие и не мирная сложность.",
+  "advancement.iznanka.mind_severed.title": "Разум роя",
+  "advancement.iznanka.mind_severed.description": "Разорви связь Истязателя, уничтожив все его нервные узлы."
 }

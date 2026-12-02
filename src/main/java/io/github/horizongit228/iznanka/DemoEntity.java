@@ -51,6 +51,7 @@ public final class DemoEntity extends HostileEntity {
     }
     private boolean valid(LivingEntity e){return e instanceof PlayerEntity p&&p.isAlive()&&!p.isCreative()&&!p.isSpectator()&&squaredDistanceTo(p)<48*48;}
     private LivingEntity find(ServerWorld w){
+        var collective=MindFlayer.target(this);if(collective!=null&&valid(collective))return collective;
         LivingEntity best=null;double score=40*40;
         for(var p:w.getPlayers()){
             if(!valid(p))continue;
@@ -104,7 +105,7 @@ public final class DemoEntity extends HostileEntity {
                     if(k==2)target.addStatusEffect(new StatusEffectInstance(StatusEffects.WEAKNESS,65,0));
                     world.spawnParticles(ParticleTypes.CRIMSON_SPORE,target.getX(),target.getY()+0.8,target.getZ(),15,0.35,0.45,0.35,0.02);
                 }
-                state(3,k==0?24:k==1?17:24);cooldown=k==0?48:k==1?32:42;
+                state(3,k==0?24:k==1?17:24);cooldown=MindFlayer.linked(this)?20:k==0?48:k==1?32:42;
             }else if(t<=0){state(3,18);cooldown=28;}else state(2,t);
             return;
         }

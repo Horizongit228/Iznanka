@@ -10,11 +10,13 @@ apply from: 'gradle/mob-skins.gradle'
 apply from: 'gradle/rift-site.gradle'
 apply from: 'gradle/demo-atlas.gradle'
 apply from: 'gradle/curse-art.gradle'
+apply from: 'gradle/mind-art.gradle'
 
 def palette = project.layout.projectDirectory.file('textures/palette.json')
 def output = project.layout.buildDirectory.dir('generated/iznankaTextures')
 tasks.register('generateIznankaTextures') {
     inputs.file(palette)
+    inputs.file(project.layout.projectDirectory.file('gradle/mind-art.gradle'))
     inputs.file(project.layout.projectDirectory.file('gradle/curse-art.gradle'))
     inputs.file(project.layout.projectDirectory.file('gradle/demo-atlas.gradle'))
     inputs.file(project.layout.projectDirectory.file('textures/demo_atlas.json'))
@@ -274,6 +276,7 @@ tasks.register('generateIznankaTextures') {
         project.ext.paintRiftSite(output.get().asFile)
         project.ext.paintDemoCreatures(output.get().asFile)
         project.ext.paintCurseArt(output.get().asFile)
+        project.ext.paintMindFlayer(output.get().asFile)
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
         if(entries.size()!=262) throw new GradleException('Unexpected number of Iznanka textures')
     }

@@ -63,7 +63,7 @@ public final class BuildMirror {
         return result;
     }
     private static boolean protectedBlock(BlockState st){
-        return st.hasBlockEntity()||st.isOf(SurfaceRifts.GATE)||st.isOf(RiftSite.MEMBRANE)||st.isOf(LivingEnvironment.ORGANIC_RIFT)||st.isOf(LivingEnvironment.HIVE_HEART)||st.isOf(Iznanka.HIVE_CORE)||st.isOf(Blocks.BEDROCK)||st.isOf(Blocks.END_PORTAL)||st.isOf(Blocks.NETHER_PORTAL);
+        return st.hasBlockEntity()||st.isOf(MindFlayer.NODE)||st.isOf(SurfaceRifts.GATE)||st.isOf(RiftSite.MEMBRANE)||st.isOf(LivingEnvironment.ORGANIC_RIFT)||st.isOf(LivingEnvironment.HIVE_HEART)||st.isOf(Iznanka.HIVE_CORE)||st.isOf(Blocks.BEDROCK)||st.isOf(Blocks.END_PORTAL)||st.isOf(Blocks.NETHER_PORTAL);
     }
     private static void tick(ServerWorld world){
         if(!world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN)||!IznankaSettings.GAME.on("mirror_builds"))return;

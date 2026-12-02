@@ -1,0 +1,22 @@
+{
+  "parent": "iznanka:story/curse_escaped",
+  "display": {
+    "icon": {
+      "id": "iznanka:nerve_shard"
+    },
+    "title": {
+      "translate": "advancement.iznanka.mind_severed.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.mind_severed.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

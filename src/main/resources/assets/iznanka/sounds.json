@@ -142,5 +142,23 @@
     "sounds": [
       "iznanka:vecna/curse_melody"
     ]
+  },
+  "mind.roar": {
+    "subtitle": "subtitles.iznanka.mind.roar",
+    "sounds": [
+      "iznanka:vecna/mind_roar"
+    ]
+  },
+  "mind.pulse": {
+    "subtitle": "subtitles.iznanka.mind.pulse",
+    "sounds": [
+      "iznanka:vecna/mind_pulse"
+    ]
+  },
+  "mind.sever": {
+    "subtitle": "subtitles.iznanka.mind.sever",
+    "sounds": [
+      "iznanka:vecna/mind_sever"
+    ]
   }
 }

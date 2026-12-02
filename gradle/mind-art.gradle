@@ -1,0 +1,70 @@
+import java.awt.image.BufferedImage
+import java.awt.Color
+import java.awt.BasicStroke
+import java.awt.RenderingHints
+import java.awt.geom.Path2D
+import javax.imageio.ImageIO
+
+ext.paintMindFlayer = { File root ->
+    File env=new File(root,'assets/iznanka/textures/environment');env.mkdirs()
+    final int W=512,H=512
+    for(int frame=0;frame<8;frame++){
+        double t=frame*Math.PI/4.0
+        def mask=new BufferedImage(W,H,BufferedImage.TYPE_INT_ARGB)
+        def g=mask.createGraphics()
+        g.setRenderingHint(RenderingHints.KEY_ANTIALIASING,RenderingHints.VALUE_ANTIALIAS_ON)
+        g.setColor(Color.WHITE)
+        // Central body and six long branching, jointed limbs. Pose changes continuously across frames.
+        def torso=new Path2D.Double()
+        torso.moveTo(238,115);torso.curveTo(218,139,220,184,184,215);torso.curveTo(212,233,221,264,238,292)
+        torso.curveTo(246,318,252,344,256,370);torso.curveTo(270,330,285,290,286,258)
+        torso.curveTo(298,233,325,218,329,208);torso.curveTo(295,188,292,154,274,120);torso.closePath();g.fill(torso)
+        g.fillOval(230,81,52,63)
+        for(int side:new int[]{-1,1})for(int limb=0;limb<3;limb++){
+            double sway=9*Math.sin(t+limb*0.8+side*0.6)
+            double ax=256+side*(20+limb*8),ay=160+limb*28
+            double bx=256+side*(82+limb*25),by=110+limb*53+sway
+            double cx=256+side*(135+limb*25),cy=158+limb*63-sway
+            double ex=256+side*(163+limb*22),ey=360+limb*45+sway
+            def path=new Path2D.Double()
+            path.moveTo(ax,ay);path.curveTo(bx-side*14,by-32,bx,by,bx,by)
+            path.curveTo(cx+side*12,cy-26,cx,cy+18,cx,cy+34)
+            path.curveTo(ex,ey-95,ex+side*7,ey-40,ex,ey)
+            g.setStroke(new BasicStroke((float)(23-limb*3),BasicStroke.CAP_ROUND,BasicStroke.JOIN_ROUND));g.draw(path)
+            def tip=new Path2D.Double();tip.moveTo(ex-side*6,ey-23);tip.quadTo(ex+side*7,ey+7,ex+side*5,ey+32);tip.quadTo(ex-side*11,ey+9,ex-side*6,ey-23);g.fill(tip)
+            // Smaller offshoots on the curved limbs.
+            def branch=new Path2D.Double();branch.moveTo(cx,cy+14);branch.quadTo(cx-side*25,cy+54,cx-side*42,cy+104)
+            g.setStroke(new BasicStroke(6.0f,BasicStroke.CAP_ROUND,BasicStroke.JOIN_ROUND));g.draw(branch)
+        }
+        g.dispose()
+        def image=new BufferedImage(W,H,BufferedImage.TYPE_INT_ARGB)
+        for(int y=0;y<H;y++)for(int x=0;x<W;x++){
+            int alpha=(mask.getRGB(x,y)>>>24)&255
+            double cloud=Math.sin(x*0.041+Math.sin(y*0.035)*3.2+t*0.15)*Math.cos(y*0.049+Math.sin(x*0.023)*2.1)
+            double grain=Math.sin(x*0.29+y*0.17+Math.sin(y*0.11)*4.0)*Math.cos(y*0.31-x*0.14)
+            if(alpha>0){
+                int red=(int)(12+7*(cloud+1)+5*(grain+1))
+                int green=(int)(5+3*(cloud+1)),blue=(int)(10+4*(cloud+1))
+                int a=(int)(alpha*(0.78+0.20*(cloud+1)/2))
+                image.setRGB(x,y,(a<<24)|(red<<16)|(green<<8)|blue)
+            }else{
+                double dx=(x-256)/230.0,dy=(y-245)/225.0
+                double fog=Math.max(0,1-dx*dx-dy*dy)*Math.max(0,cloud+0.25)
+                int a=(int)Math.min(54,fog*45)
+                if(a>0)image.setRGB(x,y,(a<<24)|(51<<16)|(7<<8)|16)
+            }
+        }
+        ImageIO.write(image,'PNG',new File(env,'mind_flayer_'+frame+'.png'))
+    }
+    File blocks=new File(root,'assets/iznanka/textures/block');blocks.mkdirs()
+    def node=new BufferedImage(32,32*16,BufferedImage.TYPE_INT_ARGB)
+    for(int f=0;f<16;f++)for(int y=0;y<32;y++)for(int x=0;x<32;x++){
+        double t=f*Math.PI/8.0
+        double veins=Math.abs(Math.sin(x*0.55+Math.sin(y*0.31)*2.6))
+        double pulse=(1+Math.sin(t-y*0.2))/2
+        int red=(int)(53+65*pulse+(veins<0.24?70:0))
+        int green=(int)(9+22*pulse),blue=(int)(17+26*pulse)
+        node.setRGB(x,f*32+y,0xff000000|(red<<16)|(green<<8)|blue)
+    }
+    ImageIO.write(node,'PNG',new File(blocks,'mind_node.png'))
+}
