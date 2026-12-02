@@ -120,8 +120,8 @@ public final class LivingEnvironment {
         });
     }
     private static Block add(String id,int light,int depth,boolean spores){
-        Block block=new LivingGrowthBlock(AbstractBlock.Settings.create().strength(0.45f).noCollision().nonOpaque()
-            .sounds(net.minecraft.sound.BlockSoundGroup.WART_BLOCK).luminance(state->light),depth,spores);
+        Block block=new LivingGrowthBlock(AbstractBlock.Settings.create().strength(0.45f).nonOpaque().dynamicBounds()
+            .sounds(net.minecraft.sound.BlockSoundGroup.WART_BLOCK).luminance(state->light),id,spores);
         Registry.register(Registries.BLOCK,Iznanka.id(id),block);
         Iznanka.ITEMS.put(id,Registry.register(Registries.ITEM,Iznanka.id(id),new BlockItem(block,new Item.Settings())));
         GROWTHS.add(block);
@@ -179,7 +179,7 @@ public final class LivingEnvironment {
                 if(!floor.isFullCube(world,support)||!Registries.BLOCK.getId(floor.getBlock()).getNamespace().equals(Iznanka.MOD_ID))continue;
                 Block growth=chooseGrowth(out,random);
                 BlockState placed=growth.getDefaultState().with(LivingGrowthBlock.FACING,out);
-                if(placed.canPlaceAt(world,p)){
+                if(placed.canPlaceAt(world,p)&&world.getOtherEntities(null,new net.minecraft.util.math.Box(p)).isEmpty()){
                     world.setBlockState(p,placed,Block.NOTIFY_LISTENERS);
                     placedCount++;
                     break;
@@ -191,7 +191,7 @@ public final class LivingEnvironment {
             int x=pos.getStartX()+8,z=pos.getStartZ()+8;
             BlockPos p=new BlockPos(x,world.getTopY(Heightmap.Type.MOTION_BLOCKING_NO_LEAVES,x,z),z);
             BlockState gate=ORGANIC_RIFT.getDefaultState().with(LivingGrowthBlock.FACING,Direction.UP);
-            if(world.getBlockState(p).isAir()&&world.getFluidState(p).isEmpty()&&gate.canPlaceAt(world,p))world.setBlockState(p,gate,Block.NOTIFY_LISTENERS);
+            if(world.getBlockState(p).isAir()&&world.getFluidState(p).isEmpty()&&gate.canPlaceAt(world,p)&&world.getOtherEntities(null,new net.minecraft.util.math.Box(p)).isEmpty())world.setBlockState(p,gate,Block.NOTIFY_LISTENERS);
         }
         state.add(pos.toLong());
     }

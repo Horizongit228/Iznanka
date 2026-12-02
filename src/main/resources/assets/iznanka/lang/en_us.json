@@ -955,5 +955,13 @@
   "block.iznanka.hive_curtain": "Hive Curtain",
   "block.iznanka.rotting_root_bundle": "Rotting Root Bundle",
   "block.iznanka.vein_column": "Vein Column",
-  "block.iznanka.crimson_mold": "Crimson Mold"
+  "block.iznanka.crimson_mold": "Crimson Mold",
+  "subtitles.iznanka.vecna.ambient": "Vecna breathes",
+  "subtitles.iznanka.vecna.hurt": "Vecna hurts",
+  "subtitles.iznanka.vecna.death": "Vecna dies",
+  "subtitles.iznanka.vecna.step": "Vecna footsteps",
+  "subtitles.iznanka.vecna.curse": "Vecna casts a curse",
+  "subtitles.iznanka.vecna.phase": "Vecna enrages",
+  "subtitles.iznanka.vecna.apparition": "Vecna appears",
+  "subtitles.iznanka.vecna.impact": "Telekinetic impact"
 }

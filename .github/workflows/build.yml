@@ -14,6 +14,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.8'
+      - name: Ensure sound encoder
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - name: Generate block textures
         run: gradle generateIznankaTextures --no-daemon --stacktrace
       - name: Compile and package
@@ -63,6 +65,10 @@ jobs:
               for growth in ["flesh_nest","tendon_web","bone_arch","spore_pillar","pulsing_heart_mass","wall_tendrils","infected_lamp","eye_cluster","hive_curtain","rotting_root_bundle","vein_column","crimson_mold"]:
                   assert 'assets/iznanka/models/block/'+growth+'.json' in names, growth
                   assert 'assets/iznanka/blockstates/'+growth+'.json' in names, growth
+              for sound in ["ambient","hurt","death","step","curse","phase","apparition","impact"]:
+                  path = 'assets/iznanka/sounds/vecna/'+sound+'.ogg'
+                  assert path in names and z.read(path)[:4] == b'OggS', path
+              assert 'assets/iznanka/sounds.json' in names
               atlas = z.read('assets/iznanka/textures/entity/vecna_reborn.png')
               assert int.from_bytes(atlas[16:20],'big') == 512 and int.from_bytes(atlas[20:24],'big') == 512, 'Vecna atlas resolution'
               assert 'data/iznanka/advancement/story/crossing.json' in names

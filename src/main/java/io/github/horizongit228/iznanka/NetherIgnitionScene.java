@@ -72,6 +72,7 @@ public final class NetherIgnitionScene {
         if(last!=null&&now>=last&&now-last<120)return;
         LAST.put(player,now);
         world.playSound(null,portal,SoundEvents.BLOCK_BELL_USE,SoundCategory.HOSTILE,1f,0.5f);
+        world.playSound(null,portal,VecnaSounds.APPARITION,SoundCategory.HOSTILE,1f,1f);
         world.spawnParticles(ParticleTypes.CRIMSON_SPORE,portal.getX()+0.5,portal.getY()+1,portal.getZ()+0.5,65,0.8,1,0.8,0.03);
         player.sendMessage(Text.translatable("story.iznanka.no_no_no").formatted(Formatting.DARK_RED),false);
         VecnaEntity apparition=Iznanka.VECNA.create(world);

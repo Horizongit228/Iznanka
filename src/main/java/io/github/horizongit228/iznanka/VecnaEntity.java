@@ -50,6 +50,10 @@ public final class VecnaEntity extends ZombieEntity {
                 .add(EntityAttributes.GENERIC_KNOCKBACK_RESISTANCE, 0.65)
                 .add(EntityAttributes.ZOMBIE_SPAWN_REINFORCEMENTS, 0);
     }
+    @Override protected net.minecraft.sound.SoundEvent getAmbientSound(){return VecnaSounds.AMBIENT;}
+    @Override protected net.minecraft.sound.SoundEvent getHurtSound(net.minecraft.entity.damage.DamageSource source){return VecnaSounds.HURT;}
+    @Override protected net.minecraft.sound.SoundEvent getDeathSound(){return VecnaSounds.DEATH;}
+    @Override protected net.minecraft.sound.SoundEvent getStepSound(){return VecnaSounds.STEP;}
     @Override protected boolean burnsInDaylight() { return false; }
     @Override public void onStartedTrackingBy(ServerPlayerEntity player) { super.onStartedTrackingBy(player); if (!isApparition()) bar.addPlayer(player); }
     @Override public void onStoppedTrackingBy(ServerPlayerEntity player) { super.onStoppedTrackingBy(player); bar.removePlayer(player); }
@@ -63,7 +67,7 @@ public final class VecnaEntity extends ZombieEntity {
         int current=getHealth()<getMaxHealth()*0.30f?3:getHealth()<getMaxHealth()*0.65f?2:1;
         if(current>combatPhase){
             combatPhase=current;cooldown=Math.min(cooldown,35);
-            world.playSound(null,getBlockPos(),SoundEvents.BLOCK_BELL_USE,SoundCategory.HOSTILE,1.3f,0.5f);
+            world.playSound(null,getBlockPos(),VecnaSounds.PHASE,SoundCategory.HOSTILE,1.3f,1f);
             world.spawnParticles(ParticleTypes.CRIMSON_SPORE,getX(),getY()+1,getZ(),80,1.2,1.4,1.2,0.04);
             for(var player:world.getPlayers())if(squaredDistanceTo(player)<32*32)player.sendMessage(Text.translatable("story.iznanka.vecna_phase_"+current),true);
         }
@@ -88,6 +92,7 @@ public final class VecnaEntity extends ZombieEntity {
                     target.addStatusEffect(new StatusEffectInstance(StatusEffects.DARKNESS,100,0));
                     target.addStatusEffect(new StatusEffectInstance(StatusEffects.SLOW_FALLING,110,0));
                     target.damage(getDamageSources().mobAttack(this),combatPhase==3?12:combatPhase==2?9:6);
+                    world.playSound(null,target.getBlockPos(),VecnaSounds.IMPACT,SoundCategory.HOSTILE,1f,1f);
                     world.spawnParticles(ParticleTypes.CRIMSON_SPORE,target.getX(),target.getY()+1,target.getZ(),35,0.6,1,0.6,0.04);
                 }
                 getDataTracker().set(CASTING, false);
@@ -102,7 +107,8 @@ public final class VecnaEntity extends ZombieEntity {
             cursed=player.getUuid();
             warning=combatPhase==3?34:44;
             getDataTracker().set(CASTING, true);
-            world.playSound(null,player.getBlockPos(),SoundEvents.BLOCK_BELL_USE,SoundCategory.HOSTILE,1f,0.5f);
+            world.playSound(null,getBlockPos(),VecnaSounds.CURSE,SoundCategory.HOSTILE,1.2f,1f);
+            world.playSound(null,player.getBlockPos(),SoundEvents.BLOCK_BELL_USE,SoundCategory.HOSTILE,0.65f,0.5f);
             player.sendMessage(Text.translatable("message.iznanka.curse"),true);
             world.spawnParticles(ParticleTypes.SMOKE,player.getX(),player.getY()+1,player.getZ(),20,0.4,0.8,0.4,0.02);
         }

@@ -955,5 +955,13 @@
   "block.iznanka.hive_curtain": "Завеса улья",
   "block.iznanka.rotting_root_bundle": "Пучок гнилых корней",
   "block.iznanka.vein_column": "Колонна из вен",
-  "block.iznanka.crimson_mold": "Багровая плесень"
+  "block.iznanka.crimson_mold": "Багровая плесень",
+  "subtitles.iznanka.vecna.ambient": "Дыхание Векны",
+  "subtitles.iznanka.vecna.hurt": "Векна ранен",
+  "subtitles.iznanka.vecna.death": "Векна погибает",
+  "subtitles.iznanka.vecna.step": "Шаги Векны",
+  "subtitles.iznanka.vecna.curse": "Векна накладывает проклятие",
+  "subtitles.iznanka.vecna.phase": "Векна приходит в ярость",
+  "subtitles.iznanka.vecna.apparition": "Появление Векны",
+  "subtitles.iznanka.vecna.impact": "Удар телекинеза"
 }

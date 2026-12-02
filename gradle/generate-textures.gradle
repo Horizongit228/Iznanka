@@ -249,3 +249,13 @@ project.tasks.named('processResources') { dependsOn(project.tasks.named('generat
 
 // sourcesJar also consumes generated resources, including on clean builds.
 project.tasks.named('sourcesJar') { dependsOn(project.tasks.named('generateIznankaTextures')) }
+
+def soundOutput=project.layout.buildDirectory.dir('generated/iznankaSounds')
+tasks.register('generateVecnaSounds', Exec) {
+    inputs.file(project.layout.projectDirectory.file('scripts/generate_vecna_sounds.py'))
+    outputs.dir(soundOutput)
+    commandLine 'python3', project.file('scripts/generate_vecna_sounds.py').absolutePath, soundOutput.get().asFile.absolutePath
+}
+project.sourceSets.main.resources.srcDir(project.files(soundOutput).builtBy(project.tasks.named('generateVecnaSounds')))
+project.tasks.named('processResources') { dependsOn(project.tasks.named('generateVecnaSounds')) }
+project.tasks.named('sourcesJar') { dependsOn(project.tasks.named('generateVecnaSounds')) }

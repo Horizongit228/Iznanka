@@ -1,0 +1,50 @@
+{
+  "vecna.ambient": {
+    "subtitle": "subtitles.iznanka.vecna.ambient",
+    "sounds": [
+      "iznanka:vecna/ambient"
+    ]
+  },
+  "vecna.hurt": {
+    "subtitle": "subtitles.iznanka.vecna.hurt",
+    "sounds": [
+      "iznanka:vecna/hurt"
+    ]
+  },
+  "vecna.death": {
+    "subtitle": "subtitles.iznanka.vecna.death",
+    "sounds": [
+      "iznanka:vecna/death"
+    ]
+  },
+  "vecna.step": {
+    "subtitle": "subtitles.iznanka.vecna.step",
+    "sounds": [
+      "iznanka:vecna/step"
+    ]
+  },
+  "vecna.curse": {
+    "subtitle": "subtitles.iznanka.vecna.curse",
+    "sounds": [
+      "iznanka:vecna/curse"
+    ]
+  },
+  "vecna.phase": {
+    "subtitle": "subtitles.iznanka.vecna.phase",
+    "sounds": [
+      "iznanka:vecna/phase"
+    ]
+  },
+  "vecna.apparition": {
+    "subtitle": "subtitles.iznanka.vecna.apparition",
+    "sounds": [
+      "iznanka:vecna/apparition"
+    ]
+  },
+  "vecna.impact": {
+    "subtitle": "subtitles.iznanka.vecna.impact",
+    "sounds": [
+      "iznanka:vecna/impact"
+    ]
+  }
+}

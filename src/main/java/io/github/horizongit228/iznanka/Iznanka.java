@@ -395,6 +395,7 @@ public final class Iznanka implements ModInitializer {
         MirrorBuildingBlocks.registerExtra();
         MirrorBuildingBlocks.registerFinal();
         InfectedTools.register();
+        VecnaSounds.register();
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
         LivingEnvironment.register();
         RuinsLore.register();

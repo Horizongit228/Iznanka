@@ -43,7 +43,7 @@ public final class RuinsLore {
         if(id.startsWith("village"))return "village";
         if(id.contains("mineshaft"))return "mine";
         if(id.contains("stronghold")||id.contains("ruined_portal"))return "stronghold";
-        if(id.contains("pyramid")||id.contains("jungle")||id.contains("igloo")||id.contains("swamp_hut"))return "temple";
+        if(id.contains("pyramid")||id.contains("jungle")||id.contains("igloo")||id.contains("swamp_hut")||id.contains("trail_ruins")||id.contains("desert_well"))return "temple";
         if(id.contains("mansion"))return "mansion";
         if(id.contains("ancient_city"))return "ancient";
         if(id.contains("ocean")||id.contains("shipwreck")||id.contains("monument")||id.contains("buried_treasure"))return "ocean";

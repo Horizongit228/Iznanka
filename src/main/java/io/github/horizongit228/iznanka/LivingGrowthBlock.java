@@ -20,11 +20,11 @@ import net.minecraft.block.Blocks;
 
 public final class LivingGrowthBlock extends Block {
     public static final DirectionProperty FACING = Properties.FACING;
-    private final int depth;
+    private final java.util.EnumMap<Direction,VoxelShape> shapes;
     private final boolean spores;
-    public LivingGrowthBlock(Settings settings,int depth,boolean spores) {
+    public LivingGrowthBlock(Settings settings,String id,boolean spores) {
         super(settings);
-        this.depth=depth; this.spores=spores;
+        this.shapes=GrowthGeometry.create(id); this.spores=spores;
         setDefaultState(getDefaultState().with(FACING,Direction.UP));
     }
     @Override protected void appendProperties(StateManager.Builder<Block,BlockState> builder) { builder.add(FACING); }
@@ -42,15 +42,10 @@ public final class LivingGrowthBlock extends Block {
         return super.getStateForNeighborUpdate(state,direction,neighbor,world,pos,neighborPos);
     }
     @Override protected VoxelShape getOutlineShape(BlockState state,BlockView world,BlockPos pos,ShapeContext context) {
-        int d=Math.max(2,depth);
-        return switch(state.get(FACING)) {
-            case UP -> createCuboidShape(0,0,0,16,d,16);
-            case DOWN -> createCuboidShape(0,16-d,0,16,16,16);
-            case NORTH -> createCuboidShape(0,0,16-d,16,16,16);
-            case SOUTH -> createCuboidShape(0,0,0,16,16,d);
-            case WEST -> createCuboidShape(16-d,0,0,16,16,16);
-            case EAST -> createCuboidShape(0,0,0,d,16,16);
-        };
+        return shapes.get(state.get(FACING));
+    }
+    @Override protected VoxelShape getCollisionShape(BlockState state,BlockView world,BlockPos pos,ShapeContext context) {
+        return shapes.get(state.get(FACING));
     }
     @Override public void randomDisplayTick(BlockState state,World world,BlockPos pos,Random random) {
         if(spores&&random.nextInt(5)==0) {
