@@ -79,7 +79,7 @@ public final class Iznanka implements ModInitializer {
             new Item(new Item.Settings().maxCount(1)));
     public static final EntityType<VecnaEntity> VECNA = Registry.register(Registries.ENTITY_TYPE, id("vecna"),
             EntityType.Builder.<VecnaEntity>create(VecnaEntity::new, SpawnGroup.MONSTER)
-                    .dimensions(0.7f, 2.1f).maxTrackingRange(10).build("iznanka:vecna"));
+                    .dimensions(0.85f, 2.5f).maxTrackingRange(10).build("iznanka:vecna"));
     public static final Item VECNA_EGG = Registry.register(Registries.ITEM, id("vecna_spawn_egg"),
             new SpawnEggItem(VECNA, 0x32191a, 0x9b251e, new Item.Settings()));
 
@@ -131,7 +131,7 @@ public final class Iznanka implements ModInitializer {
         CORRUPTION.put(Blocks.MOSS_BLOCK, DEAD_MOSS);
 
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> ITEMS.values().forEach(entries::add));
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> ITEMS.values().forEach(item -> entries.add(item)));
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> entries.add(RIFT_KEY));
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.SPAWN_EGGS).register(entries -> entries.add(VECNA_EGG));
         ServerChunkEvents.CHUNK_LOAD.register(Iznanka::corrupt);
@@ -232,7 +232,7 @@ public final class Iznanka implements ModInitializer {
         for (ServerPlayerEntity player : world.getPlayers()) {
             world.spawnParticles(player, ParticleTypes.ASH, false, player.getX(), player.getY()+2, player.getZ(), 25, 7,3,7,0.015);
             world.spawnParticles(player, ParticleTypes.CRIMSON_SPORE, false, player.getX(), player.getY()+1, player.getZ(), 12, 6,2,6,0.01);
-            if (world.getTime()%200==0 && world.random.nextInt(3)==0) {
+            if (world.getTime()%200==0 && world.getRandom().nextInt(3)==0) {
                 world.playSound(null, player.getBlockPos(), SoundEvents.ENTITY_LIGHTNING_BOLT_THUNDER, SoundCategory.AMBIENT, 0.45f, 0.65f);
             }
         }

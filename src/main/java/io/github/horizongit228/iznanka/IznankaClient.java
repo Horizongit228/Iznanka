@@ -4,9 +4,7 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.rendering.v1.DimensionRenderingRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.render.DimensionEffects;
-import net.minecraft.client.render.entity.ZombieEntityRenderer;
-import net.minecraft.entity.mob.ZombieEntity;
-import net.minecraft.util.Identifier;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.minecraft.util.math.Vec3d;
 
 public final class IznankaClient implements ClientModInitializer {
@@ -18,10 +16,7 @@ public final class IznankaClient implements ClientModInitializer {
                     }
                     @Override public boolean useThickFog(int x,int z) { return true; }
                 });
-        EntityRendererRegistry.register(Iznanka.VECNA, context -> new ZombieEntityRenderer(context) {
-            @Override public Identifier getTexture(ZombieEntity entity) {
-                return Identifier.ofVanilla("textures/entity/zombie/husk.png");
-            }
-        });
+        EntityModelLayerRegistry.registerModelLayer(VecnaModel.LAYER, VecnaModel::modelData);
+        EntityRendererRegistry.register(Iznanka.VECNA, VecnaRenderer::new);
     }
 }
