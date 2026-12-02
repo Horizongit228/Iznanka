@@ -1,0 +1,26 @@
+{
+  "parent": "iznanka:story/crossing",
+  "display": {
+    "icon": {
+      "id": "iznanka:rift_key"
+    },
+    "title": {
+      "translate": "advancement.iznanka.sealed.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.sealed.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "iznanka:story/sealed"
+  }
+}

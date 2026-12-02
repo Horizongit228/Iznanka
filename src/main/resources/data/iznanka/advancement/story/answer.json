@@ -21,6 +21,11 @@
       "conditions": {
         "entity": {
           "type": "iznanka:vecna"
+        },
+        "player": {
+          "location": {
+            "dimension": "iznanka:upside_down"
+          }
         }
       }
     }

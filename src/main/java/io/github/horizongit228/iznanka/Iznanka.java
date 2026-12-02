@@ -210,6 +210,8 @@ public final class Iznanka implements ModInitializer {
     public static final Block INFECTED_ANCIENT_DEBRIS = register("infected_ancient_debris", new Block(AbstractBlock.Settings.copy(Blocks.ANCIENT_DEBRIS)));
     public static final Item ECHO_FRAGMENT = Registry.register(Registries.ITEM, id("echo_fragment"), new Item(new Item.Settings()));
     public static final Item HIVE_SIGNAL = Registry.register(Registries.ITEM, id("hive_signal"), new Item(new Item.Settings().maxCount(1)));
+    public static final Item FRACTURED_SEAL = Registry.register(Registries.ITEM, id("fractured_seal"), new Item(new Item.Settings().maxCount(1)));
+    public static final Item MEMORY_ANCHOR = Registry.register(Registries.ITEM, id("memory_anchor"), new Item(new Item.Settings().maxCount(1)));
     public static final Item RIFT_KEY = Registry.register(Registries.ITEM, id("rift_key"),
             new Item(new Item.Settings().maxCount(1)));
     public static final EntityType<VecnaEntity> VECNA = Registry.register(Registries.ENTITY_TYPE, id("vecna"),
@@ -398,12 +400,19 @@ public final class Iznanka implements ModInitializer {
                 entries.add(RIFT_KEY);
                 entries.add(ECHO_FRAGMENT);
                 entries.add(HIVE_SIGNAL);
+                entries.add(FRACTURED_SEAL);
+                entries.add(MEMORY_ANCHOR);
                 entries.add(VECNA_EGG);
             }).build());
         ServerChunkEvents.CHUNK_LOAD.register(Iznanka::corrupt);
         ServerTickEvents.END_WORLD_TICK.register(Iznanka::atmosphere);
         UseItemCallback.EVENT.register((player, world, hand) -> {
             ItemStack stack = player.getStackInHand(hand);
+            if (stack.isOf(MEMORY_ANCHOR)) {
+                if (player.isSpectator() || !world.getRegistryKey().equals(UPSIDE_DOWN)) return TypedActionResult.fail(stack);
+                if (player instanceof ServerPlayerEntity sp && !revealMemory(sp)) return TypedActionResult.fail(stack);
+                return TypedActionResult.success(stack,world.isClient);
+            }
             if (stack.isOf(HIVE_SIGNAL)) {
                 if (player.isSpectator() || !world.getRegistryKey().equals(UPSIDE_DOWN)) return TypedActionResult.fail(stack);
                 if (player instanceof ServerPlayerEntity sp && !summonSignal(sp, stack)) return TypedActionResult.fail(stack);
@@ -449,6 +458,21 @@ public final class Iznanka implements ModInitializer {
             return next.with(property, old.get(property));
         }
         return next;
+    }
+
+    private static boolean revealMemory(ServerPlayerEntity player) {
+        if (!DimensionSeal.completed(player,"answer") || !DimensionSeal.completed(player,"return_signal")) {
+            player.sendMessage(Text.translatable("story.iznanka.anchor_locked"),true);
+            return false;
+        }
+        if (player.getItemCooldownManager().isCoolingDown(MEMORY_ANCHOR)) return false;
+        player.getItemCooldownManager().set(MEMORY_ANCHOR,200);
+        ServerWorld world=player.getServerWorld();
+        if (DimensionSeal.grant(player,"memory")) {
+            world.spawnParticles(player,ParticleTypes.CRIMSON_SPORE,false,player.getX(),player.getY()+1,player.getZ(),60,2,1.5,2,0.02);
+            player.addStatusEffect(new net.minecraft.entity.effect.StatusEffectInstance(net.minecraft.entity.effect.StatusEffects.DARKNESS,80,0));
+        } else player.sendMessage(Text.translatable("story.iznanka.memory_repeat"),true);
+        return true;
     }
 
     private static boolean summonSignal(ServerPlayerEntity player, ItemStack stack) {
@@ -500,6 +524,7 @@ public final class Iznanka implements ModInitializer {
         player.getItemCooldownManager().set(RIFT_KEY, 100);
         to.playSound(null, destination, SoundEvents.BLOCK_PORTAL_TRAVEL, SoundCategory.PLAYERS, 0.6f, 0.55f);
         player.sendMessage(Text.translatable(key.equals(UPSIDE_DOWN) ? "message.iznanka.enter" : "message.iznanka.exit"), true);
+        if (key.equals(World.OVERWORLD) && DimensionSeal.completed(player,"answer")) DimensionSeal.grant(player,"return_signal");
         return true;
     }
     private static boolean safe(ServerWorld world, BlockPos p) {

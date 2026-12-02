@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.horizongit228.iznanka.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PortalSealMixin",
+    "PlayerTravelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

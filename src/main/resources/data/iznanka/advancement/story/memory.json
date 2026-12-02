@@ -1,0 +1,26 @@
+{
+  "parent": "iznanka:story/return_signal",
+  "display": {
+    "icon": {
+      "id": "iznanka:memory_anchor"
+    },
+    "title": {
+      "translate": "advancement.iznanka.memory.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.memory.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "iznanka:story/memory"
+  }
+}
