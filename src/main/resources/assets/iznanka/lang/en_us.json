@@ -943,5 +943,17 @@
   "transition.iznanka.enter": "Beyond the veil…",
   "transition.iznanka.exit": "Returning…",
   "story.iznanka.vecna_phase_2": "Vecna: Can you hear them?",
-  "story.iznanka.vecna_phase_3": "Vecna: You will not leave my memory."
+  "story.iznanka.vecna_phase_3": "Vecna: You will not leave my memory.",
+  "block.iznanka.flesh_nest": "Flesh Nest",
+  "block.iznanka.tendon_web": "Tendon Web",
+  "block.iznanka.bone_arch": "Bone Arch",
+  "block.iznanka.spore_pillar": "Spore Pillar",
+  "block.iznanka.pulsing_heart_mass": "Pulsing Heart Mass",
+  "block.iznanka.wall_tendrils": "Wall Tendrils",
+  "block.iznanka.infected_lamp": "Infected Lamp",
+  "block.iznanka.eye_cluster": "Eye Cluster",
+  "block.iznanka.hive_curtain": "Hive Curtain",
+  "block.iznanka.rotting_root_bundle": "Rotting Root Bundle",
+  "block.iznanka.vein_column": "Vein Column",
+  "block.iznanka.crimson_mold": "Crimson Mold"
 }

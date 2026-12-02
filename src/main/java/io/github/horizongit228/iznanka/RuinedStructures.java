@@ -25,13 +25,13 @@ public final class RuinedStructures {
         var pending=QUEUE.get(world);if(pending==null||pending.isEmpty())return;
         var it=pending.entrySet().iterator();var entry=it.next();ChunkPos pos=entry.getKey();boolean fresh=entry.getValue();it.remove();
         WorldChunk chunk=world.getChunkManager().getWorldChunk(pos.x,pos.z);if(chunk==null)return;
-        var processed=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_structures_v1");
+        var processed=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_structures_v2");
         if(processed.contains(pos.toLong()))return;
         var cacheState=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_structure_caches_v1");
         var registry=world.getRegistryManager().get(RegistryKeys.STRUCTURE);
         var starts=world.getStructureAccessor().getStructureStarts(pos,structure->{Identifier id=registry.getId(structure);return id!=null&&id.getNamespace().equals("minecraft");});
         if(starts.isEmpty())return;
-        int budget=900;
+        int budget=1300;
         for(StructureStart start:starts){
             Identifier id=registry.getId(start.getStructure());if(id==null)continue;
             String family=RuinsLore.family(id.getPath());
@@ -45,7 +45,7 @@ public final class RuinedStructures {
                 int z0=Math.max(pos.getStartZ()+1,box.getMinZ()),z1=Math.min(pos.getStartZ()+14,box.getMaxZ());
                 int y0=Math.max(world.getBottomY()+1,box.getMinY()),y1=Math.min(world.getTopY()-2,box.getMaxY());
                 if(x0>x1||z0>z1||y0>y1)continue;
-                int attempts=Math.min(150,Math.max(32,(x1-x0+1)*(z1-z0+1)*(y1-y0+1)/4));
+                int attempts=Math.min(260,Math.max(72,(x1-x0+1)*(z1-z0+1)*(y1-y0+1)/3));
                 for(int i=0;i<attempts&&budget>0;i++,budget--){
                     BlockPos p=new BlockPos(x0+rng.nextInt(x1-x0+1),y0+rng.nextInt(y1-y0+1),z0+rng.nextInt(z1-z0+1));
                     BlockState state=world.getBlockState(p);
@@ -62,12 +62,11 @@ public final class RuinedStructures {
                                 barrel.markDirty();cacheState.add(key);needsCache=false;continue;
                             }
                         }
-                        if(growths>=28)continue;
+                        if(growths>=52)continue;
                         for(Direction out:Direction.values()){
                             BlockPos support=p.offset(out.getOpposite());BlockState below=world.getBlockState(support);
                             if(!below.isFullCube(world,support))continue;
-                            Block growth=out==Direction.DOWN?LivingEnvironment.HANGING_TENDRILS:out==Direction.UP?LivingEnvironment.ARTERY_ROOTS:LivingEnvironment.CLINGING_VINES;
-                            if(rng.nextInt(5)==0)growth=LivingEnvironment.WATCHER_GROWTH;
+                            Block growth=LivingEnvironment.chooseGrowth(out,rng);
                             var placed=growth.getDefaultState().with(LivingGrowthBlock.FACING,out);
                             if(placed.canPlaceAt(world,p)){world.setBlockState(p,placed,Block.NOTIFY_LISTENERS);growths++;break;}
                         }

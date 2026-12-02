@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "iznanka:block/tendon_web"
+    },
+    "facing=down": {
+      "model": "iznanka:block/tendon_web",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "iznanka:block/tendon_web",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "iznanka:block/tendon_web",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iznanka:block/tendon_web",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iznanka:block/tendon_web",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

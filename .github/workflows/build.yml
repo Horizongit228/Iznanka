@@ -60,6 +60,9 @@ jobs:
               for growth in ["creeping_membrane","wall_eyes","fleshy_pillar","spore_cluster","vein_lantern","hive_pustule","organic_cocoon","clock_shard_block","corrupted_bell_vines","watcher_growth","artery_roots","hanging_spore_sacs"]:
                   assert 'assets/iznanka/models/block/'+growth+'.json' in names, growth
                   assert 'assets/iznanka/blockstates/'+growth+'.json' in names, growth
+              for growth in ["flesh_nest","tendon_web","bone_arch","spore_pillar","pulsing_heart_mass","wall_tendrils","infected_lamp","eye_cluster","hive_curtain","rotting_root_bundle","vein_column","crimson_mold"]:
+                  assert 'assets/iznanka/models/block/'+growth+'.json' in names, growth
+                  assert 'assets/iznanka/blockstates/'+growth+'.json' in names, growth
               atlas = z.read('assets/iznanka/textures/entity/vecna_reborn.png')
               assert int.from_bytes(atlas[16:20],'big') == 512 and int.from_bytes(atlas[20:24],'big') == 512, 'Vecna atlas resolution'
               assert 'data/iznanka/advancement/story/crossing.json' in names

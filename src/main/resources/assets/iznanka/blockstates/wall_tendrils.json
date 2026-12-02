@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "iznanka:block/wall_tendrils"
+    },
+    "facing=down": {
+      "model": "iznanka:block/wall_tendrils",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "iznanka:block/wall_tendrils",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "iznanka:block/wall_tendrils",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iznanka:block/wall_tendrils",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iznanka:block/wall_tendrils",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

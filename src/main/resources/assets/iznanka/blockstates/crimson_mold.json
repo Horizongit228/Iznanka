@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "iznanka:block/crimson_mold"
+    },
+    "facing=down": {
+      "model": "iznanka:block/crimson_mold",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "iznanka:block/crimson_mold",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "iznanka:block/crimson_mold",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iznanka:block/crimson_mold",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iznanka:block/crimson_mold",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

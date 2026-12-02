@@ -2069,5 +2069,89 @@
     "low": "341020",
     "high": "ba4b65",
     "frames": 8
+  },
+  {
+    "id": "flesh_nest",
+    "style": "cell",
+    "low": "260b13",
+    "high": "9b2540",
+    "frames": 8
+  },
+  {
+    "id": "tendon_web",
+    "style": "vein",
+    "low": "210a10",
+    "high": "ad3748",
+    "frames": 8
+  },
+  {
+    "id": "bone_arch",
+    "style": "layer",
+    "low": "34272b",
+    "high": "a08b83",
+    "frames": 1
+  },
+  {
+    "id": "spore_pillar",
+    "style": "spore",
+    "low": "39121e",
+    "high": "ce6270",
+    "frames": 8
+  },
+  {
+    "id": "pulsing_heart_mass",
+    "style": "core",
+    "low": "330a14",
+    "high": "f34454",
+    "frames": 8
+  },
+  {
+    "id": "wall_tendrils",
+    "style": "bark",
+    "low": "20070f",
+    "high": "aa1e39",
+    "frames": 8
+  },
+  {
+    "id": "infected_lamp",
+    "style": "core",
+    "low": "280b14",
+    "high": "db3346",
+    "frames": 8
+  },
+  {
+    "id": "eye_cluster",
+    "style": "core",
+    "low": "290912",
+    "high": "e64458",
+    "frames": 8
+  },
+  {
+    "id": "hive_curtain",
+    "style": "cell",
+    "low": "260b13",
+    "high": "913047",
+    "frames": 8
+  },
+  {
+    "id": "rotting_root_bundle",
+    "style": "bark",
+    "low": "210c12",
+    "high": "8f4a51",
+    "frames": 8
+  },
+  {
+    "id": "vein_column",
+    "style": "vein",
+    "low": "250911",
+    "high": "a92c46",
+    "frames": 8
+  },
+  {
+    "id": "crimson_mold",
+    "style": "spore",
+    "low": "2c0d19",
+    "high": "b54863",
+    "frames": 6
   }
 ]

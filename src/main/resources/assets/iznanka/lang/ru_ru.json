@@ -943,5 +943,17 @@
   "transition.iznanka.enter": "По ту сторону…",
   "transition.iznanka.exit": "Возвращение…",
   "story.iznanka.vecna_phase_2": "Векна: Ты слышишь их?",
-  "story.iznanka.vecna_phase_3": "Векна: Ты не покинешь мою память."
+  "story.iznanka.vecna_phase_3": "Векна: Ты не покинешь мою память.",
+  "block.iznanka.flesh_nest": "Гнездо улья",
+  "block.iznanka.tendon_web": "Сеть сухожилий",
+  "block.iznanka.bone_arch": "Костяная арка",
+  "block.iznanka.spore_pillar": "Споровый столб",
+  "block.iznanka.pulsing_heart_mass": "Пульсирующее сердце",
+  "block.iznanka.wall_tendrils": "Настенные щупальца",
+  "block.iznanka.infected_lamp": "Заражённый светильник",
+  "block.iznanka.eye_cluster": "Скопление глаз",
+  "block.iznanka.hive_curtain": "Завеса улья",
+  "block.iznanka.rotting_root_bundle": "Пучок гнилых корней",
+  "block.iznanka.vein_column": "Колонна из вен",
+  "block.iznanka.crimson_mold": "Багровая плесень"
 }

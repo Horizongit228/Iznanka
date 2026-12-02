@@ -6,8 +6,8 @@ public final class LivingAtmosphere {
     public static double pulse(){
         var world=MinecraftClient.getInstance().world;
         if(world==null)return 0;
-        long phase=Math.floorMod(world.getTime(),100);
-        return phase<7?(1-phase/7.0)*0.15:0;
+        long phase=Math.floorMod(world.getTime(),40);
+        return phase<5?(1-phase/5.0)*0.09:0;
     }
     public static Vec3d fogColor(){
         var world=MinecraftClient.getInstance().world;

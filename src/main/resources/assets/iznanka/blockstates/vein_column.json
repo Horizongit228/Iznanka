@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "iznanka:block/vein_column"
+    },
+    "facing=down": {
+      "model": "iznanka:block/vein_column",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "iznanka:block/vein_column",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "iznanka:block/vein_column",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iznanka:block/vein_column",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iznanka:block/vein_column",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

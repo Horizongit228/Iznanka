@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "iznanka:block/rotting_root_bundle"
+    },
+    "facing=down": {
+      "model": "iznanka:block/rotting_root_bundle",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "iznanka:block/rotting_root_bundle",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "iznanka:block/rotting_root_bundle",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iznanka:block/rotting_root_bundle",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iznanka:block/rotting_root_bundle",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

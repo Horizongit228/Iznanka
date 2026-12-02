@@ -241,7 +241,7 @@ tasks.register('generateIznankaTextures') {
         project.ext.paintVecnaAtlas(output.get().asFile)
         project.ext.paintStoryItems(output.get().asFile)
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
-        if(entries.size()!=234) throw new GradleException('Unexpected number of Iznanka textures')
+        if(entries.size()!=246) throw new GradleException('Unexpected number of Iznanka textures')
     }
 }
 project.sourceSets.main.resources.srcDir(project.files(output).builtBy(project.tasks.named('generateIznankaTextures')))

@@ -53,16 +53,16 @@ public final class RuinsLore {
     }
     public static Item reward(String family,boolean second){
         return switch(family){
-            case "village" -> second?Items.BREAD:Items.THE VILLAGERS VANISHED TOGETHER. EVERY CLOCK STOPPED. SOMEONE KEPT RECORDING THEIR NAMES.;
-            case "mine" -> second?Items.RAW_IRON:Items.ROOTS PIERCED THE ROCK FROM BELOW. THE MINERS HEARD EACH OTHER'S VOICES AFTER THE COLLAPSE.;
-            case "stronghold" -> second?Items.ENDER_PEARL:Items.THE PORTAL DOES NOT LEAD HOME. THE SEAL HOLDS EVERY DOOR EXCEPT THE ONE JOINING THE TWO REFLECTIONS.;
-            case "temple" -> second?Items.GOLD_INGOT:Items.THE SIGNS PREDATE VECNA. THEY DESCRIBE A MIND THAT REMEMBERS THE WORLD BEFORE THE RIFT.;
-            case "mansion" -> second?Items.EMERALD:Items.WE THOUGHT WE HEARD GHOSTS. THEY REPEATED WORDS WE HAD NOT YET SPOKEN.;
-            case "ancient" -> second?Items.ECHO_SHARD:Items.BENEATH THE CITY SLEEPS NOT A CREATURE BUT A NETWORK. VECNA LEARNED TO LISTEN; THE NETWORK LISTENS TO HIM TOO.;
-            case "ocean" -> second?Items.PRISMARINE_SHARD:Items.THERE IS NO SILENCE BELOW. THE WATER CARRIES THE SAME SIGNAL IN EVERY DIRECTION.;
-            case "trial" -> second?Items.COPPER_INGOT:Items.THE CHAMBERS WERE BUILT TO TEST WHAT CANNOT DIE. THE FINAL TRIAL REMAINED OPEN.;
-            case "outpost" -> second?Items.ARROW:Items.ON THE LAST EVENING A GUARD SAW HIS SHADOW BEYOND THE WALL. IT MOVED FIRST.;
-            case "other" -> second?Items.REDSTONE:Items.RIFTS ARE NOT WOUNDS IN THE WORLD. THEY ARE ITS MEMORIES. NOT ALL OF THEM BELONG TO US.;
+            case "village" -> second ? Items.IRON_INGOT : Items.BREAD;
+            case "mine" -> second ? Items.TORCH : Items.RAW_IRON;
+            case "stronghold" -> second ? Items.OBSIDIAN : Items.ENDER_PEARL;
+            case "temple" -> second ? Items.AMETHYST_SHARD : Items.GOLD_INGOT;
+            case "mansion" -> second ? Items.BOOK : Items.EMERALD;
+            case "ancient" -> second ? Items.AMETHYST_SHARD : Items.ECHO_SHARD;
+            case "ocean" -> second ? Items.GOLD_INGOT : Items.PRISMARINE_SHARD;
+            case "trial" -> second ? Items.TRIAL_KEY : Items.COPPER_INGOT;
+            case "outpost" -> second ? Items.IRON_INGOT : Items.ARROW;
+            case "other" -> second ? Items.AMETHYST_SHARD : Items.REDSTONE;
             default -> Items.AMETHYST_SHARD;
         };
     }
