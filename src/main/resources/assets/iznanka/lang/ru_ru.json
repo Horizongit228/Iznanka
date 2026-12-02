@@ -1016,7 +1016,7 @@
   "mirror.iznanka.invalid": "Выбери загруженную область Верхнего мира до 32768 блоков. Проверь размер и очередь.",
   "mirror.iznanka.queued": "В очередь отражения добавлено блоков: %s.",
   "block.iznanka.rift_membrane": "Мембрана разлома",
-  "rift.iznanka.not_found": "Не найден действующий разлом с безопасным входом. Исследуй новые территории Верхнего мира.",
+  "rift.iznanka.not_found": "Нет безопасной площадки для разлома в загруженных чанках. Перейди на открытую сушу и повтори /iznanka rift teleport.",
   "rift.iznanka.found": "Разлом найден: %s, %s, %s.",
   "entity.iznanka.demogorgon": "Демогоргон",
   "item.iznanka.demogorgon_spawn_egg": "Яйцо призыва: Демогоргон",
@@ -1073,5 +1073,6 @@
   "advancement.iznanka.curse_started.title": "Бой часов",
   "advancement.iznanka.curse_started.description": "Стать целью Векны.",
   "advancement.iznanka.curse_escaped.title": "Дорога домой",
-  "advancement.iznanka.curse_escaped.description": "Разорви проклятие музыкой."
+  "advancement.iznanka.curse_escaped.description": "Разорви проклятие музыкой.",
+  "rift.iznanka.disabled": "Естественная генерация разломов отключена. /iznanka settings natural_rifts 1"
 }

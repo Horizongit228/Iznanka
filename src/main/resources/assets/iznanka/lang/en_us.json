@@ -1016,7 +1016,7 @@
   "mirror.iznanka.invalid": "Select a loaded Overworld area of at most 32768 blocks. Check bounds and queue capacity.",
   "mirror.iznanka.queued": "Queued %s blocks for reflection.",
   "block.iznanka.rift_membrane": "Rift Membrane",
-  "rift.iznanka.not_found": "No active rift with a safe entrance found. Explore more of the Overworld.",
+  "rift.iznanka.not_found": "No safe rift site in loaded chunks. Move to open land and retry /iznanka rift teleport.",
   "rift.iznanka.found": "Rift found: %s, %s, %s.",
   "entity.iznanka.demogorgon": "Demogorgon",
   "item.iznanka.demogorgon_spawn_egg": "Demogorgon Spawn Egg",
@@ -1073,5 +1073,6 @@
   "advancement.iznanka.curse_started.title": "The Chimes",
   "advancement.iznanka.curse_started.description": "Become Vecna's target.",
   "advancement.iznanka.curse_escaped.title": "The Way Home",
-  "advancement.iznanka.curse_escaped.description": "Break the curse with music."
+  "advancement.iznanka.curse_escaped.description": "Break the curse with music.",
+  "rift.iznanka.disabled": "Natural rift generation is disabled. /iznanka settings natural_rifts 1"
 }

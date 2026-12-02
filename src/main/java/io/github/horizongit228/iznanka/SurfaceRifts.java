@@ -73,10 +73,9 @@ public final class SurfaceRifts {
         var q=QUEUE.get(world);if(q==null||q.isEmpty())return;
         var it=q.iterator();ChunkPos cp=it.next();it.remove();
         WorldChunk chunk=world.getChunkManager().getWorldChunk(cp.x,cp.z);if(chunk==null)return;
-        var done=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_surface_rift_sites_v2");
+        var done=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_surface_rift_sites_v3");
         if(done.contains(cp.toLong()))return;
-        RiftSite.generate(world,cp);
-        done.add(cp.toLong());chunk.setNeedsSaving(true);
+        if(RiftSite.generate(world,cp)!=null){done.add(cp.toLong());chunk.setNeedsSaving(true);}
     }
     private static final class Gate extends TallPlantBlock {
         Gate(Settings settings){super(settings);}

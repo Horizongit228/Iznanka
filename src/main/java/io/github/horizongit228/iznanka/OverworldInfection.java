@@ -33,7 +33,10 @@ public final class OverworldInfection {
     }
     public static void notice(World world,BlockPos pos,BlockState state){
         if((SurfaceRifts.GATE!=null&&state.isOf(SurfaceRifts.GATE)&&state.get(Properties.DOUBLE_BLOCK_HALF)==DoubleBlockHalf.LOWER||RiftSite.isSource(state))&&world instanceof ServerWorld sw&&world.getRegistryKey().equals(World.OVERWORLD))
-            SOURCES.computeIfAbsent(sw,w->new LinkedHashSet<>()).add(pos.toImmutable());
+            {
+                SOURCES.computeIfAbsent(sw,w->new LinkedHashSet<>()).add(pos.toImmutable());
+                if(RiftSite.isSource(state))RiftSite.index(sw).add(pos);
+            }
     }
     /** Immediate visible infection around a newly generated structure, then normal gradual spread. */
     static void seed(ServerWorld world,BlockPos center){
@@ -54,7 +57,7 @@ public final class OverworldInfection {
                 BlockPos above=p.up();
                 if(!world.getBlockState(above).isAir()&&!world.getBlockState(above).isOf(RiftSite.MEMBRANE))continue;
                 world.setBlockState(p,replacement.getDefaultState(),Block.NOTIFY_LISTENERS);
-                if(d>=9&&rng.nextInt(3)==0&&world.getBlockState(above).isAir()&&world.getOtherEntities(null,new Box(above)).isEmpty()){
+                if(d>9&&rng.nextInt(3)==0&&world.getBlockState(above).isAir()&&world.getOtherEntities(null,new Box(above)).isEmpty()){
                     BlockState growth=LivingEnvironment.ARTERY_ROOTS.getDefaultState().with(LivingGrowthBlock.FACING,Direction.UP);
                     if(growth.canPlaceAt(world,above))world.setBlockState(above,growth,Block.NOTIFY_LISTENERS);
                 }
@@ -116,7 +119,7 @@ public final class OverworldInfection {
                     world.spawnParticles(ParticleTypes.CRIMSON_SPORE,p.getX()+0.5,p.getY()+1.1,p.getZ()+0.5,8,0.3,0.2,0.3,0.01);
                 }else if(!infected(current))continue;
                 BlockPos up=p.up();
-                if(rng.nextInt(3)==0&&world.getBlockState(up).isAir()&&world.getOtherEntities(null,new Box(up)).isEmpty()){
+                if((!RiftSite.isSource(source)||dx*dx+dz*dz>9)&&rng.nextInt(3)==0&&world.getBlockState(up).isAir()&&world.getOtherEntities(null,new Box(up)).isEmpty()){
                     Block[] growths={LivingEnvironment.VEIN_MAT,LivingEnvironment.ARTERY_ROOTS,LivingEnvironment.CRIMSON_MOLD,LivingEnvironment.NERVE_JUNCTION,LivingEnvironment.SPORE_CLUSTER};
                     BlockState growth=growths[rng.nextInt(growths.length)].getDefaultState().with(LivingGrowthBlock.FACING,Direction.UP);
                     if(growth.canPlaceAt(world,up))world.setBlockState(up,growth,Block.NOTIFY_LISTENERS);
