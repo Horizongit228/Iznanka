@@ -140,7 +140,7 @@ tasks.register('generateIznankaTextures') {
         }
         } finally { vanilla.close() }
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
-        if(entries.size()!=206) throw new GradleException('Unexpected number of Iznanka textures')
+        if(entries.size()!=207) throw new GradleException('Unexpected number of Iznanka textures')
     }
 }
 project.sourceSets.main.resources.srcDir(project.files(output).builtBy(project.tasks.named('generateIznankaTextures')))

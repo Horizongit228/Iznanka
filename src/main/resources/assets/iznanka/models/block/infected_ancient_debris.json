@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube_column",
   "textures": {
-    "all": "iznanka:block/infected_ancient_debris"
+    "end": "iznanka:block/infected_ancient_debris_top",
+    "side": "iznanka:block/infected_ancient_debris"
   }
 }

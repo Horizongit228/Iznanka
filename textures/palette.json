@@ -1850,7 +1850,16 @@
   },
   {
     "id": "infected_ancient_debris",
-    "source": "ancient_debris",
+    "source": "ancient_debris_side",
+    "tint": "ore",
+    "style": "stone",
+    "low": "39131b",
+    "high": "ab2340",
+    "frames": 1
+  },
+  {
+    "id": "infected_ancient_debris_top",
+    "source": "ancient_debris_top",
     "tint": "ore",
     "style": "stone",
     "low": "39131b",
