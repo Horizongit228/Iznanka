@@ -172,11 +172,11 @@ public final class DemoModel extends SinglePartEntityModel<DemoEntity>{
         root.traverse().forEach(ModelPart::resetTransform);
         int action=entity.action(),timer=entity.timer();
         float wind=action==1?1-MathHelper.clamp(timer/(kind==0?22f:kind==1?12f:14f),0,1):action==2?1:action==3?MathHelper.clamp(timer/24f,0,1):0;
-        float open=0.07f+wind*0.92f+MathHelper.sin(age*0.13f)*0.035f;
+        float open=1.36f-wind*1.30f+MathHelper.sin(age*0.13f)*0.035f;
         p("head").yaw=headYaw*0.012f;p("head").pitch=headPitch*0.012f;
         for(int i=0;i<5;i++){
-            p("petal"+i).pitch=-open;
-            p("petal"+i+"tip").pitch=-open*0.3f+MathHelper.sin(age*0.18f+i)*0.045f;
+            p("petal"+i).pitch=open;
+            p("petal"+i+"tip").pitch=open*0.24f+MathHelper.sin(age*0.18f+i)*0.045f;
         }
         float walk=MathHelper.cos(limbAngle*0.6662f)*Math.min(1,limbDistance)*0.75f;
         float breath=MathHelper.sin(age*0.10f);
