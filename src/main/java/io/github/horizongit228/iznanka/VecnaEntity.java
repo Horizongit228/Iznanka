@@ -27,6 +27,15 @@ public final class VecnaEntity extends ZombieEntity {
     }
     public boolean isCasting() { return getDataTracker().get(CASTING); }
     private final ServerBossBar bar = new ServerBossBar(Text.translatable("entity.iznanka.vecna"), BossBar.Color.RED, BossBar.Style.NOTCHED_10);
+    private static final String APPARITION = "iznanka_portal_apparition";
+    public boolean isApparition() { return getCommandTags().contains(APPARITION); }
+    public void prepareApparition() {
+        addCommandTag(APPARITION);
+        setNoAi(true);
+        setInvulnerable(true);
+        setSilent(true);
+        setNoGravity(true);
+    }
     private int cooldown = 100;
     private int warning = 0;
     private UUID cursed;
@@ -41,12 +50,13 @@ public final class VecnaEntity extends ZombieEntity {
                 .add(EntityAttributes.ZOMBIE_SPAWN_REINFORCEMENTS, 0);
     }
     @Override protected boolean burnsInDaylight() { return false; }
-    @Override public void onStartedTrackingBy(ServerPlayerEntity player) { super.onStartedTrackingBy(player); bar.addPlayer(player); }
+    @Override public void onStartedTrackingBy(ServerPlayerEntity player) { super.onStartedTrackingBy(player); if (!isApparition()) bar.addPlayer(player); }
     @Override public void onStoppedTrackingBy(ServerPlayerEntity player) { super.onStoppedTrackingBy(player); bar.removePlayer(player); }
 
     @Override public void tick() {
         super.tick();
         if (!(getWorld() instanceof ServerWorld world)) return;
+        if (isApparition()) { if(age>=100) discard(); return; }
         if (!isAlive()) { getDataTracker().set(CASTING, false); return; }
         bar.setPercent(getHealth()/getMaxHealth());
         if (warning > 0) {

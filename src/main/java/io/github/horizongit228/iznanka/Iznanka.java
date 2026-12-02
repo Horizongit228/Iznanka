@@ -397,6 +397,7 @@ public final class Iznanka implements ModInitializer {
         InfectedTools.register();
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
         LivingEnvironment.register();
+        NetherIgnitionScene.register();
         IznankaTabs.register();
         ServerChunkEvents.CHUNK_LOAD.register(Iznanka::corrupt);
         ServerTickEvents.END_WORLD_TICK.register(Iznanka::atmosphere);

@@ -1,8 +1,9 @@
-apply from: 'gradle/vecna-atlas.gradle'
 import groovy.json.JsonSlurper
 import java.awt.image.BufferedImage
 import javax.imageio.ImageIO
 import java.util.zip.ZipFile
+
+apply from: 'gradle/vecna-atlas.gradle'
 
 def palette = project.layout.projectDirectory.file('textures/palette.json')
 def output = project.layout.buildDirectory.dir('generated/iznankaTextures')
