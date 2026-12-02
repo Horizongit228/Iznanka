@@ -231,7 +231,7 @@ tasks.register('generateIznankaTextures') {
         println("Generated "+manifest.size()+" building variants, "+madeModels.size()+" model files and "+madeTextures.size()+" mirrored textures")
         } finally { vanilla.close() }
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
-        if(entries.size()!=212) throw new GradleException('Unexpected number of Iznanka textures')
+        if(entries.size()!=222) throw new GradleException('Unexpected number of Iznanka textures')
     }
 }
 project.sourceSets.main.resources.srcDir(project.files(output).builtBy(project.tasks.named('generateIznankaTextures')))

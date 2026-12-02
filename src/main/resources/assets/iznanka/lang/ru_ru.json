@@ -672,5 +672,18 @@
   "itemGroup.iznanka.organic": "Изнанка: органика",
   "itemGroup.iznanka.utility": "Изнанка: рабочие блоки",
   "itemGroup.iznanka.tools": "Изнанка: инструменты",
-  "itemGroup.iznanka.story": "Изнанка: сюжет"
+  "itemGroup.iznanka.story": "Изнанка: сюжет",
+  "block.iznanka.clinging_vines": "Настенные живые лианы",
+  "block.iznanka.hanging_tendrils": "Свисающие щупальца",
+  "block.iznanka.vein_mat": "Сеть живых корней",
+  "block.iznanka.hive_bulb": "Пульсирующий нарост",
+  "block.iznanka.spore_blossom": "Споровый цветок",
+  "block.iznanka.rib_cage": "Рёбра улья",
+  "block.iznanka.hive_egg": "Яйцо улья",
+  "block.iznanka.organic_rift": "Органический разлом",
+  "block.iznanka.red_root_spike": "Багровый корневой шип",
+  "block.iznanka.webbed_membrane": "Живая перепонка",
+  "advancement.iznanka.living_rift.title": "Живая дверь",
+  "advancement.iznanka.living_rift.description": "Воспользуйся органическим разломом.",
+  "story.iznanka.living_rift": "Разлом дышит. Похоже, Изнанка сама решает, кому позволено пройти."
 }

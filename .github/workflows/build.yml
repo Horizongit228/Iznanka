@@ -44,6 +44,9 @@ jobs:
               for t in tools:
                   assert 'assets/iznanka/models/item/'+t['id']+'.json' in names, t['id']
               print(f'Checked {len(buildings)} building variants and {len(tools)} tool/material models')
+              for growth in ["clinging_vines","hanging_tendrils","vein_mat","hive_bulb","spore_blossom","rib_cage","hive_egg","organic_rift","red_root_spike","webbed_membrane"]:
+                  assert 'assets/iznanka/models/block/'+growth+'.json' in names, growth
+                  assert 'assets/iznanka/blockstates/'+growth+'.json' in names, growth
               assert 'assets/iznanka/textures/entity/vecna.png' in names
               assert 'data/iznanka/advancement/story/crossing.json' in names
               print(f'Checked {len(palette)} block textures and Vecna atlas')

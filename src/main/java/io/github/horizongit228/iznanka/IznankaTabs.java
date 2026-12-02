@@ -10,7 +10,7 @@ public final class IznankaTabs {
     private static final Set<String> ORGANIC=Set.of("flesh_block","vein_block","pulsing_membrane","spore_sac","hive_core","rift_mass","blood_crystal","living_tendril_block","red_ichor_block","hive_shell","hive_nodule","ember_veins","living_heartstone","spore_carpet_block","hive_resin","black_mycelium","fossilized_tendrils","hive_bone");
     private static String category(String id){
         if(UTILITY.contains(id))return "utility";
-        if(ORGANIC.contains(id))return "organic";
+        if(ORGANIC.contains(id)||LivingEnvironment.GROWTHS.contains(net.minecraft.registry.Registries.BLOCK.get(Iznanka.id(id))))return "organic";
         if(NATURAL.contains(id))return "main";
         if(id.startsWith("mirror_")||id.contains("planks")||id.contains("brick")||id.contains("door")||id.contains("wool")||id.contains("concrete")||id.contains("slab")||id.contains("terracotta"))return "building";
         return "main";

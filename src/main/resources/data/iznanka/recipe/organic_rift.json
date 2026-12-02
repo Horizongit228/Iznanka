@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TFT",
+    "FRF",
+    "TFT"
+  ],
+  "key": {
+    "T": {
+      "item": "iznanka:living_tendril_block"
+    },
+    "F": {
+      "item": "iznanka:flesh_block"
+    },
+    "R": {
+      "item": "iznanka:rift_mass"
+    }
+  },
+  "result": {
+    "id": "iznanka:organic_rift",
+    "count": 1
+  }
+}

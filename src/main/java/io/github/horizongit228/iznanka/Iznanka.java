@@ -395,6 +395,7 @@ public final class Iznanka implements ModInitializer {
         MirrorBuildingBlocks.registerExtra();
         InfectedTools.register();
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
+        LivingEnvironment.register();
         IznankaTabs.register();
         ServerChunkEvents.CHUNK_LOAD.register(Iznanka::corrupt);
         ServerTickEvents.END_WORLD_TICK.register(Iznanka::atmosphere);
@@ -513,7 +514,7 @@ public final class Iznanka implements ModInitializer {
         return true;
     }
 
-    private static boolean travel(ServerPlayerEntity player) {
+    static boolean travel(ServerPlayerEntity player) {
         ServerWorld from = player.getServerWorld();
         RegistryKey<World> key;
         if (from.getRegistryKey().equals(World.OVERWORLD)) key = UPSIDE_DOWN;
@@ -567,9 +568,7 @@ public final class Iznanka implements ModInitializer {
         for (ServerPlayerEntity player : world.getPlayers()) {
             world.spawnParticles(player, ParticleTypes.ASH, false, player.getX(), player.getY()+2, player.getZ(), 25, 7,3,7,0.015);
             world.spawnParticles(player, ParticleTypes.CRIMSON_SPORE, false, player.getX(), player.getY()+1, player.getZ(), 12, 6,2,6,0.01);
-            if (world.getTime()%200==0 && world.getRandom().nextInt(3)==0) {
-                world.playSound(null, player.getBlockPos(), SoundEvents.ENTITY_LIGHTNING_BOLT_THUNDER, SoundCategory.AMBIENT, 0.45f, 0.65f);
-            }
+
         }
     }
 }

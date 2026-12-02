@@ -1915,5 +1915,75 @@
     "high": "a42032",
     "frames": 1,
     "copyAnimation": true
+  },
+  {
+    "id": "clinging_vines",
+    "style": "bark",
+    "low": "21090e",
+    "high": "a12738",
+    "frames": 8
+  },
+  {
+    "id": "hanging_tendrils",
+    "style": "vein",
+    "low": "290a10",
+    "high": "a91d31",
+    "frames": 8
+  },
+  {
+    "id": "vein_mat",
+    "style": "vein",
+    "low": "20090c",
+    "high": "a12233",
+    "frames": 6
+  },
+  {
+    "id": "hive_bulb",
+    "style": "cell",
+    "low": "3e0c15",
+    "high": "da2b42",
+    "frames": 8
+  },
+  {
+    "id": "spore_blossom",
+    "style": "spore",
+    "low": "39101c",
+    "high": "c54b65",
+    "frames": 6
+  },
+  {
+    "id": "rib_cage",
+    "style": "layer",
+    "low": "3b1016",
+    "high": "9f4f56",
+    "frames": 1
+  },
+  {
+    "id": "hive_egg",
+    "style": "cell",
+    "low": "35101a",
+    "high": "b12d43",
+    "frames": 8
+  },
+  {
+    "id": "organic_rift",
+    "style": "rift",
+    "low": "190812",
+    "high": "f51e3d",
+    "frames": 12
+  },
+  {
+    "id": "red_root_spike",
+    "style": "bark",
+    "low": "2a090d",
+    "high": "a62538",
+    "frames": 1
+  },
+  {
+    "id": "webbed_membrane",
+    "style": "cell",
+    "low": "2b0b17",
+    "high": "b32a43",
+    "frames": 8
   }
 ]

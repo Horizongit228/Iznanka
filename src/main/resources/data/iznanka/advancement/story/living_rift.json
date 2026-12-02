@@ -1,0 +1,25 @@
+{
+  "parent": "iznanka:story/crossing",
+  "display": {
+    "icon": {
+      "id": "iznanka:organic_rift"
+    },
+    "title": {
+      "translate": "advancement.iznanka.living_rift.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.living_rift.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "iznanka:story/living_rift"
+  }
+}

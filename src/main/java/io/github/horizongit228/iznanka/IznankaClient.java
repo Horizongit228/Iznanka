@@ -14,7 +14,7 @@ public final class IznankaClient implements ClientModInitializer {
         DimensionRenderingRegistry.registerDimensionEffects(Iznanka.id("upside_down"),
                 new DimensionEffects(Float.NaN, false, DimensionEffects.SkyType.NONE, false, true) {
                     @Override public Vec3d adjustFogColor(Vec3d color,float sunHeight) {
-                        return new Vec3d(0.27,0.012,0.023);
+                        return LivingAtmosphere.fogColor();
                     }
                     @Override public boolean useThickFog(int x,int z) { return true; }
                 });
@@ -23,6 +23,7 @@ public final class IznankaClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlocks(RenderLayer.getTranslucent(), Iznanka.INFECTED_ICE, Iznanka.INFECTED_FROSTED_ICE);
         MirrorBuildingBlocks.CUTOUT.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getCutout()));
         MirrorBuildingBlocks.TRANSLUCENT.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getTranslucent()));
+        LivingEnvironment.GROWTHS.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getCutout()));
         MirrorFluidVisuals.register();
         EntityModelLayerRegistry.registerModelLayer(VecnaModel.LAYER, VecnaModel::modelData);
         EntityRendererRegistry.register(Iznanka.VECNA, VecnaRenderer::new);

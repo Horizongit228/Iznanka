@@ -672,5 +672,18 @@
   "itemGroup.iznanka.organic": "Iznanka: Hive",
   "itemGroup.iznanka.utility": "Iznanka: Workstations",
   "itemGroup.iznanka.tools": "Iznanka: Tools",
-  "itemGroup.iznanka.story": "Iznanka: Story"
+  "itemGroup.iznanka.story": "Iznanka: Story",
+  "block.iznanka.clinging_vines": "Clinging Vines",
+  "block.iznanka.hanging_tendrils": "Hanging Tendrils",
+  "block.iznanka.vein_mat": "Living Root Network",
+  "block.iznanka.hive_bulb": "Pulsing Hive Bulb",
+  "block.iznanka.spore_blossom": "Spore Blossom",
+  "block.iznanka.rib_cage": "Hive Ribs",
+  "block.iznanka.hive_egg": "Hive Egg",
+  "block.iznanka.organic_rift": "Organic Rift",
+  "block.iznanka.red_root_spike": "Crimson Root Spike",
+  "block.iznanka.webbed_membrane": "Living Webbed Membrane",
+  "advancement.iznanka.living_rift.title": "A Living Door",
+  "advancement.iznanka.living_rift.description": "Travel through an organic rift.",
+  "story.iznanka.living_rift": "The rift breathes. The Upside Down seems to decide who may pass."
 }
