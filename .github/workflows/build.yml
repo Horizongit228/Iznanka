@@ -104,6 +104,13 @@ jobs:
                   for action in ['ambient','hurt','death','attack']:
                       path = 'assets/iznanka/sounds/vecna/'+mob+'_'+action+'.ogg'
                       assert path in names and z.read(path)[:4] == b'OggS'
+              for tex in ['clock_wood','clock_face','clock_pendulum']:
+                  assert 'assets/iznanka/textures/block/'+tex+'.png' in names
+              assert 'assets/iznanka/textures/gui/clock_vision.png' in names
+              assert 'assets/iznanka/blockstates/grandfather_clock.json' in names
+              for action in ['chime','whisper','heartbeat','melody']:
+                  path = 'assets/iznanka/sounds/vecna/curse_'+action+'.ogg'
+                  assert path in names and z.read(path)[:4] == b'OggS'
               atlas = z.read('assets/iznanka/textures/entity/vecna_reborn.png')
               assert int.from_bytes(atlas[16:20],'big') == 512 and int.from_bytes(atlas[20:24],'big') == 512, 'Vecna atlas resolution'
               assert 'data/iznanka/advancement/story/crossing.json' in names

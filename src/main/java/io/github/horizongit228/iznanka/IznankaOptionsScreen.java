@@ -13,8 +13,8 @@ public final class IznankaOptionsScreen extends Screen {
         return Text.translatable("config.iznanka."+id).append(": ").append(id.equals("fog_percent")?Text.literal(value+"%"):Text.translatable(value==0?"options.off":"options.on"));
     }
     @Override protected void init(){
-        int y=height/2-57;
-        for(String id:new String[]{"fog_percent","flashes","infected_mobs"}){
+        int y=height/2-68;
+        for(String id:new String[]{"fog_percent","flashes","infected_mobs","curse_visions"}){
             addDrawableChild(ButtonWidget.builder(label(id),button->{
                 int old=IznankaSettings.VISUAL.get(id);
                 IznankaSettings.VISUAL.set(id,id.equals("fog_percent")?(old+25)%225:1-old);
@@ -25,8 +25,8 @@ public final class IznankaOptionsScreen extends Screen {
     }
     @Override public void render(DrawContext ctx,int mouseX,int mouseY,float delta){
         super.render(ctx,mouseX,mouseY,delta);
-        ctx.drawCenteredTextWithShadow(textRenderer,title,width/2,height/2-81,0xffdcb3bc);
-        ctx.drawCenteredTextWithShadow(textRenderer,Text.translatable("config.iznanka.server_hint"),width/2,height/2+57,0xffc7a6ad);
+        ctx.drawCenteredTextWithShadow(textRenderer,title,width/2,height/2-92,0xffdcb3bc);
+        ctx.drawCenteredTextWithShadow(textRenderer,Text.translatable("config.iznanka.server_hint"),width/2,height/2+73,0xffc7a6ad);
     }
     @Override public void close(){if(client!=null)client.setScreen(parent);}
     @Override public boolean shouldPause(){return parent!=null&&parent.shouldPause();}

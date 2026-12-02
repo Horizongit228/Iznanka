@@ -70,6 +70,7 @@ public final class HiveSurvival {
     private static HivePressureState data(ServerPlayerEntity p){
         return p.getServerWorld().getServer().getOverworld().getPersistentStateManager().getOrCreate(HivePressureState.TYPE,"iznanka_hive_pressure");
     }
+    public static int pressure(ServerPlayerEntity p){return data(p).get(p.getUuid());}
     private static void send(ServerPlayerEntity p){
         if(ServerPlayNetworking.canSend(p,Status.ID))ServerPlayNetworking.send(p,new Status(data(p).get(p.getUuid()),HiveZones.region(p.getBlockPos())));
     }

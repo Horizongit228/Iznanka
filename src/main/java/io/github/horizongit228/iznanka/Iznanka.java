@@ -406,6 +406,7 @@ public final class Iznanka implements ModInitializer {
         HiveZones.register();
         HiveSurvival.register();
         DemoCreatures.register();
+        CurseContent.register();
         RuinsLore.register();
         RiftTransition.register();
         NetherIgnitionScene.register();
@@ -438,6 +439,7 @@ public final class Iznanka implements ModInitializer {
                 .then(SettingsCommands.settings())
                 .then(SettingsCommands.mirror())
                 .then(RiftSite.command())
+                .then(VecnaCurse.command())
                 .then(CommandManager.literal("travel").executes(context ->
                     travel(context.getSource().getPlayerOrThrow()) ? 1 : 0))));
     }

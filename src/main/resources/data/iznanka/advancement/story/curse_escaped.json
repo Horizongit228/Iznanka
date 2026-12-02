@@ -1,0 +1,22 @@
+{
+  "parent": "iznanka:story/curse_started",
+  "display": {
+    "icon": {
+      "id": "iznanka:memory_player"
+    },
+    "title": {
+      "translate": "advancement.iznanka.curse_escaped.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.curse_escaped.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

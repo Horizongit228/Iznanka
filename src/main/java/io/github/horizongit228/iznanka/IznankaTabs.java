@@ -41,6 +41,7 @@ public final class IznankaTabs {
         group("tools",InfectedTools.ITEMS.get(1),InfectedTools.ITEMS);
         var story=new ArrayList<Item>(List.of(Iznanka.RIFT_KEY,Iznanka.ECHO_FRAGMENT,Iznanka.HIVE_SIGNAL,Iznanka.FRACTURED_SEAL,Iznanka.MEMORY_ANCHOR,Iznanka.VECNA_EGG));
         story.addAll(RuinsLore.ITEMS);
+        story.add(CurseContent.CLOCK_ITEM);story.add(CurseContent.PLAYER);
         group("story",Iznanka.RIFT_KEY,story);
         group("survival",HiveSurvival.SPORE_FILTER,HiveSurvival.ITEMS);
         group("creatures",DemoCreatures.EGGS.get(0),DemoCreatures.EGGS);

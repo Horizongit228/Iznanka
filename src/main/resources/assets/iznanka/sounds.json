@@ -118,5 +118,29 @@
     "sounds": [
       "iznanka:vecna/demobat_attack"
     ]
+  },
+  "curse.chime": {
+    "subtitle": "subtitles.iznanka.curse.chime",
+    "sounds": [
+      "iznanka:vecna/curse_chime"
+    ]
+  },
+  "curse.whisper": {
+    "subtitle": "subtitles.iznanka.curse.whisper",
+    "sounds": [
+      "iznanka:vecna/curse_whisper"
+    ]
+  },
+  "curse.heartbeat": {
+    "subtitle": "subtitles.iznanka.curse.heartbeat",
+    "sounds": [
+      "iznanka:vecna/curse_heartbeat"
+    ]
+  },
+  "curse.melody": {
+    "subtitle": "subtitles.iznanka.curse.melody",
+    "sounds": [
+      "iznanka:vecna/curse_melody"
+    ]
   }
 }

@@ -1,0 +1,22 @@
+{
+  "parent": "iznanka:story/crossing",
+  "display": {
+    "icon": {
+      "id": "iznanka:grandfather_clock"
+    },
+    "title": {
+      "translate": "advancement.iznanka.curse_started.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.curse_started.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

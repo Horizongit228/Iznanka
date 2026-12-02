@@ -52,7 +52,9 @@ public final class RuinedStructures {
         barrel.setStack(11,new ItemStack(RuinsLore.reward(family,false),1+rng.nextInt(3)));
         barrel.setStack(15,new ItemStack(RuinsLore.reward(family,true),1));
         barrel.setStack(22,new ItemStack(Iznanka.ECHO_FRAGMENT));
-        barrel.markDirty();return true;
+        barrel.markDirty();
+        if(rng.nextInt(3)==0)CurseContent.placeNear(world,p);
+        return true;
     }
     private static boolean decorate(ServerWorld world,BlockPos p,Random rng){
         if(!vacant(world,p))return false;

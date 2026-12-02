@@ -111,6 +111,7 @@ public final class VecnaEntity extends ZombieEntity {
         if (cooldown>0) { cooldown--; return; }
         if (getTarget() instanceof PlayerEntity player && player.isAlive() && !player.isCreative()
                 && !player.isSpectator() && squaredDistanceTo(player)<24*24 && canSee(player)) {
+            if(player instanceof ServerPlayerEntity sp)VecnaCurse.begin(sp,false);
             cursed=player.getUuid();
             warning=combatPhase==3?34:44;
             getDataTracker().set(CASTING, true);

@@ -32,6 +32,7 @@ public final class IznankaClient implements ClientModInitializer {
         MirrorFluidVisuals.register();
         RiftTransitionHud.register();
         HiveStatusHud.register();
+        CurseHud.register();
         EntityRendererRegistry.register(HiveSurvival.CRAWLER,HiveCrawlerRenderer::new);
         for(int i=0;i<3;i++){
             final int kind=i;

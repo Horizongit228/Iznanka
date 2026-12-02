@@ -1,0 +1,53 @@
+import java.awt.image.BufferedImage
+import java.awt.Color
+import javax.imageio.ImageIO
+ext.paintCurseArt = { File root ->
+    File out=new File(root,'assets/iznanka/textures/block');out.mkdirs()
+    def wood=new BufferedImage(32,32,BufferedImage.TYPE_INT_RGB)
+    for(int y=0;y<32;y++)for(int x=0;x<32;x++){
+        int grain=(int)(9*Math.sin(x*1.7+Math.sin(y*.3)) + 5*Math.sin(x*.49+y*.05))
+        wood.setRGB(x,y,new Color(54+grain,28+grain,25+grain).getRGB())
+    }
+    ImageIO.write(wood,'PNG',new File(out,'clock_wood.png'))
+    for(String name:['clock_face','clock_pendulum']){
+        def img=new BufferedImage(32,32*24,BufferedImage.TYPE_INT_RGB)
+        def g=img.createGraphics()
+        for(int frame=0;frame<24;frame++){
+            int y=frame*32
+            g.drawImage(wood,0,y,null)
+            g.setColor(new Color(28,15,16));g.fillRect(2,y+2,28,28)
+            g.setColor(new Color(111,75,46));g.drawRect(2,y+2,27,27)
+            if(name=='clock_face'){
+                g.setColor(new Color(172,134,85));g.fillOval(3,y+3,26,26)
+                g.setColor(new Color(53,26,22));g.drawOval(3,y+3,25,25)
+                for(int n=0;n<12;n++){
+                    double angle=n*Math.PI/6
+                    int xx=(int)Math.round(15.5+10*Math.sin(angle)),yy=(int)Math.round(15.5-10*Math.cos(angle))
+                    g.fillRect(xx-1,y+yy-1,2,2)
+                }
+                double angle=frame*Math.PI/12
+                g.drawLine(16,y+16,(int)(16+9*Math.sin(angle)),y+(int)(16-9*Math.cos(angle)))
+                g.drawLine(16,y+16,20,y+20);g.fillRect(15,y+15,3,3)
+            }else{
+                g.setColor(new Color(14,9,13));g.fillRect(5,y+3,22,25)
+                int x=(int)Math.round(16+6*Math.sin(frame*Math.PI/12))
+                g.setColor(new Color(178,127,63));g.drawLine(16,y+4,x,y+22);g.fillOval(x-4,y+19,8,7)
+                g.setColor(new Color(220,177,102));g.drawOval(x-3,y+20,6,5)
+            }
+        }
+        g.dispose();ImageIO.write(img,'PNG',new File(out,name+'.png'))
+    }
+    def vision=new BufferedImage(64,128,BufferedImage.TYPE_INT_ARGB)
+    def g=vision.createGraphics()
+    g.setColor(new Color(38,13,18,235));g.fillRect(8,9,48,116)
+    g.setColor(new Color(85,39,39));g.fillRect(4,4,56,8);g.fillRect(2,120,60,8);g.fillRect(9,12,5,108);g.fillRect(50,12,5,108)
+    g.setColor(new Color(138,89,61));g.fillOval(12,15,40,40)
+    g.setColor(new Color(45,18,18));g.drawOval(13,16,38,38)
+    for(int n=0;n<12;n++){double a=n*Math.PI/6;g.fillRect((int)(31+16*Math.sin(a)),(int)(34-16*Math.cos(a)),2,3)}
+    g.drawLine(32,35,32,21);g.drawLine(32,35,43,38)
+    g.setColor(new Color(13,7,12));g.fillRect(16,60,32,54)
+    g.setColor(new Color(151,96,55));g.drawLine(32,62,32,96);g.fillOval(25,92,14,13)
+    g.setColor(new Color(127,26,38));g.drawLine(8,58,18,75);g.drawLine(55,30,46,48);g.drawLine(10,115,22,102)
+    g.dispose()
+    File file=new File(root,'assets/iznanka/textures/gui/clock_vision.png');file.parentFile.mkdirs();ImageIO.write(vision,'PNG',file)
+}

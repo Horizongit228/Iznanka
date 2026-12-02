@@ -463,6 +463,42 @@
       "....obRbbbeo....",
       ".....oooooo.....",
       "................"
+    ],
+    "grandfather_clock": [
+      "................",
+      "....oooooooo....",
+      "....ommohmmo....",
+      "....omhohhmo....",
+      "....omhooomo....",
+      "....omhhhhmo....",
+      "....ommhhmmo....",
+      "....oddsdddo....",
+      "....oddsdddo....",
+      "....oddsdddo....",
+      "....oddsdddo....",
+      "....odhshhdo....",
+      "....odhhhhdo....",
+      "....oddddddo....",
+      "....oooooooo....",
+      "................"
+    ],
+    "memory_player": [
+      "................",
+      "................",
+      "................",
+      "................",
+      "..oooooooooooo..",
+      "..ommmmmmmmmmo..",
+      "..ombhbbbbhbmo..",
+      "..ombhbbbbhbmo..",
+      "..ombhbbbbhbmo..",
+      "..ombhbbbbhbmo..",
+      "..ommmmmmmmmmo..",
+      "..ommmmmmRRRRo..",
+      "..oooooooooooo..",
+      "................",
+      "................",
+      "................"
     ]
   }
 }
