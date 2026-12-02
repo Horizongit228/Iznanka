@@ -74,6 +74,13 @@ jobs:
                   assert 'assets/iznanka/blockstates/'+growth+'.json' in names, growth
               assert 'assets/iznanka/textures/entity/hive_crawler.png' in names
               assert 'data/iznanka/advancement/story/heart_truth.json' in names
+              for tex in ["infected_seagrass","infected_tall_seagrass_bottom","infected_tall_seagrass_top","surface_rift_bottom","surface_rift_top"]:
+                  path = 'assets/iznanka/textures/block/'+tex+'.png'
+                  assert path in names and path+'.mcmeta' in names, tex
+                  png = z.read(path)
+                  assert int.from_bytes(png[16:20],'big') == 16 and int.from_bytes(png[20:24],'big') == 512, tex
+              for block in ['infected_seagrass','infected_tall_seagrass','surface_rift']:
+                  assert 'assets/iznanka/blockstates/'+block+'.json' in names, block
               atlas = z.read('assets/iznanka/textures/entity/vecna_reborn.png')
               assert int.from_bytes(atlas[16:20],'big') == 512 and int.from_bytes(atlas[20:24],'big') == 512, 'Vecna atlas resolution'
               assert 'data/iznanka/advancement/story/crossing.json' in names

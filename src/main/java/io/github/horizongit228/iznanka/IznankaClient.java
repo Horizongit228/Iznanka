@@ -24,6 +24,7 @@ public final class IznankaClient implements ClientModInitializer {
         MirrorBuildingBlocks.CUTOUT.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getCutout()));
         MirrorBuildingBlocks.TRANSLUCENT.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getTranslucent()));
         LivingEnvironment.GROWTHS.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getCutout()));
+        BlockRenderLayerMap.INSTANCE.putBlocks(RenderLayer.getCutout(),InfectedSeagrass.SHORT,InfectedSeagrass.TALL,SurfaceRifts.GATE);
         MirrorFluidVisuals.register();
         RiftTransitionHud.register();
         HiveStatusHud.register();

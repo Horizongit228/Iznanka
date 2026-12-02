@@ -5,11 +5,13 @@ import java.util.zip.ZipFile
 
 apply from: 'gradle/vecna-atlas.gradle'
 apply from: 'gradle/story-items.gradle'
+apply from: 'gradle/aquatic-rifts.gradle'
 
 def palette = project.layout.projectDirectory.file('textures/palette.json')
 def output = project.layout.buildDirectory.dir('generated/iznankaTextures')
 tasks.register('generateIznankaTextures') {
     inputs.file(palette)
+    inputs.file(project.layout.projectDirectory.file('gradle/aquatic-rifts.gradle'))
     inputs.file(project.layout.projectDirectory.file('textures/story_items.json'))
     inputs.file(project.layout.projectDirectory.file('gradle/story-items.gradle'))
     inputs.file(project.layout.projectDirectory.file('textures/vecna_atlas.json'))
@@ -258,6 +260,7 @@ tasks.register('generateIznankaTextures') {
         } finally { vanilla.close() }
         project.ext.paintVecnaAtlas(output.get().asFile)
         project.ext.paintStoryItems(output.get().asFile)
+        project.ext.paintAquaticRifts(output.get().asFile)
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
         if(entries.size()!=262) throw new GradleException('Unexpected number of Iznanka textures')
     }

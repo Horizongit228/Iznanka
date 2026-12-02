@@ -9,16 +9,25 @@ public final class RiftTransitionHud {
     private static long start;
     private static boolean entering;
     private RiftTransitionHud(){}
+    public static boolean hideCrosshair(){
+        if(phase<0)return false;
+        var client=MinecraftClient.getInstance();
+        if(client.player==null&&client.world==null)return false;
+        double elapsed=(System.nanoTime()-start)/1_000_000_000.0;
+        if(elapsed>15||(phase>=2&&elapsed>=1.3)){phase=-1;return false;}
+        return true;
+    }
     public static void register(){
+        net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents.DISCONNECT.register((handler,client)->phase=-1);
         ClientPlayNetworking.registerGlobalReceiver(RiftTransition.Visual.ID,(payload,context)->{
             phase=payload.phase();start=System.nanoTime();
             if(phase<=1)entering=phase==0;
         });
         HudRenderCallback.EVENT.register((draw,counter)->{
             var client=MinecraftClient.getInstance();
-            if(client.world==null||phase<0){if(client.world==null)phase=-1;return;}
+            if(client.world==null||!hideCrosshair())return;
             double elapsed=(System.nanoTime()-start)/1_000_000_000.0;
-            if(elapsed>8||(phase>=2&&elapsed>1.3)){phase=-1;return;}
+            if(elapsed>15||(phase>=2&&elapsed>1.3)){phase=-1;return;}
             double t=phase<=1?Math.min(1,elapsed/1.35):Math.max(0,1-elapsed/1.3);
             double smooth=t*t*(3-2*t);
             int w=draw.getScaledWindowWidth(),h=draw.getScaledWindowHeight();

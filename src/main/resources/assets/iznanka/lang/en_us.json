@@ -1001,5 +1001,8 @@
   "story.iznanka.hive_awake": "The hive felt your touch.",
   "advancement.iznanka.heart_truth.title": "Heart of Memory",
   "advancement.iznanka.heart_truth.description": "Use the memory anchor on a hive heart after studying the archive.",
-  "story.iznanka.heart_truth": "The heart reveals thousands of reflections of one world. The seal protected the Overworld from more than Vecna. The relic helps conceal you, but the door remains open."
+  "story.iznanka.heart_truth": "The heart reveals thousands of reflections of one world. The seal protected the Overworld from more than Vecna. The relic helps conceal you, but the door remains open.",
+  "block.iznanka.infected_seagrass": "Corrupted Seagrass",
+  "block.iznanka.infected_tall_seagrass": "Tall Corrupted Seagrass",
+  "block.iznanka.surface_rift": "Upside Down Rift"
 }

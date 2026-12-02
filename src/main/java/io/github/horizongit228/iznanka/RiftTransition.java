@@ -42,6 +42,7 @@ public final class RiftTransition {
                 iterator.remove();
                 boolean ok=Iznanka.travelNow(player);
                 if(ok&&p.organic())DimensionSeal.grant(player,"living_rift");
+                player.getItemCooldownManager().set(Iznanka.RIFT_KEY,ok?100:60);
                 send(player,ok?2:3);
             }
         });

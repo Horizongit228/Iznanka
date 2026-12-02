@@ -398,6 +398,8 @@ public final class Iznanka implements ModInitializer {
         VecnaSounds.register();
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
         LivingEnvironment.register();
+        InfectedSeagrass.register();
+        SurfaceRifts.register();
         HiveZones.register();
         HiveSurvival.register();
         RuinsLore.register();
@@ -442,13 +444,19 @@ public final class Iznanka implements ModInitializer {
         CorruptionState buildingState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v1");
         CorruptionState extraState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v2");
         CorruptionState finalState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v3");
-        if (!fresh && finalState.contains(key)) return;
+        CorruptionState aquaticState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_aquatic_v1");
+        if (!fresh && finalState.contains(key) && aquaticState.contains(key)) return;
         Map<Block,Block> replacements = fresh ? CORRUPTION : !buildingState.contains(key) ? MirrorBuildingBlocks.REPLACEMENTS : !extraState.contains(key) ? MirrorBuildingBlocks.NEW_REPLACEMENTS : MirrorBuildingBlocks.FINAL_REPLACEMENTS;
+        if (!fresh && finalState.contains(key)) replacements = new LinkedHashMap<>();
         if (!fresh) {
             replacements = new LinkedHashMap<>(replacements);
-            replacements.put(Blocks.GRASS_BLOCK, DEAD_GRASS);
-            replacements.put(Blocks.DIRT, INFECTED_DIRT);
-            replacements.putAll(MirrorBuildingBlocks.FINAL_REPLACEMENTS);
+            if (!finalState.contains(key)) {
+                replacements.put(Blocks.GRASS_BLOCK, DEAD_GRASS);
+                replacements.put(Blocks.DIRT, INFECTED_DIRT);
+                replacements.putAll(MirrorBuildingBlocks.FINAL_REPLACEMENTS);
+            }
+            replacements.put(Blocks.SEAGRASS, InfectedSeagrass.SHORT);
+            replacements.put(Blocks.TALL_SEAGRASS, InfectedSeagrass.TALL);
         }
         final Map<Block,Block> selected = replacements;
         // Old chunks gain missing building variants once. Only newly generated villages are damaged.
@@ -475,8 +483,10 @@ public final class Iznanka implements ModInitializer {
         state.add(key);
         buildingState.add(key);
         extraState.add(key);
+        boolean firstBuildings = !finalState.contains(key);
         finalState.add(key);
-        AbandonedVillages.queue(world,chunk,fresh);
+        aquaticState.add(key);
+        if(firstBuildings || fresh) AbandonedVillages.queue(world,chunk,fresh);
     }
 
     private static <T extends Comparable<T>> BlockState transfer(BlockState old, BlockState next, Property<T> property) {

@@ -1,0 +1,60 @@
+import java.awt.image.BufferedImage
+import javax.imageio.ImageIO
+
+ext.paintAquaticRifts = { File root ->
+    File target=new File(root,'assets/iznanka/textures/block');target.mkdirs()
+    final int frames=32
+    def rgb={int r,int g,int b -> (Integer.MIN_VALUE | 0x7f000000 | (r<<16) | (g<<8) | b)}
+    def plant={String name,boolean tall,int offset ->
+        def image=new BufferedImage(16,16*frames,BufferedImage.TYPE_INT_ARGB)
+        int height=tall?32:16
+        int[] bases=[2,5,8,11,14] as int[]
+        int[] lengths=tall?[23,30,27,32,21] as int[]:[10,15,12,16,9] as int[]
+        for(int f=0;f<frames;f++){
+            double phase=f*2.0*Math.PI/frames
+            for(int blade=0;blade<bases.length;blade++){
+                int len=lengths[blade]
+                for(int h=0;h<len;h++){
+                    double ratio=h/(double)len
+                    int x=(int)Math.round(bases[blade]+Math.sin(phase+h*0.18+blade*0.48)*ratio*2.5+Math.sin(blade*1.6)*ratio)
+                    int y=height-1-h-offset
+                    if(y<0||y>=16)continue
+                    int width=h<len-3?2:1
+                    for(int dx=0;dx<width;dx++){
+                        int px=x+dx;if(px<0||px>=16)continue
+                        int bright=(int)(20+ratio*26+9*Math.sin(h*0.5+phase+blade))
+                        image.setRGB(px,f*16+y,rgb(75+bright+(dx==0?18:0),10+bright.intdiv(5),25+bright.intdiv(3)))
+                    }
+                }
+            }
+        }
+        ImageIO.write(image,'PNG',new File(target,name+'.png'))
+    }
+    plant('infected_seagrass',false,0)
+    plant('infected_tall_seagrass_bottom',true,16)
+    plant('infected_tall_seagrass_top',true,0)
+    for(int half=0;half<2;half++){
+        def image=new BufferedImage(16,16*frames,BufferedImage.TYPE_INT_ARGB)
+        for(int f=0;f<frames;f++){
+            double phase=f*2.0*Math.PI/frames
+            for(int y=0;y<16;y++)for(int x=0;x<16;x++){
+                int gy=y+(half==0?16:0)
+                double yy=(gy-15.5)/15.4
+                double middle=7.5+0.85*Math.sin(gy*0.31)
+                double width=5.8*Math.sqrt(Math.max(0,1.0-yy*yy))
+                double dist=Math.abs(x-middle)
+                if(dist>width+1.4)continue
+                double wave=Math.sin(gy*0.67+x*0.52+phase)
+                if(dist>=width-0.8){
+                    int red=(int)(77+26*wave)
+                    image.setRGB(x,f*16+y,rgb(red,18,29))
+                }else{
+                    int red=(int)(108+39*wave+40*(1-dist/Math.max(1,width)))
+                    int green=(int)(12+9*(1+wave))
+                    image.setRGB(x,f*16+y,rgb(red,green,28+green))
+                }
+            }
+        }
+        ImageIO.write(image,'PNG',new File(target,'surface_rift_'+(half==0?'bottom':'top')+'.png'))
+    }
+}

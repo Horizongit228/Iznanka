@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "iznanka:block/infected_tall_seagrass_bottom"
+    },
+    "half=upper": {
+      "model": "iznanka:block/infected_tall_seagrass_top"
+    }
+  }
+}
