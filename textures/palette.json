@@ -1985,5 +1985,89 @@
     "low": "2b0b17",
     "high": "b32a43",
     "frames": 8
+  },
+  {
+    "id": "creeping_membrane",
+    "style": "cell",
+    "low": "260b13",
+    "high": "9b2540",
+    "frames": 8
+  },
+  {
+    "id": "wall_eyes",
+    "style": "core",
+    "low": "290912",
+    "high": "e64458",
+    "frames": 8
+  },
+  {
+    "id": "fleshy_pillar",
+    "style": "bark",
+    "low": "320d17",
+    "high": "8d3540",
+    "frames": 1
+  },
+  {
+    "id": "spore_cluster",
+    "style": "spore",
+    "low": "39121e",
+    "high": "ce6270",
+    "frames": 6
+  },
+  {
+    "id": "vein_lantern",
+    "style": "core",
+    "low": "3b0a15",
+    "high": "f34454",
+    "frames": 8
+  },
+  {
+    "id": "hive_pustule",
+    "style": "cell",
+    "low": "340d17",
+    "high": "b52c48",
+    "frames": 8
+  },
+  {
+    "id": "organic_cocoon",
+    "style": "vein",
+    "low": "280d16",
+    "high": "8f3d4d",
+    "frames": 8
+  },
+  {
+    "id": "clock_shard_block",
+    "style": "layer",
+    "low": "261923",
+    "high": "956e66",
+    "frames": 1
+  },
+  {
+    "id": "corrupted_bell_vines",
+    "style": "bark",
+    "low": "2a0e17",
+    "high": "a33648",
+    "frames": 6
+  },
+  {
+    "id": "watcher_growth",
+    "style": "core",
+    "low": "280a12",
+    "high": "d72b46",
+    "frames": 8
+  },
+  {
+    "id": "artery_roots",
+    "style": "vein",
+    "low": "20070f",
+    "high": "aa1e39",
+    "frames": 8
+  },
+  {
+    "id": "hanging_spore_sacs",
+    "style": "spore",
+    "low": "341020",
+    "high": "ba4b65",
+    "frames": 8
   }
 ]

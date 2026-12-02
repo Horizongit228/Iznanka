@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "iznanka:block/blood_crystal"
+    "layer0": "iznanka:item/echo_fragment"
   }
 }

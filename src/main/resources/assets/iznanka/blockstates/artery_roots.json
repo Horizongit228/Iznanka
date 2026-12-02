@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "iznanka:block/artery_roots"
+    },
+    "facing=down": {
+      "model": "iznanka:block/artery_roots",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "iznanka:block/artery_roots",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "iznanka:block/artery_roots",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iznanka:block/artery_roots",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iznanka:block/artery_roots",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

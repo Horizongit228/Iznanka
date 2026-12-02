@@ -884,5 +884,17 @@
   "block.iznanka.mirror_sea_pickle": "Corrupted Sea Pickle",
   "itemGroup.iznanka.decor": "Iznanka: Decor",
   "itemGroup.iznanka.redstone": "Iznanka: Redstone",
-  "story.iznanka.no_no_no": "Vecna: No, no, no…"
+  "story.iznanka.no_no_no": "Vecna: No, no, no…",
+  "block.iznanka.creeping_membrane": "Creeping Membrane",
+  "block.iznanka.wall_eyes": "Eyes of the Upside Down",
+  "block.iznanka.fleshy_pillar": "Fleshy Pillar",
+  "block.iznanka.spore_cluster": "Spore Cluster",
+  "block.iznanka.vein_lantern": "Vein Lantern",
+  "block.iznanka.hive_pustule": "Hive Pustule",
+  "block.iznanka.organic_cocoon": "Organic Cocoon",
+  "block.iznanka.clock_shard_block": "Clock Shard",
+  "block.iznanka.corrupted_bell_vines": "Bell Vines",
+  "block.iznanka.watcher_growth": "Watcher Growth",
+  "block.iznanka.artery_roots": "Artery Roots",
+  "block.iznanka.hanging_spore_sacs": "Hanging Spore Sacs"
 }

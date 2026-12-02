@@ -40,6 +40,18 @@ public final class LivingEnvironment {
     public static Block ORGANIC_RIFT;
     public static Block RED_ROOT_SPIKE;
     public static Block WEBBED_MEMBRANE;
+    public static Block CREEPING_MEMBRANE;
+    public static Block WALL_EYES;
+    public static Block FLESHY_PILLAR;
+    public static Block SPORE_CLUSTER;
+    public static Block VEIN_LANTERN;
+    public static Block HIVE_PUSTULE;
+    public static Block ORGANIC_COCOON;
+    public static Block CLOCK_SHARD_BLOCK;
+    public static Block CORRUPTED_BELL_VINES;
+    public static Block WATCHER_GROWTH;
+    public static Block ARTERY_ROOTS;
+    public static Block HANGING_SPORE_SACS;
     private LivingEnvironment(){}
     public static void register(){
         CLINGING_VINES=add("clinging_vines",0,4,true);
@@ -52,6 +64,18 @@ public final class LivingEnvironment {
         ORGANIC_RIFT=add("organic_rift",11,15,true);
         RED_ROOT_SPIKE=add("red_root_spike",0,15,false);
         WEBBED_MEMBRANE=add("webbed_membrane",0,4,true);
+        CREEPING_MEMBRANE=add("creeping_membrane",0,3,true);
+        WALL_EYES=add("wall_eyes",3,5,true);
+        FLESHY_PILLAR=add("fleshy_pillar",0,16,false);
+        SPORE_CLUSTER=add("spore_cluster",2,8,true);
+        VEIN_LANTERN=add("vein_lantern",9,12,true);
+        HIVE_PUSTULE=add("hive_pustule",2,7,true);
+        ORGANIC_COCOON=add("organic_cocoon",0,15,true);
+        CLOCK_SHARD_BLOCK=add("clock_shard_block",0,7,false);
+        CORRUPTED_BELL_VINES=add("corrupted_bell_vines",0,13,true);
+        WATCHER_GROWTH=add("watcher_growth",4,10,true);
+        ARTERY_ROOTS=add("artery_roots",0,4,true);
+        HANGING_SPORE_SACS=add("hanging_spore_sacs",1,15,true);
         ServerChunkEvents.CHUNK_LOAD.register((world,chunk)->{
             if(world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN))
                 PENDING.computeIfAbsent(world,w->new LinkedHashSet<>()).add(chunk.getPos());
@@ -88,10 +112,10 @@ public final class LivingEnvironment {
             if(player.isSpectator())continue;
             long time=world.getTime();
             Random random=world.getRandom();
-            if(time%400==0) strike(world,player,random);
+            if(time%100==0) strike(world,player,random);
             Long next=NEXT_AMBIENT.get(player);
             if(next==null||time>=next){
-                NEXT_AMBIENT.put(player,time+180+random.nextInt(260));
+                NEXT_AMBIENT.put(player,time+120+random.nextInt(180));
                 int sound=random.nextInt(5);
                 var event=switch(sound){
                     case 0->SoundEvents.BLOCK_BELL_USE;
@@ -103,7 +127,7 @@ public final class LivingEnvironment {
                 BlockPos origin=player.getBlockPos().add(random.nextInt(15)-7,2,random.nextInt(15)-7);
                 world.playSound(null,origin,event,SoundCategory.AMBIENT,0.5f,0.5f+random.nextFloat()*0.25f);
             }
-            if(random.nextInt(4)==0)world.spawnParticles(player,ParticleTypes.CRIMSON_SPORE,false,player.getX(),player.getY()+1.3,player.getZ(),28,5,2,5,0.014);
+            if(random.nextInt(2)==0)world.spawnParticles(player,ParticleTypes.CRIMSON_SPORE,false,player.getX(),player.getY()+1.3,player.getZ(),36,5,2,5,0.014);
         }
     }
     private static void decorateNext(ServerWorld world){
@@ -112,30 +136,39 @@ public final class LivingEnvironment {
         var iterator=pending.iterator();ChunkPos pos=iterator.next();iterator.remove();
         WorldChunk chunk=world.getChunkManager().getWorldChunk(pos.x,pos.z);
         if(chunk==null)return;
-        CorruptionState state=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_living_v1");
+        CorruptionState state=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_living_v2");
         if(state.contains(pos.toLong()))return;
-        Random random=Random.create(world.getSeed() ^ pos.toLong()*0x9E3779B97F4A7C15L);
-        for(int i=0;i<42;i++){
+        Random random=Random.create(world.getSeed() ^ pos.toLong()*0x9E3779B97F4A7C15L ^ 0x71B9D2L);
+        int placedCount=0;
+        for(int i=0;i<128&&placedCount<22;i++){
             int x=pos.getStartX()+2+random.nextInt(12),z=pos.getStartZ()+2+random.nextInt(12);
             int top=world.getTopY(Heightmap.Type.MOTION_BLOCKING_NO_LEAVES,x,z);
-            int y=i<22?top+random.nextInt(4)-1:top-1-random.nextInt(30);
+            int y=i<68?top+random.nextInt(4)-1:top-1-random.nextInt(30);
             if(y<world.getBottomY()+1||y>=world.getTopY()-1)continue;
             BlockPos p=new BlockPos(x,y,z);
             if(!world.getBlockState(p).isAir()||!world.getFluidState(p).isEmpty())continue;
             Direction[] directions=Direction.values();
-            Direction out=directions[random.nextInt(directions.length)];
-            BlockPos support=p.offset(out.getOpposite());
-            BlockState floor=world.getBlockState(support);
-            if(!floor.isFullCube(world,support)||!Registries.BLOCK.getId(floor.getBlock()).getNamespace().equals(Iznanka.MOD_ID))continue;
-            Block growth;
-            if(out==Direction.DOWN)growth=random.nextBoolean()?HANGING_TENDRILS:SPORE_BLOSSOM;
-            else if(out==Direction.UP)growth=switch(random.nextInt(6)){case 0->HIVE_EGG;case 1->HIVE_BULB;case 2->RED_ROOT_SPIKE;case 3->RIB_CAGE;default->VEIN_MAT;};
-            else growth=switch(random.nextInt(5)){case 0->HIVE_BULB;case 1->WEBBED_MEMBRANE;case 2->VEIN_MAT;default->CLINGING_VINES;};
-            BlockState placed=growth.getDefaultState().with(LivingGrowthBlock.FACING,out);
-            if(placed.canPlaceAt(world,p))world.setBlockState(p,placed,Block.NOTIFY_LISTENERS);
+            int first=random.nextInt(directions.length);
+            for(int d=0;d<directions.length;d++){
+                Direction out=directions[(first+d)%directions.length];
+                BlockPos support=p.offset(out.getOpposite());
+                BlockState floor=world.getBlockState(support);
+                if(!floor.isFullCube(world,support)||!Registries.BLOCK.getId(floor.getBlock()).getNamespace().equals(Iznanka.MOD_ID))continue;
+                Block[] options;
+                if(out==Direction.DOWN) options=new Block[]{HANGING_TENDRILS,SPORE_BLOSSOM,ORGANIC_COCOON,CORRUPTED_BELL_VINES,HANGING_SPORE_SACS,VEIN_LANTERN};
+                else if(out==Direction.UP) options=new Block[]{HIVE_EGG,HIVE_BULB,RED_ROOT_SPIKE,RIB_CAGE,VEIN_MAT,VEIN_MAT,FLESHY_PILLAR,SPORE_CLUSTER,HIVE_PUSTULE,CLOCK_SHARD_BLOCK,ARTERY_ROOTS,CREEPING_MEMBRANE};
+                else options=new Block[]{CLINGING_VINES,CLINGING_VINES,WEBBED_MEMBRANE,VEIN_MAT,WALL_EYES,HIVE_PUSTULE,WATCHER_GROWTH,ARTERY_ROOTS,CREEPING_MEMBRANE,VEIN_LANTERN};
+                Block growth=options[random.nextInt(options.length)];
+                BlockState placed=growth.getDefaultState().with(LivingGrowthBlock.FACING,out);
+                if(placed.canPlaceAt(world,p)){
+                    world.setBlockState(p,placed,Block.NOTIFY_LISTENERS);
+                    placedCount++;
+                    break;
+                }
+            }
         }
         // Rare, non-destructive naturally occurring gate; it always leads to the Overworld.
-        if(random.nextInt(38)==0){
+        if(random.nextInt(14)==0){
             int x=pos.getStartX()+8,z=pos.getStartZ()+8;
             BlockPos p=new BlockPos(x,world.getTopY(Heightmap.Type.MOTION_BLOCKING_NO_LEAVES,x,z),z);
             BlockState gate=ORGANIC_RIFT.getDefaultState().with(LivingGrowthBlock.FACING,Direction.UP);
@@ -146,8 +179,8 @@ public final class LivingEnvironment {
     // A red branching particle bolt, not a destructive vanilla lightning entity.
     private static void strike(ServerWorld world,ServerPlayerEntity player,Random random){
         double x=player.getX()+random.nextInt(43)-21,z=player.getZ()+random.nextInt(43)-21;
-        double y=Math.min(world.getTopY()-2,player.getY()+25);
-        double startX=x,startZ=z;
+        double y=Math.min(world.getTopY()-2,player.getY()+29);
+        
         for(int i=0;i<48;i++){
             double nextX=x+(random.nextDouble()-0.5)*1.25,nextZ=z+(random.nextDouble()-0.5)*1.25,nextY=y-0.60;
             for(int k=0;k<3;k++){
@@ -155,9 +188,9 @@ public final class LivingEnvironment {
                 world.spawnParticles(player,RED,true,px,py,pz,1,0.05,0.05,0.05,0);
                 if(k==1)world.spawnParticles(player,BRIGHT,true,px,py,pz,1,0,0,0,0);
             }
-            if(i%11==4){
+            if(i%8==4){
                 double dx=(random.nextBoolean()?1:-1)*0.46,dz=(random.nextDouble()-0.5)*0.65;
-                for(int b=1;b<=8;b++)world.spawnParticles(player,RED,true,x+dx*b,y-b*0.36,z+dz*b,1,0.05,0.05,0.05,0);
+                for(int b=1;b<=10;b++)world.spawnParticles(player,RED,true,x+dx*b,y-b*0.36,z+dz*b,1,0.05,0.05,0.05,0);
             }
             x=nextX;y=nextY;z=nextZ;
         }

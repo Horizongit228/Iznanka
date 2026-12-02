@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "iznanka:block/watcher_growth"
+    },
+    "facing=down": {
+      "model": "iznanka:block/watcher_growth",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "iznanka:block/watcher_growth",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "iznanka:block/watcher_growth",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iznanka:block/watcher_growth",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iznanka:block/watcher_growth",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

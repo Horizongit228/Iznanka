@@ -884,5 +884,17 @@
   "block.iznanka.mirror_sea_pickle": "Заражённый блок: морской огурец",
   "itemGroup.iznanka.decor": "Изнанка: декор",
   "itemGroup.iznanka.redstone": "Изнанка: редстоун",
-  "story.iznanka.no_no_no": "Векна: Но-но-но…"
+  "story.iznanka.no_no_no": "Векна: Но-но-но…",
+  "block.iznanka.creeping_membrane": "Ползущая мембрана",
+  "block.iznanka.wall_eyes": "Глаза Изнанки",
+  "block.iznanka.fleshy_pillar": "Органическая колонна",
+  "block.iznanka.spore_cluster": "Скопление спор",
+  "block.iznanka.vein_lantern": "Живой фонарь",
+  "block.iznanka.hive_pustule": "Вздутие улья",
+  "block.iznanka.organic_cocoon": "Органический кокон",
+  "block.iznanka.clock_shard_block": "Осколок часов",
+  "block.iznanka.corrupted_bell_vines": "Колокольные лианы",
+  "block.iznanka.watcher_growth": "Нарост наблюдателя",
+  "block.iznanka.artery_roots": "Артериальные корни",
+  "block.iznanka.hanging_spore_sacs": "Свисающие споровые мешки"
 }

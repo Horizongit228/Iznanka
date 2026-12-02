@@ -1,0 +1,21 @@
+import groovy.json.JsonSlurper
+import java.awt.image.BufferedImage
+import javax.imageio.ImageIO
+
+ext.paintStoryItems = { File root ->
+    def source = new JsonSlurper().parse(project.file('textures/story_items.json'))
+    File target = new File(root,'assets/iznanka/textures/item')
+    target.mkdirs()
+    source.icons.each { id, rows ->
+        if(rows.size()!=16 || rows.any { it.length()!=16 }) throw new GradleException('Invalid item grid '+id)
+        BufferedImage image = new BufferedImage(16,16,BufferedImage.TYPE_INT_ARGB)
+        for(int y=0;y<16;y++) for(int x=0;x<16;x++) {
+            String symbol=rows[y].substring(x,x+1)
+            if(symbol=='.') continue
+            String hex=source.colors[symbol]
+            if(hex==null) throw new GradleException('Unknown item color '+symbol+' in '+id)
+            image.setRGB(x,y,0xff000000 | Integer.parseInt(hex,16))
+        }
+        if(!ImageIO.write(image,'PNG',new File(target,id+'.png'))) throw new GradleException('PNG writer unavailable')
+    }
+}

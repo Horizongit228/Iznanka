@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "iznanka:block/vein_block"
+    "layer0": "iznanka:item/hive_signal"
   }
 }
