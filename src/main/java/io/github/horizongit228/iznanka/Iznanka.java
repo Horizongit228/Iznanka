@@ -405,6 +405,7 @@ public final class Iznanka implements ModInitializer {
         OverworldInfection.register();
         HiveZones.register();
         HiveSurvival.register();
+        DemoCreatures.register();
         RuinsLore.register();
         RiftTransition.register();
         NetherIgnitionScene.register();

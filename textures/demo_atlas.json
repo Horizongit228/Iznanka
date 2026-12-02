@@ -1,0 +1,1282 @@
+[
+  {
+    "kind": 0,
+    "name": "torso",
+    "u": 0,
+    "v": 0,
+    "w": 10,
+    "h": 12,
+    "d": 6,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "waist",
+    "u": 34,
+    "v": 0,
+    "w": 6,
+    "h": 5,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "pelvis",
+    "u": 56,
+    "v": 0,
+    "w": 8,
+    "h": 4,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "rib0_-1",
+    "u": 82,
+    "v": 0,
+    "w": 3,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "rib0_1",
+    "u": 92,
+    "v": 0,
+    "w": 3,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "rib1_-1",
+    "u": 102,
+    "v": 0,
+    "w": 3,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "rib1_1",
+    "u": 112,
+    "v": 0,
+    "w": 3,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "rib2_-1",
+    "u": 122,
+    "v": 0,
+    "w": 3,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "rib2_1",
+    "u": 132,
+    "v": 0,
+    "w": 3,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "rib3_-1",
+    "u": 142,
+    "v": 0,
+    "w": 3,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "rib3_1",
+    "u": 152,
+    "v": 0,
+    "w": 3,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "neck",
+    "u": 162,
+    "v": 0,
+    "w": 4,
+    "h": 4,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "head",
+    "u": 180,
+    "v": 0,
+    "w": 6,
+    "h": 6,
+    "d": 5,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "mouth",
+    "u": 204,
+    "v": 0,
+    "w": 4,
+    "h": 4,
+    "d": 1,
+    "type": "mouth"
+  },
+  {
+    "kind": 0,
+    "name": "petal0",
+    "u": 216,
+    "v": 0,
+    "w": 5,
+    "h": 6,
+    "d": 2,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal0tip",
+    "u": 232,
+    "v": 0,
+    "w": 3,
+    "h": 3,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal0tooth0",
+    "u": 242,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal0tooth1",
+    "u": 0,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal0tooth2",
+    "u": 8,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal1",
+    "u": 16,
+    "v": 20,
+    "w": 5,
+    "h": 6,
+    "d": 2,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal1tip",
+    "u": 32,
+    "v": 20,
+    "w": 3,
+    "h": 3,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal1tooth0",
+    "u": 42,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal1tooth1",
+    "u": 50,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal1tooth2",
+    "u": 58,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal2",
+    "u": 66,
+    "v": 20,
+    "w": 5,
+    "h": 6,
+    "d": 2,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal2tip",
+    "u": 82,
+    "v": 20,
+    "w": 3,
+    "h": 3,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal2tooth0",
+    "u": 92,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal2tooth1",
+    "u": 100,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal2tooth2",
+    "u": 108,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal3",
+    "u": 116,
+    "v": 20,
+    "w": 5,
+    "h": 6,
+    "d": 2,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal3tip",
+    "u": 132,
+    "v": 20,
+    "w": 3,
+    "h": 3,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal3tooth0",
+    "u": 142,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal3tooth1",
+    "u": 150,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal3tooth2",
+    "u": 158,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal4",
+    "u": 166,
+    "v": 20,
+    "w": 5,
+    "h": 6,
+    "d": 2,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal4tip",
+    "u": 182,
+    "v": 20,
+    "w": 3,
+    "h": 3,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 0,
+    "name": "petal4tooth0",
+    "u": 192,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal4tooth1",
+    "u": 200,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "petal4tooth2",
+    "u": 208,
+    "v": 20,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "armr",
+    "u": 216,
+    "v": 20,
+    "w": 4,
+    "h": 9,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "forer",
+    "u": 234,
+    "v": 20,
+    "w": 4,
+    "h": 9,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "handr",
+    "u": 0,
+    "v": 35,
+    "w": 4,
+    "h": 3,
+    "d": 3,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "clawr0",
+    "u": 16,
+    "v": 35,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "clawr1",
+    "u": 22,
+    "v": 35,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "clawr2",
+    "u": 28,
+    "v": 35,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "clawr3",
+    "u": 34,
+    "v": 35,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "legr",
+    "u": 40,
+    "v": 35,
+    "w": 4,
+    "h": 10,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "shinr",
+    "u": 58,
+    "v": 35,
+    "w": 3,
+    "h": 7,
+    "d": 3,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "footr",
+    "u": 72,
+    "v": 35,
+    "w": 4,
+    "h": 2,
+    "d": 6,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "arml",
+    "u": 94,
+    "v": 35,
+    "w": 4,
+    "h": 9,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "forel",
+    "u": 112,
+    "v": 35,
+    "w": 4,
+    "h": 9,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "handl",
+    "u": 130,
+    "v": 35,
+    "w": 4,
+    "h": 3,
+    "d": 3,
+    "type": "ridge"
+  },
+  {
+    "kind": 0,
+    "name": "clawl0",
+    "u": 146,
+    "v": 35,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "clawl1",
+    "u": 152,
+    "v": 35,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "clawl2",
+    "u": 158,
+    "v": 35,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "clawl3",
+    "u": 164,
+    "v": 35,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 0,
+    "name": "legl",
+    "u": 170,
+    "v": 35,
+    "w": 4,
+    "h": 10,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "shinl",
+    "u": 188,
+    "v": 35,
+    "w": 3,
+    "h": 7,
+    "d": 3,
+    "type": "skin"
+  },
+  {
+    "kind": 0,
+    "name": "footl",
+    "u": 202,
+    "v": 35,
+    "w": 4,
+    "h": 2,
+    "d": 6,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "torso",
+    "u": 0,
+    "v": 0,
+    "w": 8,
+    "h": 6,
+    "d": 14,
+    "type": "skin"
+  },
+  {
+    "kind": 1,
+    "name": "shoulders",
+    "u": 46,
+    "v": 0,
+    "w": 9,
+    "h": 7,
+    "d": 6,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "head",
+    "u": 78,
+    "v": 0,
+    "w": 6,
+    "h": 6,
+    "d": 5,
+    "type": "skin"
+  },
+  {
+    "kind": 1,
+    "name": "mouth",
+    "u": 102,
+    "v": 0,
+    "w": 4,
+    "h": 4,
+    "d": 1,
+    "type": "mouth"
+  },
+  {
+    "kind": 1,
+    "name": "petal0",
+    "u": 114,
+    "v": 0,
+    "w": 4,
+    "h": 4,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal0tip",
+    "u": 126,
+    "v": 0,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal0tooth0",
+    "u": 134,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "petal0tooth1",
+    "u": 140,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "petal1",
+    "u": 146,
+    "v": 0,
+    "w": 4,
+    "h": 4,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal1tip",
+    "u": 158,
+    "v": 0,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal1tooth0",
+    "u": 166,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "petal1tooth1",
+    "u": 172,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "petal2",
+    "u": 178,
+    "v": 0,
+    "w": 4,
+    "h": 4,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal2tip",
+    "u": 190,
+    "v": 0,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal2tooth0",
+    "u": 198,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "petal2tooth1",
+    "u": 204,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "petal3",
+    "u": 210,
+    "v": 0,
+    "w": 4,
+    "h": 4,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal3tip",
+    "u": 222,
+    "v": 0,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal3tooth0",
+    "u": 230,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "petal3tooth1",
+    "u": 236,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "petal4",
+    "u": 242,
+    "v": 0,
+    "w": 4,
+    "h": 4,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal4tip",
+    "u": 0,
+    "v": 22,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 1,
+    "name": "petal4tooth0",
+    "u": 8,
+    "v": 22,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "petal4tooth1",
+    "u": 14,
+    "v": 22,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "legrf",
+    "u": 20,
+    "v": 22,
+    "w": 4,
+    "h": 5,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 1,
+    "name": "legrfshin",
+    "u": 38,
+    "v": 22,
+    "w": 3,
+    "h": 5,
+    "d": 3,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "legrfpaw",
+    "u": 52,
+    "v": 22,
+    "w": 3,
+    "h": 2,
+    "d": 4,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "legrb",
+    "u": 68,
+    "v": 22,
+    "w": 4,
+    "h": 5,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 1,
+    "name": "legrbshin",
+    "u": 86,
+    "v": 22,
+    "w": 3,
+    "h": 5,
+    "d": 3,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "legrbpaw",
+    "u": 100,
+    "v": 22,
+    "w": 3,
+    "h": 2,
+    "d": 4,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "leglf",
+    "u": 116,
+    "v": 22,
+    "w": 4,
+    "h": 5,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 1,
+    "name": "leglfshin",
+    "u": 134,
+    "v": 22,
+    "w": 3,
+    "h": 5,
+    "d": 3,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "leglfpaw",
+    "u": 148,
+    "v": 22,
+    "w": 3,
+    "h": 2,
+    "d": 4,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "leglb",
+    "u": 164,
+    "v": 22,
+    "w": 4,
+    "h": 5,
+    "d": 4,
+    "type": "skin"
+  },
+  {
+    "kind": 1,
+    "name": "leglbshin",
+    "u": 182,
+    "v": 22,
+    "w": 3,
+    "h": 5,
+    "d": 3,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "leglbpaw",
+    "u": 196,
+    "v": 22,
+    "w": 3,
+    "h": 2,
+    "d": 4,
+    "type": "tooth"
+  },
+  {
+    "kind": 1,
+    "name": "tail",
+    "u": 212,
+    "v": 22,
+    "w": 2,
+    "h": 2,
+    "d": 6,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "tailtip",
+    "u": 230,
+    "v": 22,
+    "w": 2,
+    "h": 2,
+    "d": 5,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "spine0",
+    "u": 246,
+    "v": 22,
+    "w": 2,
+    "h": 2,
+    "d": 2,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "spine1",
+    "u": 0,
+    "v": 33,
+    "w": 2,
+    "h": 2,
+    "d": 2,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "spine2",
+    "u": 10,
+    "v": 33,
+    "w": 2,
+    "h": 2,
+    "d": 2,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "spine3",
+    "u": 20,
+    "v": 33,
+    "w": 2,
+    "h": 2,
+    "d": 2,
+    "type": "ridge"
+  },
+  {
+    "kind": 1,
+    "name": "spine4",
+    "u": 30,
+    "v": 33,
+    "w": 2,
+    "h": 2,
+    "d": 2,
+    "type": "ridge"
+  },
+  {
+    "kind": 2,
+    "name": "torso",
+    "u": 0,
+    "v": 0,
+    "w": 5,
+    "h": 4,
+    "d": 8,
+    "type": "skin"
+  },
+  {
+    "kind": 2,
+    "name": "head",
+    "u": 28,
+    "v": 0,
+    "w": 4,
+    "h": 4,
+    "d": 3,
+    "type": "skin"
+  },
+  {
+    "kind": 2,
+    "name": "mouth",
+    "u": 44,
+    "v": 0,
+    "w": 3,
+    "h": 2,
+    "d": 1,
+    "type": "mouth"
+  },
+  {
+    "kind": 2,
+    "name": "petal0",
+    "u": 54,
+    "v": 0,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 2,
+    "name": "petal0tip",
+    "u": 62,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 2,
+    "name": "petal1",
+    "u": 68,
+    "v": 0,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 2,
+    "name": "petal1tip",
+    "u": 76,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 2,
+    "name": "petal2",
+    "u": 82,
+    "v": 0,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 2,
+    "name": "petal2tip",
+    "u": 90,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 2,
+    "name": "petal3",
+    "u": 96,
+    "v": 0,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 2,
+    "name": "petal3tip",
+    "u": 104,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 2,
+    "name": "petal4",
+    "u": 110,
+    "v": 0,
+    "w": 2,
+    "h": 2,
+    "d": 1,
+    "type": "petal"
+  },
+  {
+    "kind": 2,
+    "name": "petal4tip",
+    "u": 118,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 1,
+    "type": "tooth"
+  },
+  {
+    "kind": 2,
+    "name": "wingr",
+    "u": 124,
+    "v": 0,
+    "w": 7,
+    "h": 1,
+    "d": 8,
+    "type": "wing"
+  },
+  {
+    "kind": 2,
+    "name": "wingtipr",
+    "u": 156,
+    "v": 0,
+    "w": 8,
+    "h": 1,
+    "d": 6,
+    "type": "wing"
+  },
+  {
+    "kind": 2,
+    "name": "fingerr",
+    "u": 186,
+    "v": 0,
+    "w": 4,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 2,
+    "name": "legr",
+    "u": 198,
+    "v": 0,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 2,
+    "name": "clawr",
+    "u": 204,
+    "v": 0,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 2,
+    "name": "wingl",
+    "u": 212,
+    "v": 0,
+    "w": 7,
+    "h": 1,
+    "d": 8,
+    "type": "wing"
+  },
+  {
+    "kind": 2,
+    "name": "wingtipl",
+    "u": 0,
+    "v": 14,
+    "w": 8,
+    "h": 1,
+    "d": 6,
+    "type": "wing"
+  },
+  {
+    "kind": 2,
+    "name": "fingerl",
+    "u": 30,
+    "v": 14,
+    "w": 4,
+    "h": 1,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 2,
+    "name": "legl",
+    "u": 42,
+    "v": 14,
+    "w": 1,
+    "h": 4,
+    "d": 1,
+    "type": "ridge"
+  },
+  {
+    "kind": 2,
+    "name": "clawl",
+    "u": 48,
+    "v": 14,
+    "w": 1,
+    "h": 1,
+    "d": 2,
+    "type": "tooth"
+  },
+  {
+    "kind": 2,
+    "name": "tail",
+    "u": 56,
+    "v": 14,
+    "w": 2,
+    "h": 2,
+    "d": 7,
+    "type": "ridge"
+  },
+  {
+    "kind": 2,
+    "name": "tailtip",
+    "u": 76,
+    "v": 14,
+    "w": 1,
+    "h": 1,
+    "d": 6,
+    "type": "ridge"
+  },
+  {
+    "kind": 2,
+    "name": "barb",
+    "u": 92,
+    "v": 14,
+    "w": 2,
+    "h": 2,
+    "d": 2,
+    "type": "tooth"
+  }
+]

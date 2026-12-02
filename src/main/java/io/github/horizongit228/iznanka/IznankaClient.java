@@ -33,6 +33,11 @@ public final class IznankaClient implements ClientModInitializer {
         RiftTransitionHud.register();
         HiveStatusHud.register();
         EntityRendererRegistry.register(HiveSurvival.CRAWLER,HiveCrawlerRenderer::new);
+        for(int i=0;i<3;i++){
+            final int kind=i;
+            EntityModelLayerRegistry.registerModelLayer(DemoModel.LAYERS[i],()->DemoModel.modelData(kind));
+            EntityRendererRegistry.register(DemoCreatures.type(i),context->new DemoRenderer(context,kind));
+        }
         EntityModelLayerRegistry.registerModelLayer(VecnaModel.LAYER, VecnaModel::modelData);
         EntityRendererRegistry.register(Iznanka.VECNA, VecnaRenderer::new);
     }

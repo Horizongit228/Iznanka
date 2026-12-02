@@ -1,0 +1,40 @@
+import groovy.json.JsonSlurper
+import java.awt.image.BufferedImage
+import javax.imageio.ImageIO
+ext.paintDemoCreatures = { File root ->
+    def source=new JsonSlurper().parse(project.file('textures/demo_atlas.json'))
+    String[] ids=['demogorgon','demodog','demobat'] as String[]
+    for(int k=0;k<3;k++){
+        def img=new BufferedImage(256,256,BufferedImage.TYPE_INT_ARGB)
+        for(def p:source.findAll{it.kind==k}){
+            int u=p.u,v=p.v,w=p.w,h=p.h,d=p.d
+            String type=p.type
+            def rects=[[u+d,v,w,d],[u+d+w,v,w,d],[u,v+d,d,h],[u+d,v+d,w,h],[u+d+w,v+d,d,h],[u+w+2*d,v+d,w,h]]
+            for(def rect:rects){
+                int xx=rect[0],yy=rect[1],ww=rect[2],hh=rect[3]
+                for(int y=0;y<hh;y++)for(int x=0;x<ww;x++){
+                    double rib=Math.abs(Math.sin(x*0.85+Math.sin(y*0.52)*1.6))
+                    double grain=Math.sin(x*2.1+y*1.7+p.name.hashCode())*6
+                    int rr,gg,bb
+                    if(type=='tooth'){rr=168;gg=149;bb=132}
+                    else if(type=='mouth'){rr=27;gg=8;bb=14}
+                    else if(type=='petal'){rr=125+(int)(25*Math.sin(y*0.73));gg=34;bb=43}
+                    else if(type=='wing'){rr=75;gg=30;bb=40}
+                    else if(type=='ridge'){rr=111;gg=79;bb=75}
+                    else {rr=k==0?105:k==1?81:66;gg=k==0?82:55;bb=k==0?77:56}
+                    if(type!='tooth'&&type!='mouth'){
+                        if(rib<0.20){rr-=27;gg-=24;bb-=22}
+                        else if(rib<0.44){rr+=21;gg+=8;bb+=8}
+                        if(type=='petal'&&(x==0||x==ww-1)){rr=78;gg=51;bb=49}
+                        if(type=='wing'&&y==0){rr=110;gg=60;bb=62}
+                    }
+                    int r=(int)Math.max(0,Math.min(255,rr+grain)),g=(int)Math.max(0,Math.min(255,gg+grain)),b=(int)Math.max(0,Math.min(255,bb+grain))
+                    int pixel=Integer.MIN_VALUE|0x7f000000|(r<<16)|(g<<8)|b
+                    img.setRGB(xx+x,yy+y,pixel)
+                }
+            }
+        }
+        File target=new File(root,'assets/iznanka/textures/entity/'+ids[k]+'.png');target.parentFile.mkdirs()
+        if(!ImageIO.write(img,'PNG',target))throw new GradleException('Missing PNG writer')
+    }
+}

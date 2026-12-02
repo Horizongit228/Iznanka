@@ -46,5 +46,77 @@
     "sounds": [
       "iznanka:vecna/impact"
     ]
+  },
+  "demogorgon.ambient": {
+    "subtitle": "subtitles.iznanka.demogorgon.ambient",
+    "sounds": [
+      "iznanka:vecna/demogorgon_ambient"
+    ]
+  },
+  "demogorgon.hurt": {
+    "subtitle": "subtitles.iznanka.demogorgon.hurt",
+    "sounds": [
+      "iznanka:vecna/demogorgon_hurt"
+    ]
+  },
+  "demogorgon.death": {
+    "subtitle": "subtitles.iznanka.demogorgon.death",
+    "sounds": [
+      "iznanka:vecna/demogorgon_death"
+    ]
+  },
+  "demogorgon.attack": {
+    "subtitle": "subtitles.iznanka.demogorgon.attack",
+    "sounds": [
+      "iznanka:vecna/demogorgon_attack"
+    ]
+  },
+  "demodog.ambient": {
+    "subtitle": "subtitles.iznanka.demodog.ambient",
+    "sounds": [
+      "iznanka:vecna/demodog_ambient"
+    ]
+  },
+  "demodog.hurt": {
+    "subtitle": "subtitles.iznanka.demodog.hurt",
+    "sounds": [
+      "iznanka:vecna/demodog_hurt"
+    ]
+  },
+  "demodog.death": {
+    "subtitle": "subtitles.iznanka.demodog.death",
+    "sounds": [
+      "iznanka:vecna/demodog_death"
+    ]
+  },
+  "demodog.attack": {
+    "subtitle": "subtitles.iznanka.demodog.attack",
+    "sounds": [
+      "iznanka:vecna/demodog_attack"
+    ]
+  },
+  "demobat.ambient": {
+    "subtitle": "subtitles.iznanka.demobat.ambient",
+    "sounds": [
+      "iznanka:vecna/demobat_ambient"
+    ]
+  },
+  "demobat.hurt": {
+    "subtitle": "subtitles.iznanka.demobat.hurt",
+    "sounds": [
+      "iznanka:vecna/demobat_hurt"
+    ]
+  },
+  "demobat.death": {
+    "subtitle": "subtitles.iznanka.demobat.death",
+    "sounds": [
+      "iznanka:vecna/demobat_death"
+    ]
+  },
+  "demobat.attack": {
+    "subtitle": "subtitles.iznanka.demobat.attack",
+    "sounds": [
+      "iznanka:vecna/demobat_attack"
+    ]
   }
 }

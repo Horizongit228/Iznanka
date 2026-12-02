@@ -1,0 +1,22 @@
+{
+  "parent": "iznanka:story/first_predator",
+  "display": {
+    "icon": {
+      "id": "iznanka:demodog_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.iznanka.pack_broken.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.pack_broken.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

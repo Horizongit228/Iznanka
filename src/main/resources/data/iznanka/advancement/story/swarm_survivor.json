@@ -1,0 +1,22 @@
+{
+  "parent": "iznanka:story/pack_broken",
+  "display": {
+    "icon": {
+      "id": "iznanka:demobat_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.iznanka.swarm_survivor.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.swarm_survivor.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

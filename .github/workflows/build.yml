@@ -95,6 +95,15 @@ jobs:
                   png = z.read(path)
                   assert int.from_bytes(png[16:20],'big') == 32 and int.from_bytes(png[20:24],'big') == 1024
               assert 'data/iznanka/recipe/surface_rift.json' not in names
+              for mob in ['demogorgon','demodog','demobat']:
+                  tex = 'assets/iznanka/textures/entity/'+mob+'.png'
+                  assert tex in names
+                  png = z.read(tex)
+                  assert int.from_bytes(png[16:20],'big') == 256 and int.from_bytes(png[20:24],'big') == 256
+                  assert 'data/iznanka/loot_table/entities/'+mob+'.json' in names
+                  for action in ['ambient','hurt','death','attack']:
+                      path = 'assets/iznanka/sounds/vecna/'+mob+'_'+action+'.ogg'
+                      assert path in names and z.read(path)[:4] == b'OggS'
               atlas = z.read('assets/iznanka/textures/entity/vecna_reborn.png')
               assert int.from_bytes(atlas[16:20],'big') == 512 and int.from_bytes(atlas[20:24],'big') == 512, 'Vecna atlas resolution'
               assert 'data/iznanka/advancement/story/crossing.json' in names

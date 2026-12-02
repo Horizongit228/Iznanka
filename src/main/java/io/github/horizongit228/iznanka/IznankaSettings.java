@@ -9,7 +9,7 @@ import org.slf4j.LoggerFactory;
 public final class IznankaSettings {
     private static final org.slf4j.Logger LOG=LoggerFactory.getLogger("Iznanka");
     public record Option(String name,int value,int min,int max){}
-    public static final List<Option> SERVER=List.of(new Option("mirror_builds",1,0,1),new Option("mirror_budget",128,16,512),new Option("overworld_infection",1,0,1),new Option("infection_radius",16,4,48),new Option("infection_interval",100,20,1200),new Option("infection_attempts",4,1,16),new Option("natural_rifts",1,0,1),new Option("organic_density",100,0,200),new Option("lightning_ticks",40,0,1200),new Option("ambient_sounds",1,0,1),new Option("structure_damage",1,0,1),new Option("hive_pressure",1,0,1),new Option("hive_hunts",1,0,1));
+    public static final List<Option> SERVER=List.of(new Option("mirror_builds",1,0,1),new Option("mirror_budget",128,16,512),new Option("overworld_infection",1,0,1),new Option("infection_radius",16,4,48),new Option("infection_interval",100,20,1200),new Option("infection_attempts",4,1,16),new Option("natural_rifts",1,0,1),new Option("organic_density",100,0,200),new Option("lightning_ticks",40,0,1200),new Option("ambient_sounds",1,0,1),new Option("structure_damage",1,0,1),new Option("hive_pressure",1,0,1),new Option("hive_hunts",1,0,1),new Option("creature_campaign",1,0,1),new Option("creature_interval",600,200,2400));
     public static final List<Option> CLIENT=List.of(new Option("fog_percent",100,0,200),new Option("flashes",1,0,1),new Option("infected_mobs",1,0,1));
     public static final Values GAME=new Values("iznanka-server.properties",SERVER);
     public static final Values VISUAL=new Values("iznanka-client.properties",CLIENT);

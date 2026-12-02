@@ -1,0 +1,22 @@
+{
+  "parent": "iznanka:story/crossing",
+  "display": {
+    "icon": {
+      "id": "iznanka:demogorgon_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.iznanka.first_predator.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.first_predator.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

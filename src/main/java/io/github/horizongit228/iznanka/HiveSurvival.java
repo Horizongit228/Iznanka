@@ -131,7 +131,7 @@ public final class HiveSurvival {
             if(next==null){NEXT_HUNT.put(p,now+400);continue;}
             if(now<next)continue;
             NEXT_HUNT.put(p,now+(value>=65?260:600));
-            if(IznankaSettings.GAME.on("hive_hunts")&&(value>=65||zone==2&&world.getRandom().nextInt(3)==0)){
+            if(IznankaSettings.GAME.on("hive_hunts")&&(!IznankaSettings.GAME.on("creature_campaign")||CreatureCampaign.stage(world)>=2)&&(value>=65||zone==2&&world.getRandom().nextInt(3)==0)){
                 if(spawnCrawler(world,p)){
                     p.sendMessage(Text.translatable("story.iznanka.hunted"),true);
                     world.playSound(null,p.getBlockPos(),VecnaSounds.AMBIENT,SoundCategory.HOSTILE,0.65f,0.8f);

@@ -43,5 +43,6 @@ public final class IznankaTabs {
         story.addAll(RuinsLore.ITEMS);
         group("story",Iznanka.RIFT_KEY,story);
         group("survival",HiveSurvival.SPORE_FILTER,HiveSurvival.ITEMS);
+        group("creatures",DemoCreatures.EGGS.get(0),DemoCreatures.EGGS);
     }
 }
