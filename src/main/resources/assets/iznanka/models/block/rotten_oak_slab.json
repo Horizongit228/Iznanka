@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "iznanka:block/rotten_oak_slab",
+    "top": "iznanka:block/rotten_oak_slab",
+    "side": "iznanka:block/rotten_oak_slab"
+  }
+}

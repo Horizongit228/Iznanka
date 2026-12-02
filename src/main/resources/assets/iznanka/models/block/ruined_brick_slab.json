@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "iznanka:block/ruined_brick_slab",
+    "top": "iznanka:block/ruined_brick_slab",
+    "side": "iznanka:block/ruined_brick_slab"
+  }
+}

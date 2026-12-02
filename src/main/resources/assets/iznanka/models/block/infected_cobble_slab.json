@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "iznanka:block/infected_cobble_slab",
+    "top": "iznanka:block/infected_cobble_slab",
+    "side": "iznanka:block/infected_cobble_slab"
+  }
+}

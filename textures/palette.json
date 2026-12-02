@@ -281,71 +281,71 @@
   {
     "id": "flesh_block",
     "style": "flesh",
-    "low": "62262d",
-    "high": "bb554c",
+    "low": "751d13",
+    "high": "da4120",
     "frames": 1
   },
   {
     "id": "vein_block",
     "style": "vein",
-    "low": "33232d",
-    "high": "dc473d",
+    "low": "3f1b13",
+    "high": "ff361a",
     "frames": 6
   },
   {
     "id": "pulsing_membrane",
     "style": "cell",
-    "low": "56212c",
-    "high": "de554f",
+    "low": "671912",
+    "high": "ff4121",
     "frames": 8
   },
   {
     "id": "spore_sac",
     "style": "spore",
-    "low": "472a36",
-    "high": "dc986a",
+    "low": "562017",
+    "high": "ff742d",
     "frames": 6
   },
   {
     "id": "hive_core",
     "style": "core",
-    "low": "3c1722",
-    "high": "f85b4e",
+    "low": "49110e",
+    "high": "ff4521",
     "frames": 8
   },
   {
     "id": "rift_mass",
     "style": "rift",
-    "low": "231e32",
-    "high": "ff4a47",
+    "low": "2d1715",
+    "high": "ff381e",
     "frames": 8
   },
   {
     "id": "blood_crystal",
     "style": "crystal",
-    "low": "581e35",
-    "high": "f17069",
+    "low": "691716",
+    "high": "ff552c",
     "frames": 6
   },
   {
     "id": "living_tendril_block",
     "style": "bark",
-    "low": "301b27",
-    "high": "bb3e3a",
+    "low": "3c1510",
+    "high": "da2f18",
     "frames": 6
   },
   {
     "id": "red_ichor_block",
     "style": "liquid",
-    "low": "4c1424",
-    "high": "e35a43",
+    "low": "5c0f0f",
+    "high": "ff441c",
     "frames": 8
   },
   {
     "id": "hive_shell",
     "style": "cell",
-    "low": "36212b",
-    "high": "956157",
+    "low": "431912",
+    "high": "af4a25",
     "frames": 1
   },
   {
@@ -895,6 +895,332 @@
     "style": "stone",
     "low": "493337",
     "high": "a48783",
+    "frames": 1
+  },
+  {
+    "id": "decayed_white_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "white_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_light_gray_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "light_gray_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_gray_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "gray_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_black_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "black_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_red_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "red_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_orange_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "orange_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_brown_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "brown_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_yellow_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "yellow_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_green_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "green_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_lime_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "lime_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_blue_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "blue_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_light_blue_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "light_blue_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_cyan_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "cyan_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_purple_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "purple_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_magenta_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "magenta_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "decayed_pink_wool",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "pink_wool",
+    "tint": "plant"
+  },
+  {
+    "id": "corroded_white_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "white_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "corroded_gray_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "gray_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "corroded_black_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "black_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "corroded_red_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "red_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "corroded_brown_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "brown_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "corroded_orange_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "orange_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "corroded_yellow_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "yellow_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "corroded_green_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "green_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "corroded_blue_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "blue_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "corroded_purple_concrete",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "purple_concrete",
+    "tint": "material"
+  },
+  {
+    "id": "infected_stone_slab",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "stone",
+    "tint": "material"
+  },
+  {
+    "id": "ruined_brick_slab",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "stone_bricks",
+    "tint": "material"
+  },
+  {
+    "id": "infected_cobble_slab",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "cobblestone",
+    "tint": "material"
+  },
+  {
+    "id": "rotten_oak_slab",
+    "style": "stone",
+    "low": "39180f",
+    "high": "ab3922",
+    "frames": 1,
+    "source": "oak_planks",
+    "tint": "material"
+  },
+  {
+    "id": "hive_nodule",
+    "style": "cell",
+    "low": "3e150b",
+    "high": "cc4924",
+    "frames": 8
+  },
+  {
+    "id": "ember_veins",
+    "style": "vein",
+    "low": "341008",
+    "high": "e94c16",
+    "frames": 8
+  },
+  {
+    "id": "living_heartstone",
+    "style": "core",
+    "low": "3b1007",
+    "high": "ff5a22",
+    "frames": 8
+  },
+  {
+    "id": "spore_carpet_block",
+    "style": "spore",
+    "low": "482010",
+    "high": "c78043",
+    "frames": 6
+  },
+  {
+    "id": "hive_resin",
+    "style": "liquid",
+    "low": "4a1608",
+    "high": "b84a19",
+    "frames": 8
+  },
+  {
+    "id": "black_mycelium",
+    "style": "vein",
+    "low": "21110c",
+    "high": "863522",
+    "frames": 1
+  },
+  {
+    "id": "fossilized_tendrils",
+    "style": "bark",
+    "low": "321c12",
+    "high": "8e4125",
+    "frames": 1
+  },
+  {
+    "id": "hive_bone",
+    "style": "layer",
+    "low": "533020",
+    "high": "cb9b68",
     "frames": 1
   }
 ]

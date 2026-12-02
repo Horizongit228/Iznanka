@@ -36,10 +36,10 @@ tasks.register('generateIznankaTextures') {
                     int rr=(argb>>>16)&255,gg=(argb>>>8)&255,bb=argb&255
                     double l=0.2126*rr+0.7152*gg+0.0722*bb
                     // Preserve masonry joints, leaf silhouettes, and grass blades; only shift the palette.
-                    double n=spec.tint=='plant'?0.78:0.91
-                    int red=(int)Math.min(255,l*n+15+rr*0.06)
-                    int green=(int)Math.min(255,l*n*0.73+8)
-                    int blue=(int)Math.min(255,l*n*0.72+10)
+                    double n=spec.tint=='plant'?1.04:1.00
+                    int red=(int)Math.min(255,l*n*1.12+23)
+                    int green=(int)Math.min(255,l*n*0.43+5)
+                    int blue=(int)Math.min(255,l*n*0.24+3)
                     tinted.setRGB(x,y,(alpha<<24)|(red<<16)|(green<<8)|blue)
                 }
                 ImageIO.write(tinted,'PNG',new File(target,spec.id+'.png'))
@@ -114,7 +114,7 @@ tasks.register('generateIznankaTextures') {
         }
         } finally { vanilla.close() }
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
-        if(entries.size()!=102) throw new GradleException('Unexpected number of Iznanka textures')
+        if(entries.size()!=140) throw new GradleException('Unexpected number of Iznanka textures')
     }
 }
 project.sourceSets.main.resources.srcDir(project.files(output).builtBy(project.tasks.named('generateIznankaTextures')))

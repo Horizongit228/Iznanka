@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "iznanka:block/ruined_brick_slab"
+    },
+    "type=top": {
+      "model": "iznanka:block/ruined_brick_slab_top"
+    },
+    "type=double": {
+      "model": "iznanka:block/ruined_brick_slab_double"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:infected_stone_slab",
+    "iznanka:ruined_brick_slab",
+    "iznanka:infected_cobble_slab",
+    "iznanka:rotten_oak_slab"
+  ]
+}

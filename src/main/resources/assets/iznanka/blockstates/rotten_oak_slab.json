@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "iznanka:block/rotten_oak_slab"
+    },
+    "type=top": {
+      "model": "iznanka:block/rotten_oak_slab_top"
+    },
+    "type=double": {
+      "model": "iznanka:block/rotten_oak_slab_double"
+    }
+  }
+}

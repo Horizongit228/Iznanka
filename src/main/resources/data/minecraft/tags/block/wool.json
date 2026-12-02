@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:decayed_white_wool",
+    "iznanka:decayed_light_gray_wool",
+    "iznanka:decayed_gray_wool",
+    "iznanka:decayed_black_wool",
+    "iznanka:decayed_red_wool",
+    "iznanka:decayed_orange_wool",
+    "iznanka:decayed_brown_wool",
+    "iznanka:decayed_yellow_wool",
+    "iznanka:decayed_green_wool",
+    "iznanka:decayed_lime_wool",
+    "iznanka:decayed_blue_wool",
+    "iznanka:decayed_light_blue_wool",
+    "iznanka:decayed_cyan_wool",
+    "iznanka:decayed_purple_wool",
+    "iznanka:decayed_magenta_wool",
+    "iznanka:decayed_pink_wool"
+  ]
+}

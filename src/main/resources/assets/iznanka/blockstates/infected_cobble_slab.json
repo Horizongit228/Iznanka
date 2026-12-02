@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "iznanka:block/infected_cobble_slab"
+    },
+    "type=top": {
+      "model": "iznanka:block/infected_cobble_slab_top"
+    },
+    "type=double": {
+      "model": "iznanka:block/infected_cobble_slab_double"
+    }
+  }
+}

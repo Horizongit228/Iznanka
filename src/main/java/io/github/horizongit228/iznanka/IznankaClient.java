@@ -14,7 +14,7 @@ public final class IznankaClient implements ClientModInitializer {
         DimensionRenderingRegistry.registerDimensionEffects(Iznanka.id("upside_down"),
                 new DimensionEffects(Float.NaN, false, DimensionEffects.SkyType.NONE, false, true) {
                     @Override public Vec3d adjustFogColor(Vec3d color,float sunHeight) {
-                        return new Vec3d(0.27,0.035,0.055);
+                        return new Vec3d(0.32,0.025,0.012);
                     }
                     @Override public boolean useThickFog(int x,int z) { return true; }
                 });

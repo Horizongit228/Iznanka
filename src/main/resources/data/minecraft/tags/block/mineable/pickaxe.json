@@ -51,6 +51,27 @@
     "iznanka:infected_cut_red_sandstone",
     "iznanka:infected_chiseled_red_sandstone",
     "iznanka:infected_obsidian",
-    "iznanka:infected_blackstone"
+    "iznanka:infected_blackstone",
+    "iznanka:corroded_white_concrete",
+    "iznanka:corroded_gray_concrete",
+    "iznanka:corroded_black_concrete",
+    "iznanka:corroded_red_concrete",
+    "iznanka:corroded_brown_concrete",
+    "iznanka:corroded_orange_concrete",
+    "iznanka:corroded_yellow_concrete",
+    "iznanka:corroded_green_concrete",
+    "iznanka:corroded_blue_concrete",
+    "iznanka:corroded_purple_concrete",
+    "iznanka:infected_stone_slab",
+    "iznanka:ruined_brick_slab",
+    "iznanka:infected_cobble_slab",
+    "iznanka:hive_nodule",
+    "iznanka:ember_veins",
+    "iznanka:living_heartstone",
+    "iznanka:spore_carpet_block",
+    "iznanka:hive_resin",
+    "iznanka:black_mycelium",
+    "iznanka:fossilized_tendrils",
+    "iznanka:hive_bone"
   ]
 }
