@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "iznanka:block/ruined_mossy_bricks"
+  }
+}

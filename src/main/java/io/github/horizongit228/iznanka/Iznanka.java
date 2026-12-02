@@ -41,6 +41,40 @@ public final class Iznanka implements ModInitializer {
     public static final Block DEAD_LOG = register("dead_log", new PillarBlock(AbstractBlock.Settings.copy(Blocks.OAK_LOG)));
     public static final Block DEAD_LEAVES = register("dead_leaves", new LeavesBlock(AbstractBlock.Settings.copy(Blocks.OAK_LEAVES)));
     public static final Block ROTTEN_PLANKS = block("rotten_planks", Blocks.OAK_PLANKS);
+    public static final Block ASH_SAND = register("ash_sand", new Block(AbstractBlock.Settings.copy(Blocks.SAND)));
+    public static final Block BLOOD_SAND = register("blood_sand", new Block(AbstractBlock.Settings.copy(Blocks.RED_SAND)));
+    public static final Block INFECTED_GRAVEL = register("infected_gravel", new Block(AbstractBlock.Settings.copy(Blocks.GRAVEL)));
+    public static final Block INFECTED_CLAY = register("infected_clay", new Block(AbstractBlock.Settings.copy(Blocks.CLAY)));
+    public static final Block ROTTED_COARSE_DIRT = register("rotted_coarse_dirt", new Block(AbstractBlock.Settings.copy(Blocks.COARSE_DIRT)));
+    public static final Block ROOTED_FLESH_SOIL = register("rooted_flesh_soil", new Block(AbstractBlock.Settings.copy(Blocks.ROOTED_DIRT)));
+    public static final Block WITHERED_PODZOL = register("withered_podzol", new Block(AbstractBlock.Settings.copy(Blocks.PODZOL)));
+    public static final Block INFECTED_MUD = register("infected_mud", new Block(AbstractBlock.Settings.copy(Blocks.MUD)));
+    public static final Block CORRODED_GRANITE = register("corroded_granite", new Block(AbstractBlock.Settings.copy(Blocks.GRANITE)));
+    public static final Block CORRODED_DIORITE = register("corroded_diorite", new Block(AbstractBlock.Settings.copy(Blocks.DIORITE)));
+    public static final Block CORRODED_ANDESITE = register("corroded_andesite", new Block(AbstractBlock.Settings.copy(Blocks.ANDESITE)));
+    public static final Block INFECTED_TUFF = register("infected_tuff", new Block(AbstractBlock.Settings.copy(Blocks.TUFF)));
+    public static final Block INFECTED_CALCITE = register("infected_calcite", new Block(AbstractBlock.Settings.copy(Blocks.CALCITE)));
+    public static final Block INFECTED_DRIPSTONE = register("infected_dripstone", new Block(AbstractBlock.Settings.copy(Blocks.DRIPSTONE_BLOCK)));
+    public static final Block CORRODED_COBBLESTONE = register("corroded_cobblestone", new Block(AbstractBlock.Settings.copy(Blocks.COBBLESTONE)));
+    public static final Block DEAD_MOSSY_COBBLESTONE = register("dead_mossy_cobblestone", new Block(AbstractBlock.Settings.copy(Blocks.MOSSY_COBBLESTONE)));
+    public static final Block RUINED_STONE_BRICKS = register("ruined_stone_bricks", new Block(AbstractBlock.Settings.copy(Blocks.STONE_BRICKS)));
+    public static final Block CRACKED_INFECTED_BRICKS = register("cracked_infected_bricks", new Block(AbstractBlock.Settings.copy(Blocks.CRACKED_STONE_BRICKS)));
+    public static final Block RUINED_MOSSY_BRICKS = register("ruined_mossy_bricks", new Block(AbstractBlock.Settings.copy(Blocks.MOSSY_STONE_BRICKS)));
+    public static final Block BURNT_BRICKS = register("burnt_bricks", new Block(AbstractBlock.Settings.copy(Blocks.BRICKS)));
+    public static final Block INFECTED_SANDSTONE = register("infected_sandstone", new Block(AbstractBlock.Settings.copy(Blocks.SANDSTONE)));
+    public static final Block INFECTED_RED_SANDSTONE = register("infected_red_sandstone", new Block(AbstractBlock.Settings.copy(Blocks.RED_SANDSTONE)));
+    public static final Block DECAYED_TERRACOTTA = register("decayed_terracotta", new Block(AbstractBlock.Settings.copy(Blocks.TERRACOTTA)));
+    public static final Block DEAD_MOSS = register("dead_moss", new Block(AbstractBlock.Settings.copy(Blocks.MOSS_BLOCK)));
+    public static final Block FLESH_BLOCK = register("flesh_block", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
+    public static final Block VEIN_BLOCK = register("vein_block", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
+    public static final Block PULSING_MEMBRANE = register("pulsing_membrane", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
+    public static final Block SPORE_SAC = register("spore_sac", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
+    public static final Block HIVE_CORE = register("hive_core", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK).luminance(state -> 12)));
+    public static final Block RIFT_MASS = register("rift_mass", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK).luminance(state -> 9)));
+    public static final Block BLOOD_CRYSTAL = register("blood_crystal", new Block(AbstractBlock.Settings.copy(Blocks.AMETHYST_BLOCK).luminance(state -> 5)));
+    public static final Block LIVING_TENDRIL_BLOCK = register("living_tendril_block", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
+    public static final Block RED_ICHOR_BLOCK = register("red_ichor_block", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
+    public static final Block HIVE_SHELL = register("hive_shell", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
     public static final Item RIFT_KEY = Registry.register(Registries.ITEM, id("rift_key"),
             new Item(new Item.Settings().maxCount(1)));
     public static final EntityType<VecnaEntity> VECNA = Registry.register(Registries.ENTITY_TYPE, id("vecna"),
@@ -70,6 +104,31 @@ public final class Iznanka implements ModInitializer {
         for (Block b : new Block[]{Blocks.OAK_PLANKS, Blocks.BIRCH_PLANKS, Blocks.SPRUCE_PLANKS,
                 Blocks.JUNGLE_PLANKS, Blocks.ACACIA_PLANKS, Blocks.DARK_OAK_PLANKS, Blocks.CHERRY_PLANKS,
                 Blocks.MANGROVE_PLANKS}) CORRUPTION.put(b, ROTTEN_PLANKS);
+
+        CORRUPTION.put(Blocks.SAND, ASH_SAND);
+        CORRUPTION.put(Blocks.RED_SAND, BLOOD_SAND);
+        CORRUPTION.put(Blocks.GRAVEL, INFECTED_GRAVEL);
+        CORRUPTION.put(Blocks.CLAY, INFECTED_CLAY);
+        CORRUPTION.put(Blocks.COARSE_DIRT, ROTTED_COARSE_DIRT);
+        CORRUPTION.put(Blocks.ROOTED_DIRT, ROOTED_FLESH_SOIL);
+        CORRUPTION.put(Blocks.PODZOL, WITHERED_PODZOL);
+        CORRUPTION.put(Blocks.MUD, INFECTED_MUD);
+        CORRUPTION.put(Blocks.GRANITE, CORRODED_GRANITE);
+        CORRUPTION.put(Blocks.DIORITE, CORRODED_DIORITE);
+        CORRUPTION.put(Blocks.ANDESITE, CORRODED_ANDESITE);
+        CORRUPTION.put(Blocks.TUFF, INFECTED_TUFF);
+        CORRUPTION.put(Blocks.CALCITE, INFECTED_CALCITE);
+        CORRUPTION.put(Blocks.DRIPSTONE_BLOCK, INFECTED_DRIPSTONE);
+        CORRUPTION.put(Blocks.COBBLESTONE, CORRODED_COBBLESTONE);
+        CORRUPTION.put(Blocks.MOSSY_COBBLESTONE, DEAD_MOSSY_COBBLESTONE);
+        CORRUPTION.put(Blocks.STONE_BRICKS, RUINED_STONE_BRICKS);
+        CORRUPTION.put(Blocks.CRACKED_STONE_BRICKS, CRACKED_INFECTED_BRICKS);
+        CORRUPTION.put(Blocks.MOSSY_STONE_BRICKS, RUINED_MOSSY_BRICKS);
+        CORRUPTION.put(Blocks.BRICKS, BURNT_BRICKS);
+        CORRUPTION.put(Blocks.SANDSTONE, INFECTED_SANDSTONE);
+        CORRUPTION.put(Blocks.RED_SANDSTONE, INFECTED_RED_SANDSTONE);
+        CORRUPTION.put(Blocks.TERRACOTTA, DECAYED_TERRACOTTA);
+        CORRUPTION.put(Blocks.MOSS_BLOCK, DEAD_MOSS);
 
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> ITEMS.values().forEach(entries::add));

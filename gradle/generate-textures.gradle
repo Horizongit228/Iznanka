@@ -1,0 +1,88 @@
+import groovy.json.JsonSlurper
+import java.awt.image.BufferedImage
+import javax.imageio.ImageIO
+
+def palette = layout.projectDirectory.file('textures/palette.json')
+def output = layout.buildDirectory.dir('generated/iznankaTextures')
+tasks.register('generateIznankaTextures') {
+    inputs.file(palette)
+    inputs.file(layout.projectDirectory.file('gradle/generate-textures.gradle'))
+    outputs.dir(output)
+    doLast {
+        def target = new File(output.get().asFile, 'assets/iznanka/textures/block')
+        target.mkdirs()
+        def entries = new JsonSlurper().parse(palette.asFile)
+        def clamp = { double v -> Math.max(0d, Math.min(1d,v)) }
+        entries.each { spec ->
+            int frames = spec.frames as int
+            String id = spec.id
+            String style = spec.style
+            int low = Integer.parseInt(spec.low as String,16)
+            int high = Integer.parseInt(spec.high as String,16)
+            int seed = id.hashCode()
+            def noise = { int x,int y,int n ->
+                long h = ((x+17L)*374761393L) ^ ((y+31L)*668265263L) ^ ((n+seed)*2246822519L)
+                h = (h ^ (h >>> 13))*1274126177L
+                ((h ^ (h >>> 16)) & 0x7fffffffL) / 2147483647d
+            }
+            BufferedImage image = new BufferedImage(16, 16*frames, BufferedImage.TYPE_INT_RGB)
+            for (int f=0;f<frames;f++) {
+                double phase = f * 2d * Math.PI / frames
+                double pulse = frames > 1 ? (1d+Math.sin(phase))/2d : 0.5d
+                for (int y=0;y<16;y++) for (int x=0;x<16;x++) {
+                    double n=noise(x,y,0), g=noise(x.intdiv(2),y.intdiv(2),1)
+                    double vein=Math.min(Math.abs(Math.sin(x*0.68+Math.sin(y*0.5)*1.3)), Math.abs(Math.sin(y*0.5+Math.cos(x*0.62)*1.8)))
+                    double v=0.18+0.34*n+0.19*g
+                    switch(style) {
+                        case 'grain': v=0.15+0.66*n; break
+                        case 'earth': v=0.12+0.48*g+0.22*n+(vein<0.11?0.16:0); break
+                        case 'stone': v=0.18+0.38*g+0.20*n+(vein<0.09?0.22:0); break
+                        case 'pebble': v=0.11+0.57*noise((x+y%3).intdiv(3),y.intdiv(3),2)+0.20*n; break
+                        case 'leaf': v=0.13+0.63*noise(x.intdiv(2),y.intdiv(2),4)+0.14*n; break
+                        case 'brick':
+                        case 'cobble':
+                            int h=style=='brick'?4:5, w=style=='brick'?8:5
+                            int off=(y.intdiv(h)%2)*w.intdiv(2)
+                            boolean edge=y%h==0||(x+off)%w==0
+                            v=edge?0.035+0.1*n:0.23+0.40*noise((x+off).intdiv(w),y.intdiv(h),3)+0.2*n
+                            if (!edge && vein<0.08) v*=0.5
+                            break
+                        case 'plank': v=y%4==0?0.025+0.08*n:0.25+0.29*noise(x.intdiv(4),y.intdiv(4),3)+0.22*n+(Math.sin(x*0.65+y*0.8)>0.85?0.14:0); break
+                        case 'bark': v=0.12+0.45*(0.5+0.5*Math.sin(x*1.35+Math.sin(y*0.38+phase)*1.3))+0.16*n+(vein<0.13?0.12+0.25*pulse:0); break
+                        case 'layer': v=y%5==0?0.10+0.12*n:0.23+0.24*Math.pow(Math.sin(y*0.6),2)+0.26*g+0.12*n; break
+                        case 'flesh': v=0.20+0.38*g+0.17*n+(vein<0.16?0.24:0); break
+                        case 'vein': v=0.10+0.2*n+0.16*g+(vein<0.27?0.35+0.32*pulse:vein<0.43?0.14:0); break
+                        case 'cell':
+                            double q=Math.min(Math.abs(Math.sin(x*0.66+Math.sin(y*0.4))),Math.abs(Math.sin(y*0.71+Math.cos(x*0.4))))
+                            v=0.14+0.25*n+(q<0.25?0.40+0.28*pulse:0.10*g); break
+                        case 'spore':
+                            double d=Math.hypot((x%8)-3.5,(y%8)-3.5)
+                            v=0.10+0.23*n+(d<2.6?0.46+0.3*pulse:d<3.4?0.15:0); break
+                        case 'core':
+                            double radius=Math.hypot(x-7.5,y-7.5)
+                            v=0.08+0.2*n+(radius<3.2+pulse*1.4?0.60+0.25*pulse:vein<0.22?0.36:0); break
+                        case 'rift': v=0.06+0.22*n+(Math.abs(x-7.5-2*Math.sin(y*0.52+phase))<1.6+pulse?0.58+0.3*pulse:vein<0.18?0.22:0); break
+                        case 'crystal': v=0.15+0.3*n+(Math.sin((x+y)*0.9)>0?0.30:0)+(Math.abs((x+y)%8-2)<1?0.18*pulse:0); break
+                        case 'liquid': v=0.12+0.20*n+0.55*(0.5+0.5*Math.sin(x*0.68+y*0.4+phase)); break
+                        case 'ring': v=0.12+0.20*n+0.5*(0.5+0.5*Math.sin(Math.hypot(x-7.5,y-7.5)*2.1)); break
+                        case 'side': v=y<3+(int)(noise(x,0,0)*3)?0.5+0.4*n:0.12+0.40*g+0.17*n; break
+                    }
+                    v=clamp(v)
+                    int rgb=0
+                    for(int shift=16;shift>=0;shift-=8){
+                        int a=(low>>shift)&255, b=(high>>shift)&255
+                        rgb |= ((int)Math.round(a+(b-a)*v)) << shift
+                    }
+                    image.setRGB(x,y+f*16,rgb)
+                }
+            }
+            File png = new File(target,id+'.png')
+            if(!ImageIO.write(image,'PNG',png)) throw new GradleException('PNG writer unavailable')
+            def check=ImageIO.read(png)
+            if(check.width!=16 || check.height!=frames*16) throw new GradleException('Invalid texture: '+id)
+        }
+        if(entries.size()!=43) throw new GradleException('Unexpected number of Iznanka textures')
+    }
+}
+sourceSets.main.resources.srcDir(output)
+tasks.named('processResources') { dependsOn(tasks.named('generateIznankaTextures')) }

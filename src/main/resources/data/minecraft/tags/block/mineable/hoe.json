@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "iznanka:dead_leaves"
+    "iznanka:dead_leaves",
+    "iznanka:dead_moss"
   ]
 }

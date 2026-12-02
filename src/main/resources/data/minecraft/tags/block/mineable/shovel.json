@@ -2,6 +2,14 @@
   "replace": false,
   "values": [
     "iznanka:dead_grass",
-    "iznanka:infected_dirt"
+    "iznanka:infected_dirt",
+    "iznanka:ash_sand",
+    "iznanka:blood_sand",
+    "iznanka:infected_gravel",
+    "iznanka:infected_clay",
+    "iznanka:rotted_coarse_dirt",
+    "iznanka:rooted_flesh_soil",
+    "iznanka:withered_podzol",
+    "iznanka:infected_mud"
   ]
 }

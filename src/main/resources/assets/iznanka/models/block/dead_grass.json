@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "all": "minecraft:block/nether_wart_block"
+    "top": "iznanka:block/dead_grass",
+    "side": "iznanka:block/dead_grass_side",
+    "bottom": "iznanka:block/infected_dirt"
   }
 }

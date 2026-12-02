@@ -1,0 +1,303 @@
+[
+  {
+    "id": "dead_grass",
+    "style": "earth",
+    "low": "40272a",
+    "high": "865044",
+    "frames": 1
+  },
+  {
+    "id": "infected_dirt",
+    "style": "earth",
+    "low": "372426",
+    "high": "69403b",
+    "frames": 1
+  },
+  {
+    "id": "infected_stone",
+    "style": "stone",
+    "low": "343035",
+    "high": "753c45",
+    "frames": 1
+  },
+  {
+    "id": "infected_deepslate",
+    "style": "stone",
+    "low": "232129",
+    "high": "5c333b",
+    "frames": 1
+  },
+  {
+    "id": "dead_log",
+    "style": "bark",
+    "low": "302027",
+    "high": "865044",
+    "frames": 1
+  },
+  {
+    "id": "dead_leaves",
+    "style": "leaf",
+    "low": "30252a",
+    "high": "914039",
+    "frames": 1
+  },
+  {
+    "id": "rotten_planks",
+    "style": "plank",
+    "low": "3b2929",
+    "high": "85504a",
+    "frames": 1
+  },
+  {
+    "id": "ash_sand",
+    "style": "grain",
+    "low": "504145",
+    "high": "926f68",
+    "frames": 1
+  },
+  {
+    "id": "blood_sand",
+    "style": "grain",
+    "low": "652e2a",
+    "high": "ab4f3d",
+    "frames": 1
+  },
+  {
+    "id": "infected_gravel",
+    "style": "pebble",
+    "low": "393038",
+    "high": "845c62",
+    "frames": 1
+  },
+  {
+    "id": "infected_clay",
+    "style": "earth",
+    "low": "453842",
+    "high": "885261",
+    "frames": 1
+  },
+  {
+    "id": "rotted_coarse_dirt",
+    "style": "pebble",
+    "low": "332326",
+    "high": "755046",
+    "frames": 1
+  },
+  {
+    "id": "rooted_flesh_soil",
+    "style": "vein",
+    "low": "492a29",
+    "high": "a44b41",
+    "frames": 1
+  },
+  {
+    "id": "withered_podzol",
+    "style": "leaf",
+    "low": "3c2829",
+    "high": "845047",
+    "frames": 1
+  },
+  {
+    "id": "infected_mud",
+    "style": "earth",
+    "low": "28212c",
+    "high": "65404e",
+    "frames": 1
+  },
+  {
+    "id": "corroded_granite",
+    "style": "pebble",
+    "low": "513039",
+    "high": "975c58",
+    "frames": 1
+  },
+  {
+    "id": "corroded_diorite",
+    "style": "pebble",
+    "low": "575055",
+    "high": "987c77",
+    "frames": 1
+  },
+  {
+    "id": "corroded_andesite",
+    "style": "stone",
+    "low": "40383f",
+    "high": "81535c",
+    "frames": 1
+  },
+  {
+    "id": "infected_tuff",
+    "style": "stone",
+    "low": "353237",
+    "high": "77614c",
+    "frames": 1
+  },
+  {
+    "id": "infected_calcite",
+    "style": "stone",
+    "low": "69565a",
+    "high": "bb9290",
+    "frames": 1
+  },
+  {
+    "id": "infected_dripstone",
+    "style": "bark",
+    "low": "51312d",
+    "high": "9c6151",
+    "frames": 1
+  },
+  {
+    "id": "corroded_cobblestone",
+    "style": "cobble",
+    "low": "34303a",
+    "high": "81525a",
+    "frames": 1
+  },
+  {
+    "id": "dead_mossy_cobblestone",
+    "style": "cobble",
+    "low": "383138",
+    "high": "8e4a42",
+    "frames": 1
+  },
+  {
+    "id": "ruined_stone_bricks",
+    "style": "brick",
+    "low": "40353c",
+    "high": "8a6266",
+    "frames": 1
+  },
+  {
+    "id": "cracked_infected_bricks",
+    "style": "brick",
+    "low": "423139",
+    "high": "a35c55",
+    "frames": 1
+  },
+  {
+    "id": "ruined_mossy_bricks",
+    "style": "brick",
+    "low": "343138",
+    "high": "784b40",
+    "frames": 1
+  },
+  {
+    "id": "burnt_bricks",
+    "style": "brick",
+    "low": "572e30",
+    "high": "a65c4d",
+    "frames": 1
+  },
+  {
+    "id": "infected_sandstone",
+    "style": "layer",
+    "low": "70514a",
+    "high": "b48575",
+    "frames": 1
+  },
+  {
+    "id": "infected_red_sandstone",
+    "style": "layer",
+    "low": "66372e",
+    "high": "ad6a4e",
+    "frames": 1
+  },
+  {
+    "id": "decayed_terracotta",
+    "style": "layer",
+    "low": "583b3a",
+    "high": "9a6259",
+    "frames": 1
+  },
+  {
+    "id": "dead_moss",
+    "style": "leaf",
+    "low": "3d252b",
+    "high": "7c4641",
+    "frames": 1
+  },
+  {
+    "id": "flesh_block",
+    "style": "flesh",
+    "low": "62262d",
+    "high": "bb554c",
+    "frames": 1
+  },
+  {
+    "id": "vein_block",
+    "style": "vein",
+    "low": "33232d",
+    "high": "dc473d",
+    "frames": 6
+  },
+  {
+    "id": "pulsing_membrane",
+    "style": "cell",
+    "low": "56212c",
+    "high": "de554f",
+    "frames": 8
+  },
+  {
+    "id": "spore_sac",
+    "style": "spore",
+    "low": "472a36",
+    "high": "dc986a",
+    "frames": 6
+  },
+  {
+    "id": "hive_core",
+    "style": "core",
+    "low": "3c1722",
+    "high": "f85b4e",
+    "frames": 8
+  },
+  {
+    "id": "rift_mass",
+    "style": "rift",
+    "low": "231e32",
+    "high": "ff4a47",
+    "frames": 8
+  },
+  {
+    "id": "blood_crystal",
+    "style": "crystal",
+    "low": "581e35",
+    "high": "f17069",
+    "frames": 6
+  },
+  {
+    "id": "living_tendril_block",
+    "style": "bark",
+    "low": "301b27",
+    "high": "bb3e3a",
+    "frames": 6
+  },
+  {
+    "id": "red_ichor_block",
+    "style": "liquid",
+    "low": "4c1424",
+    "high": "e35a43",
+    "frames": 8
+  },
+  {
+    "id": "hive_shell",
+    "style": "cell",
+    "low": "36212b",
+    "high": "956157",
+    "frames": 1
+  },
+  {
+    "id": "dead_log_top",
+    "style": "ring",
+    "low": "33212a",
+    "high": "a05c4b",
+    "frames": 1
+  },
+  {
+    "id": "dead_grass_side",
+    "style": "side",
+    "low": "372426",
+    "high": "865044",
+    "frames": 1
+  }
+]

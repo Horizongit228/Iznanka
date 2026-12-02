@@ -2,6 +2,31 @@
   "replace": false,
   "values": [
     "iznanka:infected_stone",
-    "iznanka:infected_deepslate"
+    "iznanka:infected_deepslate",
+    "iznanka:corroded_granite",
+    "iznanka:corroded_diorite",
+    "iznanka:corroded_andesite",
+    "iznanka:infected_tuff",
+    "iznanka:infected_calcite",
+    "iznanka:infected_dripstone",
+    "iznanka:corroded_cobblestone",
+    "iznanka:dead_mossy_cobblestone",
+    "iznanka:ruined_stone_bricks",
+    "iznanka:cracked_infected_bricks",
+    "iznanka:ruined_mossy_bricks",
+    "iznanka:burnt_bricks",
+    "iznanka:infected_sandstone",
+    "iznanka:infected_red_sandstone",
+    "iznanka:decayed_terracotta",
+    "iznanka:flesh_block",
+    "iznanka:vein_block",
+    "iznanka:pulsing_membrane",
+    "iznanka:spore_sac",
+    "iznanka:hive_core",
+    "iznanka:rift_mass",
+    "iznanka:blood_crystal",
+    "iznanka:living_tendril_block",
+    "iznanka:red_ichor_block",
+    "iznanka:hive_shell"
   ]
 }
