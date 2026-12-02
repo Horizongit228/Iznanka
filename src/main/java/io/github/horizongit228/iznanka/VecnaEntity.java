@@ -31,7 +31,7 @@ public final class VecnaEntity extends ZombieEntity {
     public boolean isApparition() { return getCommandTags().contains(APPARITION); }
     public void prepareApparition() {
         addCommandTag(APPARITION);
-        setNoAi(true);
+        setAiDisabled(true);
         setInvulnerable(true);
         setSilent(true);
         setNoGravity(true);
