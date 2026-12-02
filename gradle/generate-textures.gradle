@@ -84,5 +84,8 @@ tasks.register('generateIznankaTextures') {
         if(entries.size()!=43) throw new GradleException('Unexpected number of Iznanka textures')
     }
 }
-project.sourceSets.main.resources.srcDir(output)
+project.sourceSets.main.resources.srcDir(project.files(output).builtBy(project.tasks.named('generateIznankaTextures')))
 project.tasks.named('processResources') { dependsOn(project.tasks.named('generateIznankaTextures')) }
+
+// sourcesJar also consumes generated resources, including on clean builds.
+project.tasks.named('sourcesJar') { dependsOn(project.tasks.named('generateIznankaTextures')) }

@@ -17,7 +17,7 @@ jobs:
       - name: Generate block textures
         run: gradle generateIznankaTextures --no-daemon --stacktrace
       - name: Compile and package
-        run: gradle build --no-daemon --stacktrace
+        run: gradle clean build --no-daemon --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: iznanka-fabric-1.21.1
