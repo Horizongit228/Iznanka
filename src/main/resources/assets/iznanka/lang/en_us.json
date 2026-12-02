@@ -1004,5 +1004,15 @@
   "story.iznanka.heart_truth": "The heart reveals thousands of reflections of one world. The seal protected the Overworld from more than Vecna. The relic helps conceal you, but the door remains open.",
   "block.iznanka.infected_seagrass": "Corrupted Seagrass",
   "block.iznanka.infected_tall_seagrass": "Tall Corrupted Seagrass",
-  "block.iznanka.surface_rift": "Upside Down Rift"
+  "block.iznanka.surface_rift": "Upside Down Rift",
+  "config.iznanka.title": "Iznanka Settings",
+  "config.iznanka.fog_percent": "Fog density",
+  "config.iznanka.flashes": "Fog flashes",
+  "config.iznanka.infected_mobs": "Infected mob textures",
+  "config.iznanka.server_hint": "Server settings: /iznanka settings",
+  "config.iznanka.reloaded": "Iznanka settings reloaded.",
+  "key.iznanka.settings": "Iznanka Settings",
+  "key.categories.iznanka": "Iznanka",
+  "mirror.iznanka.invalid": "Select a loaded Overworld area of at most 32768 blocks. Check bounds and queue capacity.",
+  "mirror.iznanka.queued": "Queued %s blocks for reflection."
 }

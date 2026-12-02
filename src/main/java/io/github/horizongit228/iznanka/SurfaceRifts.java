@@ -61,7 +61,7 @@ public final class SurfaceRifts {
             BlockPos p=player.getBlockPos();
             if(world.getBlockState(p).isOf(GATE)||world.getBlockState(p.up()).isOf(GATE))enter(player);
         }
-        if(!upper||world.getTime()%8!=0)return;
+        if(!upper||world.getTime()%8!=0||!IznankaSettings.GAME.on("natural_rifts"))return;
         var q=QUEUE.get(world);if(q==null||q.isEmpty())return;
         var it=q.iterator();ChunkPos cp=it.next();it.remove();
         WorldChunk chunk=world.getChunkManager().getWorldChunk(cp.x,cp.z);if(chunk==null)return;

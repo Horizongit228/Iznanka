@@ -161,15 +161,16 @@ public final class LivingEnvironment {
     }
     private static void tick(ServerWorld world){
         if(!world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN))return;
-        if(world.getTime()%4==0)decorateNext(world);
+        if(world.getTime()%4==0&&IznankaSettings.GAME.get("organic_density")>0)decorateNext(world);
         if(world.getTime()%20!=0)return;
         for(ServerPlayerEntity player:world.getPlayers()){
             if(player.isSpectator())continue;
             long time=world.getTime();
             Random random=world.getRandom();
-            if(time%(HiveZones.region(player.getBlockPos())==2?40:80)==0) strike(world,player,random);
+            int interval=IznankaSettings.GAME.get("lightning_ticks");
+            if(interval>0&&time%(Math.max(20,((interval+19)/20)*20)*(HiveZones.region(player.getBlockPos())==2?1:2))==0)strike(world,player,random);
             Long next=NEXT_AMBIENT.get(player);
-            if(next==null||time>=next){
+            if(IznankaSettings.GAME.on("ambient_sounds")&&(next==null||time>=next)){
                 NEXT_AMBIENT.put(player,time+120+random.nextInt(180));
                 int sound=random.nextInt(5);
                 var event=switch(sound){
@@ -195,7 +196,7 @@ public final class LivingEnvironment {
         if(state.contains(pos.toLong()))return;
         Random random=Random.create(world.getSeed() ^ pos.toLong()*0x9E3779B97F4A7C15L ^ 0x71B9D3L);
         int placedCount=0;
-        for(int i=0;i<260&&placedCount<44;i++){
+        for(int i=0;i<260*IznankaSettings.GAME.get("organic_density")/100&&placedCount<44*IznankaSettings.GAME.get("organic_density")/100;i++){
             int x=pos.getStartX()+2+random.nextInt(12),z=pos.getStartZ()+2+random.nextInt(12);
             int top=world.getTopY(Heightmap.Type.MOTION_BLOCKING_NO_LEAVES,x,z);
             int y=i<150?top+random.nextInt(3)-1:top-1-random.nextInt(40);

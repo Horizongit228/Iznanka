@@ -19,7 +19,7 @@ public final class AbandonedVillages {
     public static void queue(ServerWorld world,WorldChunk chunk,boolean damage) {
         var registry=world.getRegistryManager().get(RegistryKeys.STRUCTURE);
         boolean village=chunk.getStructureReferences().keySet().stream().anyMatch(s -> isVillage(registry.getId(s)));
-        if(village) PENDING.computeIfAbsent(world,w->new LinkedHashMap<>()).put(chunk.getPos(),damage);
+        if(village) PENDING.computeIfAbsent(world,w->new LinkedHashMap<>()).put(chunk.getPos(),damage&&IznankaSettings.GAME.on("structure_damage"));
     }
     private static boolean isVillage(Identifier id) {
         return id!=null && id.getNamespace().equals("minecraft") && id.getPath().startsWith("village_");

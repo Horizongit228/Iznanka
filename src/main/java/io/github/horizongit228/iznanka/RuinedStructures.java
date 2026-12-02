@@ -87,7 +87,7 @@ public final class RuinedStructures {
             if(masonry(st)&&exposed(world,p))candidates.add(p);
         }
         // Cluster damage into visible breaches before adding growth. Old structures also receive a bounded pass.
-        int cap=Math.min(fresh?42:25,Math.max(3,volume/45)),damaged=0;
+        int cap=IznankaSettings.GAME.on("structure_damage")?Math.min(fresh?42:25,Math.max(3,volume/45)):0,damaged=0;
         Set<BlockPos> visited=new HashSet<>();
         for(BlockPos center:candidates){
             if(damaged>=cap)break;
@@ -105,7 +105,7 @@ public final class RuinedStructures {
         }
         if(needsCache&&!madeCache[0])for(BlockPos p:spaces)if(cache(world,p,family,rng)){madeCache[0]=true;break;}
         int growths=0;
-        int limit=HiveZones.region(new BlockPos(pos.getStartX(),0,pos.getStartZ()))==2?76:48;
+        int limit=(HiveZones.region(new BlockPos(pos.getStartX(),0,pos.getStartZ()))==2?76:48)*IznankaSettings.GAME.get("organic_density")/100;
         for(BlockPos p:spaces){if(growths>=limit)break;if(decorate(world,p,rng))growths++;}
         return budget-attempts;
     }
@@ -117,12 +117,12 @@ public final class RuinedStructures {
         var processed=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_structures_v3");
         var outposts=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_outpost_ruins_v1");
         boolean genericDone=processed.contains(pos.toLong());
-        if(genericDone&&outposts.contains(pos.toLong()))return;
+        if(genericDone&&(outposts.contains(pos.toLong())||!IznankaSettings.GAME.on("structure_damage")))return;
         var cacheState=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_structure_caches_v1");
         var registry=world.getRegistryManager().get(RegistryKeys.STRUCTURE);
         Set<StructureStart> starts=new LinkedHashSet<>(world.getStructureAccessor().getStructureStarts(pos,structure->true));
         starts.addAll(chunk.getStructureStarts().values());
-        if(!outposts.contains(pos.toLong())){
+        if(!outposts.contains(pos.toLong())&&IznankaSettings.GAME.on("structure_damage")){
             for(StructureStart start:starts){
                 Identifier id=registry.getId(start.getStructure());
                 if(id==null||!id.getPath().equals("pillager_outpost")||start.getChildren().isEmpty())continue;

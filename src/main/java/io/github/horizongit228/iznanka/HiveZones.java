@@ -29,7 +29,7 @@ public final class HiveZones {
         ServerTickEvents.END_WORLD_TICK.register(HiveZones::tick);
     }
     private static void tick(ServerWorld world){
-        if(!world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN)||world.getTime()%4!=1)return;
+        if(!world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN)||world.getTime()%4!=1||IznankaSettings.GAME.get("organic_density")==0)return;
         var q=QUEUE.get(world);if(q==null||q.isEmpty())return;
         var it=q.iterator();ChunkPos cp=it.next();it.remove();
         WorldChunk chunk=world.getChunkManager().getWorldChunk(cp.x,cp.z);if(chunk==null)return;
@@ -37,9 +37,10 @@ public final class HiveZones {
         if(done.contains(cp.toLong()))return;
         Random rng=Random.create(world.getSeed()^cp.toLong()*0x9E3779B97F4A7C15L^0x904321L);
         int zone=region(new BlockPos(cp.getStartX()+8,0,cp.getStartZ()+8));
-        int count=0,limit=zone==2?54:zone==1?34:22;
+        int density=IznankaSettings.GAME.get("organic_density");
+        int count=0,limit=(zone==2?54:zone==1?34:22)*density/100;
         boolean heart=false;
-        for(int i=0;i<320&&count<limit;i++){
+        for(int i=0;i<320*density/100&&count<limit;i++){
             int x=cp.getStartX()+1+rng.nextInt(14),z=cp.getStartZ()+1+rng.nextInt(14);
             int top=world.getTopY(Heightmap.Type.MOTION_BLOCKING_NO_LEAVES,x,z);
             int low=world.getBottomY()+2,high=Math.min(top-3,world.getTopY()-2);

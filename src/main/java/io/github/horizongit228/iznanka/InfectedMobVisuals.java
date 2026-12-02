@@ -23,6 +23,7 @@ public final class InfectedMobVisuals {
         return Map.copyOf(map);
     }
     public static Identifier choose(Identifier original){
+        if(!IznankaSettings.VISUAL.on("infected_mobs"))return original;
         if(!original.getNamespace().equals("minecraft")||!original.getPath().startsWith("textures/entity/"))return original;
         var client=MinecraftClient.getInstance();
         if(client==null||client.world==null||!client.world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN))return original;

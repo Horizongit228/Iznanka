@@ -5,7 +5,7 @@ public final class LivingAtmosphere {
     private LivingAtmosphere(){}
     public static double pulse(){
         var world=MinecraftClient.getInstance().world;
-        if(world==null)return 0;
+        if(world==null||!IznankaSettings.VISUAL.on("flashes"))return 0;
         long phase=Math.floorMod(world.getTime(),40);
         return phase<5?(1-phase/5.0)*0.09:0;
     }
@@ -22,6 +22,6 @@ public final class LivingAtmosphere {
         double t=world==null?0:world.getTime()*0.009;
         var player=MinecraftClient.getInstance().player;
         int zone=player==null?0:HiveZones.region(player.getBlockPos());
-        return (float)((zone==2?32:zone==1?48:64)+10*Math.sin(t));
+        return (float)(((zone==2?32:zone==1?48:64)+10*Math.sin(t))*100/Math.max(1,IznankaSettings.VISUAL.get("fog_percent")));
     }
 }

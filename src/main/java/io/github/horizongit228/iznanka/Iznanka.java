@@ -229,6 +229,7 @@ public final class Iznanka implements ModInitializer {
         return block;
     }
     @Override public void onInitialize() {
+        IznankaSettings.GAME.load();
         CORRUPTION.put(Blocks.GRASS_BLOCK, DEAD_GRASS);
         CORRUPTION.put(Blocks.DIRT, INFECTED_DIRT);
         CORRUPTION.put(Blocks.STONE, INFECTED_STONE);
@@ -400,6 +401,8 @@ public final class Iznanka implements ModInitializer {
         LivingEnvironment.register();
         InfectedSeagrass.register();
         SurfaceRifts.register();
+        BuildMirror.register();
+        OverworldInfection.register();
         HiveZones.register();
         HiveSurvival.register();
         RuinsLore.register();
@@ -431,6 +434,8 @@ public final class Iznanka implements ModInitializer {
         CommandRegistrationCallback.EVENT.register((dispatcher, access, environment) ->
             dispatcher.register(CommandManager.literal("iznanka")
                 .requires(source -> source.hasPermissionLevel(2))
+                .then(SettingsCommands.settings())
+                .then(SettingsCommands.mirror())
                 .then(CommandManager.literal("travel").executes(context ->
                     travel(context.getSource().getPlayerOrThrow()) ? 1 : 0))));
     }

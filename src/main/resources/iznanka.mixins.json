@@ -6,7 +6,9 @@
   "mixins": [
     "PortalSealMixin",
     "PlayerTravelMixin",
-    "BlockEntityTypeAccess"
+    "BlockEntityTypeAccess",
+    "MirrorInteractionMixin",
+    "MirrorWorldMixin"
   ],
   "injectors": {
     "defaultRequire": 1

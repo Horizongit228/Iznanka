@@ -78,6 +78,7 @@ public final class HiveSurvival {
         PayloadTypeRegistry.playS2C().register(Status.ID,Status.CODEC);
         PlayerBlockBreakEvents.AFTER.register((world,player,pos,state,blockEntity)->{
             if(!(player instanceof ServerPlayerEntity p)||!world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN)||p.isCreative()||p.isSpectator())return;
+            if(!IznankaSettings.GAME.on("hive_pressure"))return;
             if(!(state.getBlock() instanceof LivingGrowthBlock)&&!state.isOf(Iznanka.VEIN_BLOCK)&&!state.isOf(Iznanka.HIVE_CORE))return;
             var data=data(p);int before=data.get(p.getUuid());
             data.set(p.getUuid(),before+(state.isOf(LivingEnvironment.HIVE_HEART)?24:7));
@@ -107,7 +108,7 @@ public final class HiveSurvival {
         ServerTickEvents.END_WORLD_TICK.register(HiveSurvival::tick);
     }
     private static void tick(ServerWorld world){
-        if(world.getTime()%100!=0)return;
+        if(world.getTime()%100!=0||!IznankaSettings.GAME.on("hive_pressure"))return;
         boolean mirror=world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN);
         for(ServerPlayerEntity p:world.getPlayers()){
             if(p.isCreative()||p.isSpectator()||!p.isAlive())continue;
@@ -130,7 +131,7 @@ public final class HiveSurvival {
             if(next==null){NEXT_HUNT.put(p,now+400);continue;}
             if(now<next)continue;
             NEXT_HUNT.put(p,now+(value>=65?260:600));
-            if(value>=65||zone==2&&world.getRandom().nextInt(3)==0){
+            if(IznankaSettings.GAME.on("hive_hunts")&&(value>=65||zone==2&&world.getRandom().nextInt(3)==0)){
                 if(spawnCrawler(world,p)){
                     p.sendMessage(Text.translatable("story.iznanka.hunted"),true);
                     world.playSound(null,p.getBlockPos(),VecnaSounds.AMBIENT,SoundCategory.HOSTILE,0.65f,0.8f);
