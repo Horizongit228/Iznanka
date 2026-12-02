@@ -6,11 +6,13 @@ import java.util.zip.ZipFile
 apply from: 'gradle/vecna-atlas.gradle'
 apply from: 'gradle/story-items.gradle'
 apply from: 'gradle/aquatic-rifts.gradle'
+apply from: 'gradle/mob-skins.gradle'
 
 def palette = project.layout.projectDirectory.file('textures/palette.json')
 def output = project.layout.buildDirectory.dir('generated/iznankaTextures')
 tasks.register('generateIznankaTextures') {
     inputs.file(palette)
+    inputs.file(project.layout.projectDirectory.file('gradle/mob-skins.gradle'))
     inputs.file(project.layout.projectDirectory.file('gradle/aquatic-rifts.gradle'))
     inputs.file(project.layout.projectDirectory.file('textures/story_items.json'))
     inputs.file(project.layout.projectDirectory.file('gradle/story-items.gradle'))
@@ -257,6 +259,7 @@ tasks.register('generateIznankaTextures') {
         }
         File crawlerFile=new File(output.get().asFile,'assets/iznanka/textures/entity/hive_crawler.png')
         crawlerFile.parentFile.mkdirs();ImageIO.write(crawler,'PNG',crawlerFile)
+        project.ext.paintInfectedMobs(output.get().asFile,vanilla)
         } finally { vanilla.close() }
         project.ext.paintVecnaAtlas(output.get().asFile)
         project.ext.paintStoryItems(output.get().asFile)

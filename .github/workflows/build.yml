@@ -81,6 +81,12 @@ jobs:
                   assert int.from_bytes(png[16:20],'big') == 16 and int.from_bytes(png[20:24],'big') == 512, tex
               for block in ['infected_seagrass','infected_tall_seagrass','surface_rift']:
                   assert 'assets/iznanka/blockstates/'+block+'.json' in names, block
+              mob_textures = json.loads(z.read('assets/iznanka/infected_mobs.json'))
+              assert len(mob_textures) >= 100 and len(mob_textures) == len(set(mob_textures))
+              for tex in mob_textures:
+                  path = 'assets/iznanka/textures/infected_entity/'+tex.removeprefix('textures/entity/')
+                  assert path in names and z.read(path)[:8] == b'\x89PNG\r\n\x1a\n', path
+              print(f'Checked {len(mob_textures)} infected mob texture variants')
               atlas = z.read('assets/iznanka/textures/entity/vecna_reborn.png')
               assert int.from_bytes(atlas[16:20],'big') == 512 and int.from_bytes(atlas[20:24],'big') == 512, 'Vecna atlas resolution'
               assert 'data/iznanka/advancement/story/crossing.json' in names

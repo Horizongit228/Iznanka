@@ -115,11 +115,23 @@ public final class RuinedStructures {
         var it=pending.entrySet().iterator();var entry=it.next();ChunkPos pos=entry.getKey();boolean fresh=entry.getValue();it.remove();
         WorldChunk chunk=world.getChunkManager().getWorldChunk(pos.x,pos.z);if(chunk==null)return;
         var processed=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_structures_v3");
-        if(processed.contains(pos.toLong()))return;
+        var outposts=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_outpost_ruins_v1");
+        boolean genericDone=processed.contains(pos.toLong());
+        if(genericDone&&outposts.contains(pos.toLong()))return;
         var cacheState=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_structure_caches_v1");
         var registry=world.getRegistryManager().get(RegistryKeys.STRUCTURE);
         Set<StructureStart> starts=new LinkedHashSet<>(world.getStructureAccessor().getStructureStarts(pos,structure->true));
         starts.addAll(chunk.getStructureStarts().values());
+        if(!outposts.contains(pos.toLong())){
+            for(StructureStart start:starts){
+                Identifier id=registry.getId(start.getStructure());
+                if(id==null||!id.getPath().equals("pillager_outpost")||start.getChildren().isEmpty())continue;
+                for(var piece:start.getChildren())damageOutpost(world,pos,piece.getBoundingBox());
+            }
+            outposts.add(pos.toLong());
+            chunk.setNeedsSaving(true);
+        }
+        if(genericDone)return;
         int budget=2400;
         for(StructureStart start:starts){
             if(start.getChildren().isEmpty())continue;
@@ -169,6 +181,54 @@ public final class RuinedStructures {
             }
         }
         processed.add(pos.toLong());chunk.setNeedsSaving(true);
+    }
+    /**
+     * Scan actual masonry instead of randomly sampling air in a tall tower's bounding box.
+     * Cuts are seeded by the whole piece, so adjacent chunks agree on their location.
+     */
+    private static void damageOutpost(ServerWorld world,ChunkPos cp,BlockBox box){
+        int x0=Math.max(cp.getStartX(),box.getMinX()),x1=Math.min(cp.getStartX()+15,box.getMaxX());
+        int z0=Math.max(cp.getStartZ(),box.getMinZ()),z1=Math.min(cp.getStartZ()+15,box.getMaxZ());
+        int y0=Math.max(world.getBottomY()+1,box.getMinY()),y1=Math.min(world.getTopY()-2,box.getMaxY());
+        if(x0>x1||z0>z1||y0>y1)return;
+        int height=y1-y0+1;
+        int cx=(box.getMinX()+box.getMaxX())/2,cz=(box.getMinZ()+box.getMaxZ())/2;
+        long seed=world.getSeed()^new BlockPos(cx,box.getMinY(),cz).asLong()^0x6C1D90AL;
+        Random rng=Random.create(seed);
+        boolean axis=rng.nextBoolean();
+        int side=rng.nextBoolean()?1:-1;
+        int level=y0+Math.max(1,height/3);
+        int roof=y0+Math.max(1,height*3/4);
+        int width=Math.max(2,Math.min(4,(axis?box.getMaxZ()-box.getMinZ():box.getMaxX()-box.getMinX())/3));
+        List<BlockPos> targets=new ArrayList<>();
+        List<BlockPos> fallback=new ArrayList<>();
+        for(int y=y0+1;y<=y1;y++)for(int x=x0;x<=x1;x++)for(int z=z0;z<=z1;z++){
+            BlockPos p=new BlockPos(x,y,z);
+            BlockState st=world.getBlockState(p);
+            if(!masonry(st)||!world.getFluidState(p).isEmpty())continue;
+            String name=Registries.BLOCK.getId(st.getBlock()).getPath();
+            // The tower uses dark oak, cobblestone, fences and slabs. Do not excavate the natural hillside.
+            if(!(name.contains("plank")||name.contains("_log")||name.contains("_wood")||name.contains("cobblestone")||name.contains("brick")||name.contains("glass")||st.getBlock() instanceof FenceBlock||st.getBlock() instanceof StairsBlock||st.getBlock() instanceof SlabBlock))continue;
+            int along=axis?z-cz:x-cx, across=axis?x-cx:z-cz;
+            boolean hole=y>=level&&y<level+Math.min(5,height/3+1)&&Math.abs(along)<=width&&across*side>=1;
+            boolean roofLoss=y>=roof&&across*side>=1&&along>=0&&along<=width+2;
+            boolean secondHole=y>=level+Math.max(3,height/4)&&y<level+Math.max(3,height/4)+3&&across*side<=-2&&Math.abs(along+2)<=2;
+            if(hole||roofLoss||secondHole)targets.add(p);
+            else if(y>=level&&y<=roof&&Math.abs(along)<=width+1&&across*side>=1)fallback.add(p);
+        }
+        int limit=height>=12?80:18,damaged=0;
+        // Keep a recognizable silhouette and retain containers, banners and other block entities.
+        for(BlockPos p:targets){
+            if(damaged>=limit)break;
+            if(!vacant(world,p))continue;
+            if(world.setBlockState(p,Blocks.AIR.getDefaultState(),Block.NOTIFY_ALL))damaged++;
+        }
+        // Thin structures / unusual piece bounds still receive a visible local breach.
+        if(damaged<Math.min(8,limit))for(BlockPos p:fallback){
+            if(damaged>=Math.min(12,limit))break;
+            if(!vacant(world,p)||!masonry(world.getBlockState(p)))continue;
+            if(world.setBlockState(p,Blocks.AIR.getDefaultState(),Block.NOTIFY_ALL))damaged++;
+        }
     }
     private static boolean sandstone(ServerWorld world,BlockPos p){return Registries.BLOCK.getId(world.getBlockState(p).getBlock()).getPath().contains("sandstone");}
 }

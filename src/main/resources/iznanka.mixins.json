@@ -13,6 +13,7 @@
   },
   "client": [
     "LivingFogMixin",
-    "RiftCrosshairMixin"
+    "RiftCrosshairMixin",
+    "InfectedMobTextureMixin"
   ]
 }

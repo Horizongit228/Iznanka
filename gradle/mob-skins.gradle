@@ -1,0 +1,71 @@
+import groovy.json.JsonOutput
+import java.awt.image.BufferedImage
+import javax.imageio.ImageIO
+
+ext.paintInfectedMobs = { File root, java.util.zip.ZipFile vanilla ->
+    String prefix='assets/minecraft/textures/entity/'
+    Set excluded=['armorstand','banner','bed','boat','chest','conduit','decorated_pot','endercrystal','equipment','fishing_hook','item_frame','lead_knot','minecart','painting','player','shield','signs','skull','trident','projectiles','arrow','experience_orb','shulker_bullet','wind_charge','enderdragon/dragon_beam','enderdragon/dragon_exploding','creeper/creeper_armor'] as Set
+    def made=[]
+    def entries=vanilla.entries()
+    while(entries.hasMoreElements()){
+        def entry=entries.nextElement()
+        if(entry.isDirectory()||!entry.name.startsWith(prefix)||!entry.name.endsWith('.png'))continue
+        String rel=entry.name.substring(prefix.length())
+        String stem=rel.substring(0,rel.length()-4)
+        if(excluded.any { stem==it || stem.startsWith(it+'/') })continue
+        // Skip Steve/Alex standalone skins as well as dedicated player assets.
+        if(stem=='steve'||stem=='alex'||stem.startsWith('player/'))continue
+        BufferedImage src
+        vanilla.getInputStream(entry).withCloseable { src=ImageIO.read(it) }
+        if(src==null)continue
+        def dst=new BufferedImage(src.width,src.height,BufferedImage.TYPE_INT_ARGB)
+        long seed=rel.hashCode()
+        String family=rel.contains('/')?rel.substring(0,rel.indexOf('/')):rel
+        boolean aquatic=family in ['fish','salmon','cod','pufferfish','tropical_fish','dolphin','squid','glow_squid','guardian','turtle','axolotl','drowned','tadpole']
+        boolean bone=family in ['skeleton','wither','wither_skeleton','stray','bogged','skeleton_horse']
+        boolean soft=family in ['cow','pig','sheep','horse','rabbit','cat','wolf','fox','panda','polar_bear','camel','llama','goat','armadillo','sniffer','chicken','parrot','bee','frog','ocelot','bat','mooshroom']
+        boolean overlay=stem.contains('eyes')||stem.contains('emissive')||stem.contains('glow')
+        boolean layer=stem.contains('overlay')||stem.contains('profession')||stem.contains('collar')||stem.contains('saddle')||stem.contains('markings')||stem.contains('wool')
+        double unit=Math.max(1d,src.width/64d)
+        for(int y=0;y<src.height;y++)for(int x=0;x<src.width;x++){
+            int p=src.getRGB(x,y),alpha=(p>>>24)&255
+            if(alpha==0)continue
+            int rr=(p>>>16)&255,gg=(p>>>8)&255,bb=p&255
+            double l=rr*0.2126+gg*0.7152+bb*0.0722
+            double xx=x/unit,yy=y/unit
+            double shift=(seed&255)*0.024
+            // Two interlacing curved vascular channels with ridged edges.
+            double v1=Math.abs(Math.sin(xx*0.36+Math.sin(yy*0.21+shift)*1.9+shift))
+            double v2=Math.abs(Math.sin(yy*0.42+Math.sin(xx*0.27+shift)*1.65))
+            double channel=Math.min(v1,v2)
+            double lesion=Math.sin(xx*0.23+yy*0.15+shift)*Math.sin(yy*0.34-xx*0.11+shift)
+            double grain=Math.sin(xx*2.7+yy*4.1+shift)*4
+            int red=(int)(l*(bone?0.76:soft?0.62:0.68)+13+grain)
+            int green=(int)(l*(bone?0.57:aquatic?0.39:0.33)+7+grain)
+            int blue=(int)(l*(bone?0.56:aquatic?0.48:0.38)+12+grain)
+            if(!overlay){
+                if(channel<0.13){red=36+(int)(l*0.23);green=9+(int)(l*0.10);blue=17+(int)(l*0.12)}
+                else if(channel<0.32){red+=26;green+=3;blue+=7}
+                if(lesion>0.70){red+=20;green-=8;blue-=3}
+                // Preserve visible animal markings and variant distinctions, but mute the colors.
+                if(soft||layer){red+=(int)((rr-l)*0.16);green+=(int)((gg-l)*0.09);blue+=(int)((bb-l)*0.12)}
+            }else{
+                red=(int)(l*0.94+45);green=(int)(l*0.24+8);blue=(int)(l*0.31+10)
+            }
+            red=Math.max(0,Math.min(255,red));green=Math.max(0,Math.min(255,green));blue=Math.max(0,Math.min(255,blue))
+            dst.setRGB(x,y,(alpha<<24)|(red<<16)|(green<<8)|blue)
+        }
+        String asset='textures/infected_entity/'+rel
+        File target=new File(root,'assets/iznanka/'+asset)
+        target.parentFile.mkdirs()
+        if(!ImageIO.write(dst,'PNG',target))throw new GradleException('Could not write '+asset)
+        def meta=vanilla.getEntry(entry.name+'.mcmeta')
+        if(meta!=null)vanilla.getInputStream(meta).withCloseable { new File(target.path+'.mcmeta').bytes=it.bytes }
+        made.add('textures/entity/'+rel)
+    }
+    if(made.size()<100)throw new GradleException('Unexpectedly few mob texture assets: '+made.size())
+    File manifest=new File(root,'assets/iznanka/infected_mobs.json')
+    manifest.parentFile.mkdirs()
+    manifest.text=JsonOutput.prettyPrint(JsonOutput.toJson(made.sort()))
+    println('Generated '+made.size()+' infected entity texture variants')
+}
