@@ -45,9 +45,19 @@ tasks.register('generateIznankaTextures') {
                     if (spec.tint == 'ore' && Math.max(rr,Math.max(gg,bb))-Math.min(rr,Math.min(gg,bb))>38) {
                         red=(int)(red*0.68+rr*0.32); green=(int)(green*0.65+gg*0.35); blue=(int)(blue*0.65+bb*0.35)
                     }
+                    if (spec.tint == 'fluid_water') {
+                        red=(int)(l*0.58+30); green=(int)(l*0.10+5); blue=(int)(l*0.15+11)
+                    }
+                    if (spec.tint == 'fluid_lava') {
+                        red=(int)Math.min(255,l*1.35+26); green=(int)(l*0.17+4); blue=(int)(l*0.25+8)
+                    }
                     tinted.setRGB(x,y,(alpha<<24)|(red<<16)|(green<<8)|blue)
                 }
                 ImageIO.write(tinted,'PNG',new File(target,spec.id+'.png'))
+                if(spec.copyAnimation) {
+                    def animation=vanilla.getEntry(name+'.mcmeta')
+                    if(animation!=null) vanilla.getInputStream(animation).withCloseable { stream -> new File(target,spec.id+'.png.mcmeta').bytes=stream.bytes }
+                }
                 return
             }
             int frames = spec.frames as int
@@ -216,7 +226,7 @@ tasks.register('generateIznankaTextures') {
         println("Generated "+manifest.size()+" building variants, "+madeModels.size()+" model files and "+madeTextures.size()+" mirrored textures")
         } finally { vanilla.close() }
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
-        if(entries.size()!=207) throw new GradleException('Unexpected number of Iznanka textures')
+        if(entries.size()!=212) throw new GradleException('Unexpected number of Iznanka textures')
     }
 }
 project.sourceSets.main.resources.srcDir(project.files(output).builtBy(project.tasks.named('generateIznankaTextures')))

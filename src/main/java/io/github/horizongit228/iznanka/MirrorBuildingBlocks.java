@@ -452,7 +452,7 @@ public final class MirrorBuildingBlocks {
             case "pane","stained_pane" -> new MirrorPane(settings);
             case "carpet" -> new MirrorCarpet(settings);
             case "powder" -> new MirrorPowder(Iznanka.CORRUPTION.getOrDefault(Registries.BLOCK.get(Identifier.ofVanilla(baseName)),Registries.BLOCK.get(Identifier.ofVanilla(baseName))),settings);
-            case "grate" -> new MirrorGlass(settings);
+            case "grate" -> new MirrorGrate(settings);
             case "bulb" -> new MirrorBulb(settings);
             default -> new Block(settings);
         };
@@ -501,7 +501,8 @@ public final class MirrorBuildingBlocks {
     private static final class MirrorGate extends FenceGateBlock { MirrorGate(WoodType type,Settings s){super(type,s);} }
     private static final class MirrorTrapdoor extends TrapdoorBlock { MirrorTrapdoor(BlockSetType type,Settings s){super(type,s);} }
     private static final class MirrorGlazed extends GlazedTerracottaBlock { MirrorGlazed(Settings s){super(s);} }
-    private static final class MirrorGlass extends GlassBlock { MirrorGlass(Settings s){super(s);} }
+    private static final class MirrorGrate extends GrateBlock { MirrorGrate(Settings s){super(s);} }
+    private static final class MirrorGlass extends TransparentBlock { MirrorGlass(Settings s){super(s);} }
     private static final class MirrorTintedGlass extends TintedGlassBlock { MirrorTintedGlass(Settings s){super(s);} }
     private static final class MirrorPane extends PaneBlock { MirrorPane(Settings s){super(s);} }
     private static final class MirrorCarpet extends CarpetBlock { MirrorCarpet(Settings s){super(s);} }

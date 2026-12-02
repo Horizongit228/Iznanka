@@ -23,6 +23,7 @@ public final class IznankaClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlocks(RenderLayer.getTranslucent(), Iznanka.INFECTED_ICE, Iznanka.INFECTED_FROSTED_ICE);
         MirrorBuildingBlocks.CUTOUT.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getCutout()));
         MirrorBuildingBlocks.TRANSLUCENT.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getTranslucent()));
+        MirrorFluidVisuals.register();
         EntityModelLayerRegistry.registerModelLayer(VecnaModel.LAYER, VecnaModel::modelData);
         EntityRendererRegistry.register(Iznanka.VECNA, VecnaRenderer::new);
     }

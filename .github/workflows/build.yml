@@ -32,6 +32,9 @@ jobs:
               for p in palette:
                   if 'door' in p:
                       assert 'assets/iznanka/blockstates/'+p['door']+'.json' in names, p['door']
+              for p in palette:
+                  if p.get('copyAnimation') and not p['id'].endswith('_overlay'):
+                      assert 'assets/iznanka/textures/block/'+p['id']+'.png.mcmeta' in names, p['id']
               buildings = json.loads(pathlib.Path('textures/buildings.json').read_text())
               for b in buildings:
                   assert 'assets/iznanka/blockstates/'+b['id']+'.json' in names, b['id']

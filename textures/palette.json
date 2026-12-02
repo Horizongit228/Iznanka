@@ -1865,5 +1865,55 @@
     "low": "39131b",
     "high": "ab2340",
     "frames": 1
+  },
+  {
+    "id": "mirror_water_still",
+    "source": "water_still",
+    "tint": "fluid_water",
+    "style": "liquid",
+    "low": "24080d",
+    "high": "a42032",
+    "frames": 1,
+    "copyAnimation": true
+  },
+  {
+    "id": "mirror_water_flow",
+    "source": "water_flow",
+    "tint": "fluid_water",
+    "style": "liquid",
+    "low": "24080d",
+    "high": "a42032",
+    "frames": 1,
+    "copyAnimation": true
+  },
+  {
+    "id": "mirror_water_overlay",
+    "source": "water_overlay",
+    "tint": "fluid_water",
+    "style": "liquid",
+    "low": "24080d",
+    "high": "a42032",
+    "frames": 1,
+    "copyAnimation": true
+  },
+  {
+    "id": "mirror_lava_still",
+    "source": "lava_still",
+    "tint": "fluid_lava",
+    "style": "liquid",
+    "low": "24080d",
+    "high": "a42032",
+    "frames": 1,
+    "copyAnimation": true
+  },
+  {
+    "id": "mirror_lava_flow",
+    "source": "lava_flow",
+    "tint": "fluid_lava",
+    "style": "liquid",
+    "low": "24080d",
+    "high": "a42032",
+    "frames": 1,
+    "copyAnimation": true
   }
 ]
