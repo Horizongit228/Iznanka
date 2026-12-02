@@ -1,0 +1,22 @@
+{
+  "parent": "iznanka:story/crossing",
+  "display": {
+    "icon": {
+      "id": "iznanka:ruin_ocean_record"
+    },
+    "title": {
+      "translate": "advancement.iznanka.archive_ocean.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.archive_ocean.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

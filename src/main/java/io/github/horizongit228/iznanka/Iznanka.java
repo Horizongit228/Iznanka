@@ -397,11 +397,14 @@ public final class Iznanka implements ModInitializer {
         InfectedTools.register();
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
         LivingEnvironment.register();
+        RuinsLore.register();
+        RiftTransition.register();
         NetherIgnitionScene.register();
         IznankaTabs.register();
         ServerChunkEvents.CHUNK_LOAD.register(Iznanka::corrupt);
         ServerTickEvents.END_WORLD_TICK.register(Iznanka::atmosphere);
         ServerTickEvents.END_WORLD_TICK.register(AbandonedVillages::tick);
+        ServerTickEvents.END_WORLD_TICK.register(RuinedStructures::tick);
         UseItemCallback.EVENT.register((player, world, hand) -> {
             ItemStack stack = player.getStackInHand(hand);
             if (stack.isOf(MEMORY_ANCHOR)) {
@@ -432,6 +435,7 @@ public final class Iznanka implements ModInitializer {
         CorruptionState state = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_corruption");
         long key = chunk.getPos().toLong();
         boolean fresh = !state.contains(key);
+        RuinedStructures.queue(world,chunk,fresh);
         CorruptionState buildingState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v1");
         CorruptionState extraState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v2");
         CorruptionState finalState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v3");
@@ -519,7 +523,9 @@ public final class Iznanka implements ModInitializer {
         return true;
     }
 
-    static boolean travel(ServerPlayerEntity player) {
+    static boolean travel(ServerPlayerEntity player) { return RiftTransition.begin(player,false); }
+
+    static boolean travelNow(ServerPlayerEntity player) {
         ServerWorld from = player.getServerWorld();
         RegistryKey<World> key;
         if (from.getRegistryKey().equals(World.OVERWORLD)) key = UPSIDE_DOWN;

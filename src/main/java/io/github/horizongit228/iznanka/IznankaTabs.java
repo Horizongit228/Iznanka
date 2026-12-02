@@ -39,6 +39,8 @@ public final class IznankaTabs {
         group("decor",Iznanka.ITEMS.get("mirror_lantern"),items.get("decor"));
         group("redstone",Iznanka.ITEMS.get("mirror_redstone_lamp"),items.get("redstone"));
         group("tools",InfectedTools.ITEMS.get(1),InfectedTools.ITEMS);
-        group("story",Iznanka.RIFT_KEY,List.of(Iznanka.RIFT_KEY,Iznanka.ECHO_FRAGMENT,Iznanka.HIVE_SIGNAL,Iznanka.FRACTURED_SEAL,Iznanka.MEMORY_ANCHOR,Iznanka.VECNA_EGG));
+        var story=new ArrayList<Item>(List.of(Iznanka.RIFT_KEY,Iznanka.ECHO_FRAGMENT,Iznanka.HIVE_SIGNAL,Iznanka.FRACTURED_SEAL,Iznanka.MEMORY_ANCHOR,Iznanka.VECNA_EGG));
+        story.addAll(RuinsLore.ITEMS);
+        group("story",Iznanka.RIFT_KEY,story);
     }
 }

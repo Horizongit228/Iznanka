@@ -38,11 +38,12 @@ public final class VecnaEntity extends ZombieEntity {
     }
     private int cooldown = 100;
     private int warning = 0;
+    private int combatPhase = 1;
     private UUID cursed;
     public VecnaEntity(EntityType<? extends ZombieEntity> type, World world) { super(type,world); }
     public static DefaultAttributeContainer.Builder attributes() {
         return ZombieEntity.createZombieAttributes()
-                .add(EntityAttributes.GENERIC_MAX_HEALTH, 180)
+                .add(EntityAttributes.GENERIC_MAX_HEALTH, 220)
                 .add(EntityAttributes.GENERIC_ATTACK_DAMAGE, 9)
                 .add(EntityAttributes.GENERIC_MOVEMENT_SPEED, 0.23)
                 .add(EntityAttributes.GENERIC_FOLLOW_RANGE, 32)
@@ -59,7 +60,26 @@ public final class VecnaEntity extends ZombieEntity {
         if (isApparition()) { if(age>=100) discard(); return; }
         if (!isAlive()) { getDataTracker().set(CASTING, false); return; }
         bar.setPercent(getHealth()/getMaxHealth());
+        int current=getHealth()<getMaxHealth()*0.30f?3:getHealth()<getMaxHealth()*0.65f?2:1;
+        if(current>combatPhase){
+            combatPhase=current;cooldown=Math.min(cooldown,35);
+            world.playSound(null,getBlockPos(),SoundEvents.BLOCK_BELL_USE,SoundCategory.HOSTILE,1.3f,0.5f);
+            world.spawnParticles(ParticleTypes.CRIMSON_SPORE,getX(),getY()+1,getZ(),80,1.2,1.4,1.2,0.04);
+            for(var player:world.getPlayers())if(squaredDistanceTo(player)<32*32)player.sendMessage(Text.translatable("story.iznanka.vecna_phase_"+current),true);
+        }
+        if(age%10==0)world.spawnParticles(ParticleTypes.CRIMSON_SPORE,getX(),getY()+1.4,getZ(),6,0.45,0.75,0.45,0.012);
         if (warning > 0) {
+            var victim=world.getPlayerByUuid(cursed);
+            if(victim!=null&&victim.isAlive()&&!victim.isCreative()&&!victim.isSpectator()&&squaredDistanceTo(victim)<24*24&&canSee(victim)){
+                if(warning%10==0){
+                    world.spawnParticles(ParticleTypes.CRIMSON_SPORE,victim.getX(),victim.getY()+1,victim.getZ(),24,0.55,0.9,0.55,0.03);
+                    if(combatPhase>=2){
+                        var pull=getPos().subtract(victim.getPos()).normalize().multiply(combatPhase==3?0.35:0.19);
+                        victim.addVelocity(pull.x,0.08,pull.z);
+                        victim.velocityModified=true;
+                    }
+                }
+            }
             if (--warning==0) {
                 var target=world.getPlayerByUuid(cursed);
                 if (target!=null && target.isAlive() && !target.isCreative() && !target.isSpectator()
@@ -67,12 +87,12 @@ public final class VecnaEntity extends ZombieEntity {
                     target.addStatusEffect(new StatusEffectInstance(StatusEffects.LEVITATION,45,1));
                     target.addStatusEffect(new StatusEffectInstance(StatusEffects.DARKNESS,100,0));
                     target.addStatusEffect(new StatusEffectInstance(StatusEffects.SLOW_FALLING,110,0));
-                    target.damage(getDamageSources().mobAttack(this),getHealth()<getMaxHealth()/2 ? 10 : 6);
-                    world.spawnParticles(ParticleTypes.SOUL_FIRE_FLAME,target.getX(),target.getY()+1,target.getZ(),35,0.6,1,0.6,0.04);
+                    target.damage(getDamageSources().mobAttack(this),combatPhase==3?12:combatPhase==2?9:6);
+                    world.spawnParticles(ParticleTypes.CRIMSON_SPORE,target.getX(),target.getY()+1,target.getZ(),35,0.6,1,0.6,0.04);
                 }
                 getDataTracker().set(CASTING, false);
                 cursed=null;
-                cooldown=getHealth()<getMaxHealth()/2 ? 85 : 150;
+                cooldown=combatPhase==3?65:combatPhase==2?105:150;
             }
             return;
         }
@@ -80,7 +100,7 @@ public final class VecnaEntity extends ZombieEntity {
         if (getTarget() instanceof PlayerEntity player && player.isAlive() && !player.isCreative()
                 && !player.isSpectator() && squaredDistanceTo(player)<24*24 && canSee(player)) {
             cursed=player.getUuid();
-            warning=40;
+            warning=combatPhase==3?34:44;
             getDataTracker().set(CASTING, true);
             world.playSound(null,player.getBlockPos(),SoundEvents.BLOCK_BELL_USE,SoundCategory.HOSTILE,1f,0.5f);
             player.sendMessage(Text.translatable("message.iznanka.curse"),true);

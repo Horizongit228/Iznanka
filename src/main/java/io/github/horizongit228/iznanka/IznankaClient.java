@@ -25,6 +25,7 @@ public final class IznankaClient implements ClientModInitializer {
         MirrorBuildingBlocks.TRANSLUCENT.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getTranslucent()));
         LivingEnvironment.GROWTHS.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getCutout()));
         MirrorFluidVisuals.register();
+        RiftTransitionHud.register();
         EntityModelLayerRegistry.registerModelLayer(VecnaModel.LAYER, VecnaModel::modelData);
         EntityRendererRegistry.register(Iznanka.VECNA, VecnaRenderer::new);
     }

@@ -90,8 +90,7 @@ public final class LivingEnvironment {
             if(!world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN)&&!world.getRegistryKey().equals(World.OVERWORLD))return ActionResult.PASS;
             if(player instanceof ServerPlayerEntity sp){
                 if(sp.getItemCooldownManager().isCoolingDown(Iznanka.RIFT_KEY))return ActionResult.FAIL;
-                if(!Iznanka.travel(sp))return ActionResult.FAIL;
-                DimensionSeal.grant(sp,"living_rift");
+                if(!RiftTransition.begin(sp,true))return ActionResult.FAIL;
             }
             return ActionResult.SUCCESS;
         });

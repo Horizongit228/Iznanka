@@ -1,0 +1,25 @@
+{
+  "parent": "iznanka:story/crossing",
+  "display": {
+    "icon": {
+      "id": "iznanka:memory_anchor"
+    },
+    "title": {
+      "translate": "advancement.iznanka.archive_complete.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.archive_complete.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "iznanka:story/archive_complete"
+  }
+}

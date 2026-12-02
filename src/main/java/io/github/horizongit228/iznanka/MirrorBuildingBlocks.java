@@ -1023,7 +1023,18 @@ public final class MirrorBuildingBlocks {
     private static final class MirrorBulb extends BulbBlock { MirrorBulb(Settings s){super(s);} }
     private static final class ExtraDirtPathBlock extends DirtPathBlock { ExtraDirtPathBlock(Settings s){super(s);} }
     private static final class ExtraFarmlandBlock extends FarmlandBlock { ExtraFarmlandBlock(Settings s){super(s);} }
-    private static final class ExtraCraftingTableBlock extends CraftingTableBlock { ExtraCraftingTableBlock(Settings s){super(s);} }
+    private static final class ExtraCraftingTableBlock extends CraftingTableBlock {
+        ExtraCraftingTableBlock(Settings s){super(s);}
+        @Override protected net.minecraft.screen.NamedScreenHandlerFactory createScreenHandlerFactory(BlockState state,net.minecraft.world.World world,net.minecraft.util.math.BlockPos pos){
+            var context=net.minecraft.screen.ScreenHandlerContext.create(world,pos);
+            return new net.minecraft.screen.SimpleNamedScreenHandlerFactory((sync,inventory,player)->
+                new net.minecraft.screen.CraftingScreenHandler(sync,inventory,context){
+                    @Override public boolean canUse(net.minecraft.entity.player.PlayerEntity player){
+                        return canUse(context,player,ExtraCraftingTableBlock.this);
+                    }
+                },net.minecraft.text.Text.translatable("container.crafting"));
+        }
+    }
     private static final class ExtraFurnaceBlock extends FurnaceBlock { ExtraFurnaceBlock(Settings s){super(s);} }
     private static final class ExtraBlastFurnaceBlock extends BlastFurnaceBlock { ExtraBlastFurnaceBlock(Settings s){super(s);} }
     private static final class ExtraSmokerBlock extends SmokerBlock { ExtraSmokerBlock(Settings s){super(s);} }

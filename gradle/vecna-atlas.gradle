@@ -13,10 +13,10 @@ ext.paintVecnaAtlas = { File root ->
     def face={int x,int y,int w,int h,String kind,boolean front ->
         int xx=x*2,yy=y*2,ww=w*2,hh=h*2
         for(int j=0;j<hh;j++)for(int i=0;i<ww;i++){
-            double ridge=Math.sin(i*0.68+Math.sin(j*0.33)*1.3)
+            double ridge=Math.sin(i*0.91+Math.sin(j*0.36)*1.7)+0.35*Math.sin(i*1.7-j*0.21)
             double detail=rng.nextDouble()*15-7 + ridge*10
             double edge=Math.min(i,ww-1-i)/(double)Math.max(1,ww.intdiv(2))
-            int[] c = (kind=='head'||kind=='skin' ? [133,111,101] : kind=='chest' ? [115,76,68] : kind=='vine' ? [52,24,28] : kind=='claw' ? [100,77,66] : [89,48,44]) as int[]
+            int[] c = (kind=='head'||kind=='skin' ? [133,116,107] : kind=='chest' ? [111,76,71] : kind=='vine' ? [52,24,28] : kind=='claw' ? [100,77,66] : [91,53,51]) as int[]
             if(!front)detail-=12
             detail+=edge*8
             set(xx+i,yy+j,(int)(c[0]+detail),(int)(c[1]+detail*0.75),(int)(c[2]+detail*0.7))
@@ -40,7 +40,7 @@ ext.paintVecnaAtlas = { File root ->
             }
             for(int i=1;i<=4;i++){set(xx+i,yy+5,73,53,49);set(xx+i,yy+6,47,31,34)}
             for(int i=7;i<=10;i++){set(xx+i,yy+5,70,50,48);set(xx+i,yy+6,45,29,33)}
-            set(xx+3,yy+6,133,145,145);set(xx+8,yy+6,132,142,144)
+            set(xx+3,yy+6,161,173,170);set(xx+8,yy+6,158,168,166);set(xx+2,yy+7,80,54,51);set(xx+9,yy+7,78,50,48)
             set(xx+5,yy+8,96,72,65);set(xx+6,yy+8,97,73,66);set(xx+5,yy+9,54,34,36);set(xx+6,yy+9,60,37,36)
             for(int i=3;i<=8;i++)set(xx+i,yy+12,69,44,43)
             set(xx+4,yy+13,113,88,81);set(xx+7,yy+13,112,86,80)

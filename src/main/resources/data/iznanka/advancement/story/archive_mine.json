@@ -1,0 +1,22 @@
+{
+  "parent": "iznanka:story/crossing",
+  "display": {
+    "icon": {
+      "id": "iznanka:ruin_mine_record"
+    },
+    "title": {
+      "translate": "advancement.iznanka.archive_mine.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.archive_mine.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
