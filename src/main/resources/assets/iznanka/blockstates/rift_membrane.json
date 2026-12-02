@@ -1,0 +1,88 @@
+{
+  "variants": {
+    "axis=x,tile=0": {
+      "model": "iznanka:block/rift_membrane_0"
+    },
+    "axis=z,tile=0": {
+      "model": "iznanka:block/rift_membrane_0",
+      "y": 90
+    },
+    "axis=x,tile=1": {
+      "model": "iznanka:block/rift_membrane_1"
+    },
+    "axis=z,tile=1": {
+      "model": "iznanka:block/rift_membrane_1",
+      "y": 90
+    },
+    "axis=x,tile=2": {
+      "model": "iznanka:block/rift_membrane_2"
+    },
+    "axis=z,tile=2": {
+      "model": "iznanka:block/rift_membrane_2",
+      "y": 90
+    },
+    "axis=x,tile=3": {
+      "model": "iznanka:block/rift_membrane_3"
+    },
+    "axis=z,tile=3": {
+      "model": "iznanka:block/rift_membrane_3",
+      "y": 90
+    },
+    "axis=x,tile=4": {
+      "model": "iznanka:block/rift_membrane_4"
+    },
+    "axis=z,tile=4": {
+      "model": "iznanka:block/rift_membrane_4",
+      "y": 90
+    },
+    "axis=x,tile=5": {
+      "model": "iznanka:block/rift_membrane_5"
+    },
+    "axis=z,tile=5": {
+      "model": "iznanka:block/rift_membrane_5",
+      "y": 90
+    },
+    "axis=x,tile=6": {
+      "model": "iznanka:block/rift_membrane_6"
+    },
+    "axis=z,tile=6": {
+      "model": "iznanka:block/rift_membrane_6",
+      "y": 90
+    },
+    "axis=x,tile=7": {
+      "model": "iznanka:block/rift_membrane_7"
+    },
+    "axis=z,tile=7": {
+      "model": "iznanka:block/rift_membrane_7",
+      "y": 90
+    },
+    "axis=x,tile=8": {
+      "model": "iznanka:block/rift_membrane_8"
+    },
+    "axis=z,tile=8": {
+      "model": "iznanka:block/rift_membrane_8",
+      "y": 90
+    },
+    "axis=x,tile=9": {
+      "model": "iznanka:block/rift_membrane_9"
+    },
+    "axis=z,tile=9": {
+      "model": "iznanka:block/rift_membrane_9",
+      "y": 90
+    },
+    "axis=x,tile=10": {
+      "model": "iznanka:block/rift_membrane_10"
+    },
+    "axis=z,tile=10": {
+      "model": "iznanka:block/rift_membrane_10",
+      "y": 90
+    },
+    "axis=x,tile=11": {
+      "model": "iznanka:block/rift_membrane_11"
+    },
+    "axis=z,tile=11": {
+      "model": "iznanka:block/rift_membrane_11",
+      "y": 90
+    }
+  }
+}

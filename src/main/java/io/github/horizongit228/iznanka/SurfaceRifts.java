@@ -26,7 +26,9 @@ public final class SurfaceRifts {
     private SurfaceRifts(){}
     public static void register(){
         GATE=Registry.register(Registries.BLOCK,Iznanka.id("surface_rift"),new Gate(AbstractBlock.Settings.create().strength(2).nonOpaque().noCollision().luminance(state->9).sounds(net.minecraft.sound.BlockSoundGroup.WART_BLOCK)));
-        Iznanka.ITEMS.put("surface_rift",Registry.register(Registries.ITEM,Iznanka.id("surface_rift"),new TallBlockItem(GATE,new Item.Settings())));
+        // Preserve the old registered item for existing saves, but no longer expose it in creative tabs.
+        Registry.register(Registries.ITEM,Iznanka.id("surface_rift"),new TallBlockItem(GATE,new Item.Settings()));
+        RiftSite.register();
         ServerChunkEvents.CHUNK_LOAD.register((world,chunk)->{
             if(world.getRegistryKey().equals(World.OVERWORLD)&&candidate(world,chunk.getPos()))
                 QUEUE.computeIfAbsent(world,w->new LinkedHashSet<>()).add(chunk.getPos());
@@ -34,7 +36,10 @@ public final class SurfaceRifts {
         ServerChunkEvents.CHUNK_UNLOAD.register((world,chunk)->{var q=QUEUE.get(world);if(q!=null)q.remove(chunk.getPos());});
         ServerTickEvents.END_WORLD_TICK.register(SurfaceRifts::tick);
         UseBlockCallback.EVENT.register((player,world,hand,hit)->{
-            if(hand!=Hand.MAIN_HAND||player.isSpectator()||!world.getBlockState(hit.getBlockPos()).isOf(GATE))return ActionResult.PASS;
+            if(hand!=Hand.MAIN_HAND||player.isSpectator())return ActionResult.PASS;
+            BlockState state=world.getBlockState(hit.getBlockPos());
+            if(!state.isOf(GATE)&&!state.isOf(RiftSite.MEMBRANE))return ActionResult.PASS;
+            if(state.isOf(RiftSite.MEMBRANE)&&!RiftSite.active(world,RiftSite.source(hit.getBlockPos(),state)))return ActionResult.FAIL;
             if(!world.getRegistryKey().equals(World.OVERWORLD)&&!world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN))return ActionResult.PASS;
             if(player instanceof ServerPlayerEntity p&&!enter(p))return ActionResult.FAIL;
             return ActionResult.SUCCESS;
@@ -59,33 +64,18 @@ public final class SurfaceRifts {
         if(world.getTime()%5==0)for(ServerPlayerEntity player:world.getPlayers()){
             if(player.isSpectator()||!player.isAlive())continue;
             BlockPos p=player.getBlockPos();
-            if(world.getBlockState(p).isOf(GATE)||world.getBlockState(p.up()).isOf(GATE))enter(player);
+            for(BlockPos at:new BlockPos[]{p,p.up()}){
+                BlockState state=world.getBlockState(at);
+                if(state.isOf(GATE)||state.isOf(RiftSite.MEMBRANE)&&RiftSite.active(world,RiftSite.source(at,state))){enter(player);break;}
+            }
         }
         if(!upper||world.getTime()%8!=0||!IznankaSettings.GAME.on("natural_rifts"))return;
         var q=QUEUE.get(world);if(q==null||q.isEmpty())return;
         var it=q.iterator();ChunkPos cp=it.next();it.remove();
         WorldChunk chunk=world.getChunkManager().getWorldChunk(cp.x,cp.z);if(chunk==null)return;
-        var done=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_surface_rifts_v1");
+        var done=world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE,"iznanka_surface_rift_sites_v2");
         if(done.contains(cp.toLong()))return;
-        Random rng=Random.create(world.getSeed()^cp.toLong()*0x9E3779B97F4A7C15L^0xC4A91L);
-        for(int i=0;i<32;i++){
-            int x=cp.getStartX()+3+rng.nextInt(10),z=cp.getStartZ()+3+rng.nextInt(10);
-            int y=world.getTopY(Heightmap.Type.MOTION_BLOCKING_NO_LEAVES,x,z);
-            if(y<=world.getBottomY()+1||y>=world.getTopY()-3)continue;
-            BlockPos p=new BlockPos(x,y,z);
-            if(!world.getWorldBorder().contains(p)||!natural(world.getBlockState(p.down()))||!world.getBlockState(p).isAir()||!world.getBlockState(p.up()).isAir()||!world.getBlockState(p.up(2)).isAir())continue;
-            boolean clear=true;
-            for(Direction d:Direction.Type.HORIZONTAL){
-                if(!world.getBlockState(p.offset(d)).isAir()||!world.getBlockState(p.offset(d).up()).isAir()||!natural(world.getBlockState(p.offset(d).down()))){clear=false;break;}
-            }
-            if(!clear||!world.getOtherEntities(null,new Box(p).expand(1,2,1)).isEmpty())continue;
-            BlockState lower=GATE.getDefaultState().with(Properties.DOUBLE_BLOCK_HALF,DoubleBlockHalf.LOWER);
-            if(!lower.canPlaceAt(world,p))continue;
-            world.setBlockState(p,lower,Block.NOTIFY_LISTENERS);
-            world.setBlockState(p.up(),lower.with(Properties.DOUBLE_BLOCK_HALF,DoubleBlockHalf.UPPER),Block.NOTIFY_ALL);
-            world.updateNeighbors(p,GATE);
-            break;
-        }
+        RiftSite.generate(world,cp);
         done.add(cp.toLong());chunk.setNeedsSaving(true);
     }
     private static final class Gate extends TallPlantBlock {

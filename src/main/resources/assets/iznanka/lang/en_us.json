@@ -1014,5 +1014,8 @@
   "key.iznanka.settings": "Iznanka Settings",
   "key.categories.iznanka": "Iznanka",
   "mirror.iznanka.invalid": "Select a loaded Overworld area of at most 32768 blocks. Check bounds and queue capacity.",
-  "mirror.iznanka.queued": "Queued %s blocks for reflection."
+  "mirror.iznanka.queued": "Queued %s blocks for reflection.",
+  "block.iznanka.rift_membrane": "Rift Membrane",
+  "rift.iznanka.not_found": "No active rift with a safe entrance found. Explore more of the Overworld.",
+  "rift.iznanka.found": "Rift found: %s, %s, %s."
 }

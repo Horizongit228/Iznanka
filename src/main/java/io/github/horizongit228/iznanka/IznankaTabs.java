@@ -13,7 +13,6 @@ public final class IznankaTabs {
     private static final Set<String> FINAL_REDSTONE=Set.of("mirror_oak_button","mirror_oak_pressure_plate","mirror_spruce_button","mirror_spruce_pressure_plate","mirror_birch_button","mirror_birch_pressure_plate","mirror_jungle_button","mirror_jungle_pressure_plate","mirror_acacia_button","mirror_acacia_pressure_plate","mirror_dark_oak_button","mirror_dark_oak_pressure_plate","mirror_mangrove_button","mirror_mangrove_pressure_plate","mirror_cherry_button","mirror_cherry_pressure_plate","mirror_bamboo_button","mirror_bamboo_pressure_plate","mirror_crimson_button","mirror_crimson_pressure_plate","mirror_warped_button","mirror_warped_pressure_plate","mirror_stone_button","mirror_stone_pressure_plate","mirror_polished_blackstone_button","mirror_polished_blackstone_pressure_plate","mirror_light_weighted_pressure_plate","mirror_heavy_weighted_pressure_plate","mirror_lever","mirror_redstone_lamp","mirror_note_block","mirror_target","mirror_tripwire_hook","mirror_rail","mirror_powered_rail","mirror_detector_rail","mirror_activator_rail");
     private static final Set<String> FINAL_UTILITY=Set.of("mirror_anvil","mirror_chipped_anvil","mirror_damaged_anvil","mirror_grindstone","mirror_composter","mirror_cauldron");
     private static String category(String id){
-        if(id.equals("surface_rift"))return "organic";
         if(FINAL_DECOR.contains(id))return "decor";
         if(FINAL_NATURE.contains(id))return "main";
         if(FINAL_REDSTONE.contains(id))return "redstone";

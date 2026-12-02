@@ -20,10 +20,10 @@ public final class OverworldInfection {
             var sections=chunk.getSectionArray();
             for(int i=0;i<sections.length;i++){
                 var section=sections[i];
-                if(section.isEmpty()||!section.hasAny(st->st.isOf(SurfaceRifts.GATE)))continue;
+                if(section.isEmpty()||!section.hasAny(st->st.isOf(SurfaceRifts.GATE)||RiftSite.isSource(st)))continue;
                 for(int y=0;y<16;y++)for(int z=0;z<16;z++)for(int x=0;x<16;x++){
                     var st=section.getBlockState(x,y,z);
-                    if(st.isOf(SurfaceRifts.GATE)&&st.get(Properties.DOUBLE_BLOCK_HALF)==DoubleBlockHalf.LOWER)
+                    if(st.isOf(SurfaceRifts.GATE)&&st.get(Properties.DOUBLE_BLOCK_HALF)==DoubleBlockHalf.LOWER||RiftSite.isSource(st))
                         notice(world,new BlockPos(chunk.getPos().getStartX()+x,world.getBottomY()+i*16+y,chunk.getPos().getStartZ()+z),st);
                 }
             }
@@ -32,8 +32,35 @@ public final class OverworldInfection {
         ServerTickEvents.END_WORLD_TICK.register(OverworldInfection::tick);
     }
     public static void notice(World world,BlockPos pos,BlockState state){
-        if(SurfaceRifts.GATE!=null&&state.isOf(SurfaceRifts.GATE)&&state.get(Properties.DOUBLE_BLOCK_HALF)==DoubleBlockHalf.LOWER&&world instanceof ServerWorld sw&&world.getRegistryKey().equals(World.OVERWORLD))
+        if((SurfaceRifts.GATE!=null&&state.isOf(SurfaceRifts.GATE)&&state.get(Properties.DOUBLE_BLOCK_HALF)==DoubleBlockHalf.LOWER||RiftSite.isSource(state))&&world instanceof ServerWorld sw&&world.getRegistryKey().equals(World.OVERWORLD))
             SOURCES.computeIfAbsent(sw,w->new LinkedHashSet<>()).add(pos.toImmutable());
+    }
+    /** Immediate visible infection around a newly generated structure, then normal gradual spread. */
+    static void seed(ServerWorld world,BlockPos center){
+        if(!IznankaSettings.GAME.on("overworld_infection"))return;
+        int radius=Math.min(5,IznankaSettings.GAME.get("infection_radius"));
+        var rng=world.getRandom();
+        for(int dx=-radius;dx<=radius;dx++)for(int dz=-radius;dz<=radius;dz++){
+            int d=dx*dx+dz*dz;
+            if(d>radius*radius||d>9&&rng.nextInt(3)==0)continue;
+            BlockPos col=center.add(dx,0,dz);
+            if(!loaded(world,col)||!world.getWorldBorder().contains(col))continue;
+            // Do not pick the roof or alter the arch itself.
+            for(int dy=0;dy>=-2;dy--){
+                BlockPos p=col.down(1-dy);
+                BlockState current=world.getBlockState(p);
+                Block replacement=conversion(current);
+                if(replacement==null||!current.getFluidState().isEmpty()||current.hasBlockEntity())continue;
+                BlockPos above=p.up();
+                if(!world.getBlockState(above).isAir()&&!world.getBlockState(above).isOf(RiftSite.MEMBRANE))continue;
+                world.setBlockState(p,replacement.getDefaultState(),Block.NOTIFY_LISTENERS);
+                if(d>=9&&rng.nextInt(3)==0&&world.getBlockState(above).isAir()&&world.getOtherEntities(null,new Box(above)).isEmpty()){
+                    BlockState growth=LivingEnvironment.ARTERY_ROOTS.getDefaultState().with(LivingGrowthBlock.FACING,Direction.UP);
+                    if(growth.canPlaceAt(world,above))world.setBlockState(above,growth,Block.NOTIFY_LISTENERS);
+                }
+                break;
+            }
+        }
     }
     private static Block conversion(BlockState state){
         if(state.isOf(Blocks.GRASS_BLOCK))return Iznanka.DEAD_GRASS;
@@ -60,7 +87,9 @@ public final class OverworldInfection {
         var it=set.iterator();var rotate=new ArrayList<BlockPos>();int sources=0;
         while(it.hasNext()&&sources++<16){
             BlockPos gate=it.next();it.remove();
-            if(!loaded(world,gate)||!world.getBlockState(gate).isOf(SurfaceRifts.GATE))continue;
+            if(!loaded(world,gate))continue;
+            BlockState source=world.getBlockState(gate);
+            if(!source.isOf(SurfaceRifts.GATE)&&!RiftSite.active(world,gate))continue;
             rotate.add(gate);
             for(int i=0;i<attempts;i++){
                 int dx=rng.nextInt(radius*2+1)-radius,dz=rng.nextInt(radius*2+1)-radius;

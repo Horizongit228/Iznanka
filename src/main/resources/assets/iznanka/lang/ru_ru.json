@@ -1014,5 +1014,8 @@
   "key.iznanka.settings": "Настройки Изнанки",
   "key.categories.iznanka": "Изнанка",
   "mirror.iznanka.invalid": "Выбери загруженную область Верхнего мира до 32768 блоков. Проверь размер и очередь.",
-  "mirror.iznanka.queued": "В очередь отражения добавлено блоков: %s."
+  "mirror.iznanka.queued": "В очередь отражения добавлено блоков: %s.",
+  "block.iznanka.rift_membrane": "Мембрана разлома",
+  "rift.iznanka.not_found": "Не найден действующий разлом с безопасным входом. Исследуй новые территории Верхнего мира.",
+  "rift.iznanka.found": "Разлом найден: %s, %s, %s."
 }

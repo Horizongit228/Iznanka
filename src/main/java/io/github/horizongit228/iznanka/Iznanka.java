@@ -436,6 +436,7 @@ public final class Iznanka implements ModInitializer {
                 .requires(source -> source.hasPermissionLevel(2))
                 .then(SettingsCommands.settings())
                 .then(SettingsCommands.mirror())
+                .then(RiftSite.command())
                 .then(CommandManager.literal("travel").executes(context ->
                     travel(context.getSource().getPlayerOrThrow()) ? 1 : 0))));
     }

@@ -87,6 +87,14 @@ jobs:
                   path = 'assets/iznanka/textures/infected_entity/'+tex.removeprefix('textures/entity/')
                   assert path in names and z.read(path)[:8] == b'\x89PNG\r\n\x1a\n', path
               print(f'Checked {len(mob_textures)} infected mob texture variants')
+              rift_state = json.loads(z.read('assets/iznanka/blockstates/rift_membrane.json'))
+              assert len(rift_state['variants']) == 24
+              for tile in range(12):
+                  path = f'assets/iznanka/textures/block/rift_membrane_{tile}.png'
+                  assert path in names and path+'.mcmeta' in names
+                  png = z.read(path)
+                  assert int.from_bytes(png[16:20],'big') == 32 and int.from_bytes(png[20:24],'big') == 1024
+              assert 'data/iznanka/recipe/surface_rift.json' not in names
               atlas = z.read('assets/iznanka/textures/entity/vecna_reborn.png')
               assert int.from_bytes(atlas[16:20],'big') == 512 and int.from_bytes(atlas[20:24],'big') == 512, 'Vecna atlas resolution'
               assert 'data/iznanka/advancement/story/crossing.json' in names
