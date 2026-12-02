@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:mirror_oak_button",
+    "iznanka:mirror_spruce_button",
+    "iznanka:mirror_birch_button",
+    "iznanka:mirror_jungle_button",
+    "iznanka:mirror_acacia_button",
+    "iznanka:mirror_dark_oak_button",
+    "iznanka:mirror_mangrove_button",
+    "iznanka:mirror_cherry_button",
+    "iznanka:mirror_bamboo_button",
+    "iznanka:mirror_crimson_button",
+    "iznanka:mirror_warped_button"
+  ]
+}

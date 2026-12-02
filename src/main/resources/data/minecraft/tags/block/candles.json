@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:mirror_candle",
+    "iznanka:mirror_white_candle",
+    "iznanka:mirror_orange_candle",
+    "iznanka:mirror_magenta_candle",
+    "iznanka:mirror_light_blue_candle",
+    "iznanka:mirror_yellow_candle",
+    "iznanka:mirror_lime_candle",
+    "iznanka:mirror_pink_candle",
+    "iznanka:mirror_gray_candle",
+    "iznanka:mirror_light_gray_candle",
+    "iznanka:mirror_cyan_candle",
+    "iznanka:mirror_purple_candle",
+    "iznanka:mirror_blue_candle",
+    "iznanka:mirror_brown_candle",
+    "iznanka:mirror_green_candle",
+    "iznanka:mirror_red_candle",
+    "iznanka:mirror_black_candle"
+  ]
+}

@@ -3558,5 +3558,1965 @@
     "tool": "hoe",
     "set": "",
     "base": ""
+  },
+  {
+    "source": "oak_button",
+    "id": "mirror_oak_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "OAK",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "oak_pressure_plate",
+    "id": "mirror_oak_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "OAK",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "spruce_button",
+    "id": "mirror_spruce_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "SPRUCE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "spruce_pressure_plate",
+    "id": "mirror_spruce_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "SPRUCE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "birch_button",
+    "id": "mirror_birch_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "BIRCH",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "birch_pressure_plate",
+    "id": "mirror_birch_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "BIRCH",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "jungle_button",
+    "id": "mirror_jungle_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "JUNGLE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "jungle_pressure_plate",
+    "id": "mirror_jungle_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "JUNGLE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "acacia_button",
+    "id": "mirror_acacia_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "ACACIA",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "acacia_pressure_plate",
+    "id": "mirror_acacia_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "ACACIA",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "dark_oak_button",
+    "id": "mirror_dark_oak_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "DARK_OAK",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "dark_oak_pressure_plate",
+    "id": "mirror_dark_oak_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "DARK_OAK",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "mangrove_button",
+    "id": "mirror_mangrove_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "MANGROVE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "mangrove_pressure_plate",
+    "id": "mirror_mangrove_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "MANGROVE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "cherry_button",
+    "id": "mirror_cherry_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "CHERRY",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "cherry_pressure_plate",
+    "id": "mirror_cherry_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "CHERRY",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "bamboo_button",
+    "id": "mirror_bamboo_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "BAMBOO",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "bamboo_pressure_plate",
+    "id": "mirror_bamboo_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "BAMBOO",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "crimson_button",
+    "id": "mirror_crimson_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "CRIMSON",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "crimson_pressure_plate",
+    "id": "mirror_crimson_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "CRIMSON",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "warped_button",
+    "id": "mirror_warped_button",
+    "kind": "button",
+    "tool": "axe",
+    "set": "WARPED",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "warped_pressure_plate",
+    "id": "mirror_warped_pressure_plate",
+    "kind": "plate",
+    "tool": "axe",
+    "set": "WARPED",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "stone_button",
+    "id": "mirror_stone_button",
+    "kind": "button",
+    "tool": "pickaxe",
+    "set": "STONE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "stone_pressure_plate",
+    "id": "mirror_stone_pressure_plate",
+    "kind": "plate",
+    "tool": "pickaxe",
+    "set": "STONE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "polished_blackstone_button",
+    "id": "mirror_polished_blackstone_button",
+    "kind": "button",
+    "tool": "pickaxe",
+    "set": "STONE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "polished_blackstone_pressure_plate",
+    "id": "mirror_polished_blackstone_pressure_plate",
+    "kind": "plate",
+    "tool": "pickaxe",
+    "set": "STONE",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "light_weighted_pressure_plate",
+    "id": "mirror_light_weighted_pressure_plate",
+    "kind": "weighted",
+    "tool": "pickaxe",
+    "set": "GOLD",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "heavy_weighted_pressure_plate",
+    "id": "mirror_heavy_weighted_pressure_plate",
+    "kind": "weighted",
+    "tool": "pickaxe",
+    "set": "IRON",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "lever",
+    "id": "mirror_lever",
+    "kind": "lever",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "redstone_lamp",
+    "id": "mirror_redstone_lamp",
+    "kind": "lamp",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "note_block",
+    "id": "mirror_note_block",
+    "kind": "note",
+    "tool": "axe",
+    "set": "",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "target",
+    "id": "mirror_target",
+    "kind": "target",
+    "tool": "hoe",
+    "set": "",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "tripwire_hook",
+    "id": "mirror_tripwire_hook",
+    "kind": "hook",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "rail",
+    "id": "mirror_rail",
+    "kind": "rail",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "powered_rail",
+    "id": "mirror_powered_rail",
+    "kind": "poweredrail",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "detector_rail",
+    "id": "mirror_detector_rail",
+    "kind": "detectorrail",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "activator_rail",
+    "id": "mirror_activator_rail",
+    "kind": "poweredrail",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "redstone",
+    "item": true
+  },
+  {
+    "source": "ladder",
+    "id": "mirror_ladder",
+    "kind": "ladder",
+    "tool": "axe",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "lantern",
+    "id": "mirror_lantern",
+    "kind": "lantern",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "soul_lantern",
+    "id": "mirror_soul_lantern",
+    "kind": "lantern",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "torch",
+    "id": "mirror_torch",
+    "kind": "torch",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "soul_torch",
+    "id": "mirror_soul_torch",
+    "kind": "torch",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "wall_torch",
+    "id": "mirror_wall_torch",
+    "kind": "walltorch",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "soul_wall_torch",
+    "id": "mirror_soul_wall_torch",
+    "kind": "walltorch",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "chain",
+    "id": "mirror_chain",
+    "kind": "chain",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "flower_pot",
+    "id": "mirror_flower_pot",
+    "kind": "pot",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "cobweb",
+    "id": "mirror_cobweb",
+    "kind": "web",
+    "tool": "sword",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "scaffolding",
+    "id": "mirror_scaffolding",
+    "kind": "scaffold",
+    "tool": "axe",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "candle",
+    "id": "mirror_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "white_candle",
+    "id": "mirror_white_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "orange_candle",
+    "id": "mirror_orange_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "magenta_candle",
+    "id": "mirror_magenta_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "light_blue_candle",
+    "id": "mirror_light_blue_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "yellow_candle",
+    "id": "mirror_yellow_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "lime_candle",
+    "id": "mirror_lime_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "pink_candle",
+    "id": "mirror_pink_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "gray_candle",
+    "id": "mirror_gray_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "light_gray_candle",
+    "id": "mirror_light_gray_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "cyan_candle",
+    "id": "mirror_cyan_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "purple_candle",
+    "id": "mirror_purple_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "blue_candle",
+    "id": "mirror_blue_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "brown_candle",
+    "id": "mirror_brown_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "green_candle",
+    "id": "mirror_green_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "red_candle",
+    "id": "mirror_red_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "black_candle",
+    "id": "mirror_black_candle",
+    "kind": "candle",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": true
+  },
+  {
+    "source": "dandelion",
+    "id": "mirror_dandelion",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "poppy",
+    "id": "mirror_poppy",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "blue_orchid",
+    "id": "mirror_blue_orchid",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "allium",
+    "id": "mirror_allium",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "azure_bluet",
+    "id": "mirror_azure_bluet",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "red_tulip",
+    "id": "mirror_red_tulip",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "orange_tulip",
+    "id": "mirror_orange_tulip",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "white_tulip",
+    "id": "mirror_white_tulip",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "pink_tulip",
+    "id": "mirror_pink_tulip",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "oxeye_daisy",
+    "id": "mirror_oxeye_daisy",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "cornflower",
+    "id": "mirror_cornflower",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "lily_of_the_valley",
+    "id": "mirror_lily_of_the_valley",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "wither_rose",
+    "id": "mirror_wither_rose",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "torchflower",
+    "id": "mirror_torchflower",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "brown_mushroom",
+    "id": "mirror_brown_mushroom",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "red_mushroom",
+    "id": "mirror_red_mushroom",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "crimson_fungus",
+    "id": "mirror_crimson_fungus",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "warped_fungus",
+    "id": "mirror_warped_fungus",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "crimson_roots",
+    "id": "mirror_crimson_roots",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "warped_roots",
+    "id": "mirror_warped_roots",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "nether_sprouts",
+    "id": "mirror_nether_sprouts",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "hanging_roots",
+    "id": "mirror_hanging_roots",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "azalea",
+    "id": "mirror_azalea",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "flowering_azalea",
+    "id": "mirror_flowering_azalea",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "sunflower",
+    "id": "mirror_sunflower",
+    "kind": "tallplant",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "lilac",
+    "id": "mirror_lilac",
+    "kind": "tallplant",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "rose_bush",
+    "id": "mirror_rose_bush",
+    "kind": "tallplant",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "peony",
+    "id": "mirror_peony",
+    "kind": "tallplant",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "pitcher_plant",
+    "id": "mirror_pitcher_plant",
+    "kind": "tallplant",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "oak_sapling",
+    "id": "mirror_oak_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "spruce_sapling",
+    "id": "mirror_spruce_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "birch_sapling",
+    "id": "mirror_birch_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "jungle_sapling",
+    "id": "mirror_jungle_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "acacia_sapling",
+    "id": "mirror_acacia_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dark_oak_sapling",
+    "id": "mirror_dark_oak_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "cherry_sapling",
+    "id": "mirror_cherry_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "mangrove_propagule",
+    "id": "mirror_mangrove_propagule",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "potted_oak_sapling",
+    "id": "mirror_potted_oak_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_spruce_sapling",
+    "id": "mirror_potted_spruce_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_birch_sapling",
+    "id": "mirror_potted_birch_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_jungle_sapling",
+    "id": "mirror_potted_jungle_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_acacia_sapling",
+    "id": "mirror_potted_acacia_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_dark_oak_sapling",
+    "id": "mirror_potted_dark_oak_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_cherry_sapling",
+    "id": "mirror_potted_cherry_sapling",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_mangrove_propagule",
+    "id": "mirror_potted_mangrove_propagule",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_fern",
+    "id": "mirror_potted_fern",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_dandelion",
+    "id": "mirror_potted_dandelion",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_poppy",
+    "id": "mirror_potted_poppy",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_blue_orchid",
+    "id": "mirror_potted_blue_orchid",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_allium",
+    "id": "mirror_potted_allium",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_azure_bluet",
+    "id": "mirror_potted_azure_bluet",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_red_tulip",
+    "id": "mirror_potted_red_tulip",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_orange_tulip",
+    "id": "mirror_potted_orange_tulip",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_white_tulip",
+    "id": "mirror_potted_white_tulip",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_pink_tulip",
+    "id": "mirror_potted_pink_tulip",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_oxeye_daisy",
+    "id": "mirror_potted_oxeye_daisy",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_cornflower",
+    "id": "mirror_potted_cornflower",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_lily_of_the_valley",
+    "id": "mirror_potted_lily_of_the_valley",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_wither_rose",
+    "id": "mirror_potted_wither_rose",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_torchflower",
+    "id": "mirror_potted_torchflower",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_red_mushroom",
+    "id": "mirror_potted_red_mushroom",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_brown_mushroom",
+    "id": "mirror_potted_brown_mushroom",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_dead_bush",
+    "id": "mirror_potted_dead_bush",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_cactus",
+    "id": "mirror_potted_cactus",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_bamboo",
+    "id": "mirror_potted_bamboo",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_crimson_fungus",
+    "id": "mirror_potted_crimson_fungus",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_warped_fungus",
+    "id": "mirror_potted_warped_fungus",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_crimson_roots",
+    "id": "mirror_potted_crimson_roots",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_warped_roots",
+    "id": "mirror_potted_warped_roots",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_azalea_bush",
+    "id": "mirror_potted_azalea_bush",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "potted_flowering_azalea_bush",
+    "id": "mirror_potted_flowering_azalea_bush",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "decor",
+    "item": false
+  },
+  {
+    "source": "tube_coral_block",
+    "id": "mirror_tube_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "tube_coral",
+    "id": "mirror_tube_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "tube_coral_fan",
+    "id": "mirror_tube_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "tube_coral_wall_fan",
+    "id": "mirror_tube_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "dead_tube_coral_block",
+    "id": "mirror_dead_tube_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_tube_coral",
+    "id": "mirror_dead_tube_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_tube_coral_fan",
+    "id": "mirror_dead_tube_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_tube_coral_wall_fan",
+    "id": "mirror_dead_tube_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "brain_coral_block",
+    "id": "mirror_brain_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "brain_coral",
+    "id": "mirror_brain_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "brain_coral_fan",
+    "id": "mirror_brain_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "brain_coral_wall_fan",
+    "id": "mirror_brain_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "dead_brain_coral_block",
+    "id": "mirror_dead_brain_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_brain_coral",
+    "id": "mirror_dead_brain_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_brain_coral_fan",
+    "id": "mirror_dead_brain_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_brain_coral_wall_fan",
+    "id": "mirror_dead_brain_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "bubble_coral_block",
+    "id": "mirror_bubble_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "bubble_coral",
+    "id": "mirror_bubble_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "bubble_coral_fan",
+    "id": "mirror_bubble_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "bubble_coral_wall_fan",
+    "id": "mirror_bubble_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "dead_bubble_coral_block",
+    "id": "mirror_dead_bubble_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_bubble_coral",
+    "id": "mirror_dead_bubble_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_bubble_coral_fan",
+    "id": "mirror_dead_bubble_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_bubble_coral_wall_fan",
+    "id": "mirror_dead_bubble_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "fire_coral_block",
+    "id": "mirror_fire_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "fire_coral",
+    "id": "mirror_fire_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "fire_coral_fan",
+    "id": "mirror_fire_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "fire_coral_wall_fan",
+    "id": "mirror_fire_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "dead_fire_coral_block",
+    "id": "mirror_dead_fire_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_fire_coral",
+    "id": "mirror_dead_fire_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_fire_coral_fan",
+    "id": "mirror_dead_fire_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_fire_coral_wall_fan",
+    "id": "mirror_dead_fire_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "horn_coral_block",
+    "id": "mirror_horn_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "horn_coral",
+    "id": "mirror_horn_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "horn_coral_fan",
+    "id": "mirror_horn_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "horn_coral_wall_fan",
+    "id": "mirror_horn_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "dead_horn_coral_block",
+    "id": "mirror_dead_horn_coral_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_horn_coral",
+    "id": "mirror_dead_horn_coral",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_horn_coral_fan",
+    "id": "mirror_dead_horn_coral_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "dead_horn_coral_wall_fan",
+    "id": "mirror_dead_horn_coral_wall_fan",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": false
+  },
+  {
+    "source": "anvil",
+    "id": "mirror_anvil",
+    "kind": "anvil",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "utility",
+    "item": true
+  },
+  {
+    "source": "chipped_anvil",
+    "id": "mirror_chipped_anvil",
+    "kind": "anvil",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "utility",
+    "item": true
+  },
+  {
+    "source": "damaged_anvil",
+    "id": "mirror_damaged_anvil",
+    "kind": "anvil",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "utility",
+    "item": true
+  },
+  {
+    "source": "grindstone",
+    "id": "mirror_grindstone",
+    "kind": "grindstone",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "utility",
+    "item": true
+  },
+  {
+    "source": "composter",
+    "id": "mirror_composter",
+    "kind": "composter",
+    "tool": "axe",
+    "set": "",
+    "base": "",
+    "category": "utility",
+    "item": true
+  },
+  {
+    "source": "cauldron",
+    "id": "mirror_cauldron",
+    "kind": "cauldron",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "",
+    "category": "utility",
+    "item": true
+  },
+  {
+    "source": "lily_pad",
+    "id": "mirror_lily_pad",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "cactus",
+    "id": "mirror_cactus",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "sugar_cane",
+    "id": "mirror_sugar_cane",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "bamboo",
+    "id": "mirror_bamboo",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "vine",
+    "id": "mirror_vine",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "glow_lichen",
+    "id": "mirror_glow_lichen",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "big_dripleaf",
+    "id": "mirror_big_dripleaf",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "pointed_dripstone",
+    "id": "mirror_pointed_dripstone",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "mangrove_roots",
+    "id": "mirror_mangrove_roots",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "muddy_mangrove_roots",
+    "id": "mirror_muddy_mangrove_roots",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "turtle_egg",
+    "id": "mirror_turtle_egg",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "sniffer_egg",
+    "id": "mirror_sniffer_egg",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "pink_petals",
+    "id": "mirror_pink_petals",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
+  },
+  {
+    "source": "sea_pickle",
+    "id": "mirror_sea_pickle",
+    "kind": "decorstate",
+    "tool": "",
+    "set": "",
+    "base": "",
+    "category": "nature",
+    "item": true
   }
 ]

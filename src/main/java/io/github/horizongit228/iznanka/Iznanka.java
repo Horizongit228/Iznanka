@@ -393,6 +393,7 @@ public final class Iznanka implements ModInitializer {
         CORRUPTION.put(Blocks.ANCIENT_DEBRIS, INFECTED_ANCIENT_DEBRIS);
         MirrorBuildingBlocks.registerAll();
         MirrorBuildingBlocks.registerExtra();
+        MirrorBuildingBlocks.registerFinal();
         InfectedTools.register();
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
         LivingEnvironment.register();
@@ -432,12 +433,14 @@ public final class Iznanka implements ModInitializer {
         boolean fresh = !state.contains(key);
         CorruptionState buildingState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v1");
         CorruptionState extraState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v2");
-        if (!fresh && extraState.contains(key)) return;
-        Map<Block,Block> replacements = fresh ? CORRUPTION : !buildingState.contains(key) ? MirrorBuildingBlocks.REPLACEMENTS : MirrorBuildingBlocks.NEW_REPLACEMENTS;
+        CorruptionState finalState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v3");
+        if (!fresh && finalState.contains(key)) return;
+        Map<Block,Block> replacements = fresh ? CORRUPTION : !buildingState.contains(key) ? MirrorBuildingBlocks.REPLACEMENTS : !extraState.contains(key) ? MirrorBuildingBlocks.NEW_REPLACEMENTS : MirrorBuildingBlocks.FINAL_REPLACEMENTS;
         if (!fresh) {
             replacements = new LinkedHashMap<>(replacements);
             replacements.put(Blocks.GRASS_BLOCK, DEAD_GRASS);
             replacements.put(Blocks.DIRT, INFECTED_DIRT);
+            replacements.putAll(MirrorBuildingBlocks.FINAL_REPLACEMENTS);
         }
         final Map<Block,Block> selected = replacements;
         // Old chunks gain missing building variants once. Only newly generated villages are damaged.
@@ -464,6 +467,7 @@ public final class Iznanka implements ModInitializer {
         state.add(key);
         buildingState.add(key);
         extraState.add(key);
+        finalState.add(key);
         AbandonedVillages.queue(world,chunk,fresh);
     }
 

@@ -1,0 +1,218 @@
+[
+  {
+    "name": "head",
+    "u": 0,
+    "v": 0,
+    "w": 6,
+    "h": 8,
+    "d": 6,
+    "kind": "head"
+  },
+  {
+    "name": "scalp",
+    "u": 26,
+    "v": 0,
+    "w": 5,
+    "h": 2,
+    "d": 5,
+    "kind": "skin"
+  },
+  {
+    "name": "jaw",
+    "u": 48,
+    "v": 0,
+    "w": 4,
+    "h": 3,
+    "d": 4,
+    "kind": "skin"
+  },
+  {
+    "name": "neck",
+    "u": 68,
+    "v": 0,
+    "w": 3,
+    "h": 4,
+    "d": 3,
+    "kind": "skin"
+  },
+  {
+    "name": "body",
+    "u": 0,
+    "v": 22,
+    "w": 8,
+    "h": 10,
+    "d": 5,
+    "kind": "chest"
+  },
+  {
+    "name": "pelvis",
+    "u": 30,
+    "v": 22,
+    "w": 6,
+    "h": 5,
+    "d": 4,
+    "kind": "muscle"
+  },
+  {
+    "name": "abdomen",
+    "u": 52,
+    "v": 22,
+    "w": 5,
+    "h": 6,
+    "d": 4,
+    "kind": "muscle"
+  },
+  {
+    "name": "arm_r",
+    "u": 0,
+    "v": 42,
+    "w": 3,
+    "h": 9,
+    "d": 3,
+    "kind": "muscle"
+  },
+  {
+    "name": "fore_r",
+    "u": 15,
+    "v": 42,
+    "w": 3,
+    "h": 8,
+    "d": 3,
+    "kind": "muscle"
+  },
+  {
+    "name": "hand_r",
+    "u": 30,
+    "v": 42,
+    "w": 3,
+    "h": 3,
+    "d": 3,
+    "kind": "hand"
+  },
+  {
+    "name": "arm_l",
+    "u": 45,
+    "v": 42,
+    "w": 4,
+    "h": 9,
+    "d": 4,
+    "kind": "muscle"
+  },
+  {
+    "name": "fore_l",
+    "u": 65,
+    "v": 42,
+    "w": 4,
+    "h": 8,
+    "d": 3,
+    "kind": "muscle"
+  },
+  {
+    "name": "hand_l",
+    "u": 83,
+    "v": 42,
+    "w": 4,
+    "h": 4,
+    "d": 3,
+    "kind": "hand"
+  },
+  {
+    "name": "leg_r",
+    "u": 0,
+    "v": 64,
+    "w": 3,
+    "h": 9,
+    "d": 4,
+    "kind": "muscle"
+  },
+  {
+    "name": "shin_r",
+    "u": 16,
+    "v": 64,
+    "w": 3,
+    "h": 6,
+    "d": 3,
+    "kind": "muscle"
+  },
+  {
+    "name": "foot_r",
+    "u": 31,
+    "v": 64,
+    "w": 3,
+    "h": 2,
+    "d": 5,
+    "kind": "hand"
+  },
+  {
+    "name": "leg_l",
+    "u": 50,
+    "v": 64,
+    "w": 3,
+    "h": 9,
+    "d": 4,
+    "kind": "muscle"
+  },
+  {
+    "name": "shin_l",
+    "u": 66,
+    "v": 64,
+    "w": 3,
+    "h": 6,
+    "d": 3,
+    "kind": "muscle"
+  },
+  {
+    "name": "foot_l",
+    "u": 81,
+    "v": 64,
+    "w": 3,
+    "h": 2,
+    "d": 5,
+    "kind": "hand"
+  },
+  {
+    "name": "vine",
+    "u": 0,
+    "v": 86,
+    "w": 1,
+    "h": 13,
+    "d": 1,
+    "kind": "vine"
+  },
+  {
+    "name": "root",
+    "u": 6,
+    "v": 86,
+    "w": 2,
+    "h": 8,
+    "d": 2,
+    "kind": "vine"
+  },
+  {
+    "name": "finger",
+    "u": 18,
+    "v": 86,
+    "w": 1,
+    "h": 6,
+    "d": 1,
+    "kind": "claw"
+  },
+  {
+    "name": "tip",
+    "u": 24,
+    "v": 86,
+    "w": 1,
+    "h": 3,
+    "d": 1,
+    "kind": "claw"
+  },
+  {
+    "name": "rib",
+    "u": 30,
+    "v": 86,
+    "w": 3,
+    "h": 1,
+    "d": 1,
+    "kind": "skin"
+  }
+]

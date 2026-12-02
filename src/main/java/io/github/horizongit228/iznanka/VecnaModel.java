@@ -5,101 +5,79 @@ import net.minecraft.client.render.entity.model.BipedEntityModel;
 import net.minecraft.client.render.entity.model.EntityModelLayer;
 import net.minecraft.util.math.MathHelper;
 
-/** Original block-model adaptation of the season-four prosthetic silhouette. */
+/** Thin asymmetric anatomy, articulated hands, ridged roots and subtle facial geometry. */
 public final class VecnaModel extends BipedEntityModel<VecnaEntity> {
-    public static final EntityModelLayer LAYER = new EntityModelLayer(Iznanka.id("vecna"), "main");
-    private final ModelPart claw, finger0, finger1, finger2, finger3, thumb;
-    private final ModelPart neckVine, shoulderVine, spineVine, ribVine, backTendrilLeft, backTendrilRight;
-    public VecnaModel(ModelPart root) {
+    public static final EntityModelLayer LAYER=new EntityModelLayer(Iznanka.id("vecna"),"main");
+    private final ModelPart jaw,leftHand,rightFore,leftFore,rootL,rootR,rightShin,leftShin;
+    private final ModelPart[] fingers=new ModelPart[5];
+    public VecnaModel(ModelPart root){
         super(root);
-        claw = leftArm.getChild("claw");
-        finger0=claw.getChild("finger0"); finger1=claw.getChild("finger1");
-        finger2=claw.getChild("finger2"); finger3=claw.getChild("finger3");
-        thumb=claw.getChild("thumb");
-        neckVine=head.getChild("neck_vine"); shoulderVine=body.getChild("shoulder_vine");
-        spineVine=body.getChild("spine_vine"); ribVine=body.getChild("rib_vine");
-        backTendrilLeft=body.getChild("back_tendril_left"); backTendrilRight=body.getChild("back_tendril_right");
+        jaw=head.getChild("jaw"); leftFore=leftArm.getChild("forearm");rightFore=rightArm.getChild("forearm");
+        leftHand=leftFore.getChild("hand");rootL=body.getChild("root_l");rootR=body.getChild("root_r");
+        rightShin=rightLeg.getChild("shin");leftShin=leftLeg.getChild("shin");
+        for(int i=0;i<5;i++)fingers[i]=leftHand.getChild("finger_"+i);
     }
-    private static ModelPartBuilder box(int u,int v,float x,float y,float z,float w,float h,float d) {
-        return ModelPartBuilder.create().uv(u,v).cuboid(x,y,z,w,h,d);
-    }
-    public static TexturedModelData modelData() {
-        ModelData data=new ModelData();
-        ModelPartData root=data.getRoot();
-        // Slightly elongated, hairless head; recessed facial features live in the custom UV atlas.
-        ModelPartData head=root.addChild("head", box(0,0,-3.5f,-9,-3.5f,7,9,7),ModelTransform.pivot(0,-7,0));
-        head.addChild("jaw", box(30,0,-2.5f,-3.5f,-3.8f,5,3,5),ModelTransform.NONE);
-        head.addChild("neck_vine", box(52,0,-0.5f,0,-0.5f,1,7,1),ModelTransform.of(3,-2,2,0.12f,0,0.20f));
-        head.addChild("temple", box(58,0,-0.5f,-2,-0.5f,1,6,1),ModelTransform.of(-3.3f,-6,1,0,0,-0.22f));
-        // Asymmetrical bony brow, hollow cheeks, and a twisted temple root.
-        head.addChild("brow_left",box(52,0,-0.5f,-0.5f,-0.5f,3,1,1),ModelTransform.of(0.3f,-6.5f,-3.6f,0,0,-0.22f));
-        head.addChild("brow_right",box(58,0,-2.5f,-0.5f,-0.5f,3,1,1),ModelTransform.of(-0.2f,-6.4f,-3.6f,0,0,0.20f));
-        head.addChild("cheek_left",box(70,0,-0.5f,0,-0.5f,1,3,1),ModelTransform.of(2.8f,-4.5f,-3.6f,0,0,0.28f));
-        head.addChild("temple_root",box(80,0,-0.5f,0,-0.5f,2,5,2),ModelTransform.of(2.8f,-8.4f,1.3f,0.25f,0,-0.18f));
+    private static ModelPartBuilder b(int u,int v,float x,float y,float z,float w,float h,float d){return ModelPartBuilder.create().uv(u,v).cuboid(x,y,z,w,h,d);}
+    public static TexturedModelData modelData(){
+        ModelData data=new ModelData();ModelPartData root=data.getRoot();
+        ModelPartData head=root.addChild("head",b(0,0,-3,-8,-3,6,8,6),ModelTransform.pivot(0,-7,0));
+        head.addChild("scalp",b(26,0,-2.5f,-2,-2.5f,5,2,5),ModelTransform.pivot(0,-7.7f,0));
+        head.addChild("jaw",b(48,0,-2,-1,-2.7f,4,3,4),ModelTransform.pivot(0,-1.7f,0));
+        head.addChild("temple_root",b(0,86,-.45f,0,-.45f,1,9,1),ModelTransform.of(2.6f,-7,1.1f,.12f,0,-.12f));
+        head.addChild("neck_root",b(0,86,-.45f,0,-.45f,1,7,1),ModelTransform.of(-2.3f,-3,1.7f,.25f,0,.15f));
         root.addChild("hat",ModelPartBuilder.create(),ModelTransform.pivot(0,-7,0));
-        ModelPartData body=root.addChild("body",box(0,20,-4,-5,-2.5f,8,12,5),ModelTransform.NONE);
-        body.addChild("pelvis",box(28,20,-3.5f,0,-2,7,4,4),ModelTransform.pivot(0,6,0));
-        body.addChild("neck",box(52,12,-2,-3,-1.5f,4,4,3),ModelTransform.pivot(0,-5,0));
-        body.addChild("shoulder_vine",box(70,0,-1,0,-1,2,9,2),ModelTransform.of(3,-5,1.8f,0.10f,0,-0.55f));
-        body.addChild("spine_vine",box(80,0,-1,0,-1,2,14,2),ModelTransform.of(0,-5,2.4f,0.10f,0,0.07f));
-        body.addChild("rib_vine",box(92,0,-0.5f,0,-0.5f,1,10,1),ModelTransform.of(-3,-3,-2.7f,0,0,-0.55f));
-        body.addChild("rib2",box(98,0,-0.5f,0,-0.5f,1,7,1),ModelTransform.of(2,0,-2.6f,0,0,0.5f));
-        ModelPartData backL=body.addChild("back_tendril_left",box(80,0,-0.8f,0,-0.8f,2,8,2),ModelTransform.of(2.5f,-4,2.4f,-0.55f,0,-0.38f));
-        backL.addChild("bend",box(92,0,-0.5f,0,-0.5f,1,6,1),ModelTransform.of(0,7,0,0.52f,0,0.35f));
-        ModelPartData backR=body.addChild("back_tendril_right",box(70,0,-0.8f,0,-0.8f,2,7,2),ModelTransform.of(-2.6f,-3,2.4f,-0.4f,0,0.52f));
-        backR.addChild("bend",box(98,0,-0.5f,0,-0.5f,1,5,1),ModelTransform.of(0,6,0,0.55f,0,-0.4f));
-        for (int i=0;i<3;i++) {
-            body.addChild("rib_left_"+i,box(92,0,0,0,-0.5f,3,1,1),ModelTransform.of(-3.7f,-3+i*2.7f,-2.7f,0,0,0.18f));
-            body.addChild("rib_right_"+i,box(98,0,-3,0,-0.5f,3,1,1),ModelTransform.of(3.7f,-3+i*2.7f,-2.7f,0,0,-0.18f));
+        ModelPartData torso=root.addChild("body",b(0,22,-4,-5,-2.5f,8,10,5),ModelTransform.NONE);
+        torso.addChild("neck",b(68,0,-1.5f,-3,-1.5f,3,4,3),ModelTransform.pivot(0,-5,0));
+        torso.addChild("abdomen",b(52,22,-2.5f,0,-2,5,6,4),ModelTransform.pivot(0,3.8f,0));
+        torso.addChild("pelvis",b(30,22,-3,0,-2,6,5,4),ModelTransform.pivot(0,6,0));
+        for(int i=0;i<3;i++){
+            torso.addChild("rib_r"+i,b(30,86,-3,0,-.5f,3,1,1),ModelTransform.of(0,-3+i*2.15f,-2.5f,0,0,-.17f));
+            torso.addChild("rib_l"+i,b(30,86,0,0,-.5f,3,1,1),ModelTransform.of(.1f,-3+i*2.15f,-2.5f,0,0,.17f));
         }
-        ModelPartData right=root.addChild("right_arm",box(0,40,-2,-2,-2,4,9,4),ModelTransform.pivot(-5,-3,0));
-        right.addChild("forearm",box(18,40,-1.5f,0,-1.5f,3,8,3),ModelTransform.pivot(0,7,0));
-        right.addChild("hand",box(32,40,-1.5f,0,-1.5f,3,3,3),ModelTransform.pivot(0,14,0));
-        ModelPartData left=root.addChild("left_arm",box(46,40,-2,-2,-2,4,9,4),ModelTransform.pivot(5,-3,0));
-        left.addChild("forearm",box(64,40,-2,0,-2,4,8,4),ModelTransform.pivot(0,7,0));
-        left.addChild("arm_vine",box(82,40,-0.5f,0,-0.5f,1,10,1),ModelTransform.of(1.7f,3,1.6f,0,0,-0.12f));
-        ModelPartData claw=left.addChild("claw",box(0,60,-2.5f,0,-2,5,4,4),ModelTransform.pivot(0,14,0));
-        for (int i=0;i<4;i++) {
-            float length=i==1||i==2?7:5;
-            ModelPartData finger=claw.addChild("finger"+i,box(20+i*10,60,-0.5f,0,-0.5f,1,length,1),
-                ModelTransform.of(-1.9f+i*1.25f,3.8f,-0.3f,-0.15f,0,(i-1.5f)*0.13f));
-            finger.addChild("tip",box(60+i*6,60,-0.45f,0,-0.45f,1,2,1),ModelTransform.of(0,length-0.1f,0,0.4f,0,0));
+        torso.addChild("sternum",b(0,86,-.5f,0,-.5f,1,10,1),ModelTransform.of(1,-5,-2.8f,.05f,0,.13f));
+        ModelPartData lroot=torso.addChild("root_l",b(6,86,-1,0,-1,2,8,2),ModelTransform.of(3,-4,2.1f,-.5f,0,-.32f));
+        lroot.addChild("tail",b(0,86,-.5f,0,-.5f,1,9,1),ModelTransform.of(0,7.5f,0,.45f,0,.38f));
+        ModelPartData rroot=torso.addChild("root_r",b(6,86,-1,0,-1,2,8,2),ModelTransform.of(-3,-3,2.1f,-.3f,0,.34f));
+        rroot.addChild("tail",b(0,86,-.5f,0,-.5f,1,9,1),ModelTransform.of(0,7.5f,0,.52f,0,-.3f));
+        torso.addChild("spine",b(0,86,-.5f,0,-.5f,1,13,1),ModelTransform.of(-.5f,-5,2.6f,.06f,0,-.04f));
+        ModelPartData ra=root.addChild("right_arm",b(0,42,-1.5f,-1,-1.5f,3,9,3),ModelTransform.pivot(-4.9f,-3.5f,0));
+        ModelPartData rf=ra.addChild("forearm",b(15,42,-1.5f,0,-1.5f,3,8,3),ModelTransform.pivot(0,7.4f,0));
+        rf.addChild("hand",b(30,42,-1.5f,0,-1.5f,3,3,3),ModelTransform.pivot(0,7.4f,0));
+        ModelPartData la=root.addChild("left_arm",b(45,42,-2,-1,-2,4,9,4),ModelTransform.pivot(5.1f,-3.5f,0));
+        ModelPartData lf=la.addChild("forearm",b(65,42,-2,0,-1.5f,4,8,3),ModelTransform.pivot(0,7.4f,0));
+        lf.addChild("arm_root",b(0,86,-.5f,0,-.5f,1,8,1),ModelTransform.of(1.7f,0,1.3f,0,0,-.08f));
+        ModelPartData hand=lf.addChild("hand",b(83,42,-2,0,-1.5f,4,4,3),ModelTransform.pivot(0,7.5f,0));
+        for(int i=0;i<5;i++){
+            float len=i==1||i==2?6:5;
+            ModelPartData finger=hand.addChild("finger_"+i,b(18,86,-.45f,0,-.45f,1,len,1),ModelTransform.of(i==4?-2.1f:-1.55f+i*1.05f,i==4?1.5f:3.6f,i==4?-1:0,-.18f,0,i==4?.8f:(i-1.5f)*.16f));
+            finger.addChild("tip",b(24,86,-.4f,0,-.4f,1,3,1),ModelTransform.of(0,len-.3f,0,.28f,0,0));
         }
-        claw.addChild("thumb",box(88,60,-0.5f,0,-0.5f,1,5,1),ModelTransform.of(-2.2f,1.8f,-1.0f,-0.30f,0,0.9f));
-        ModelPartData rightLeg=root.addChild("right_leg",box(0,80,-1.8f,0,-2,4,9,4),ModelTransform.pivot(-2,9,0));
-        rightLeg.addChild("shin",box(18,80,-1.5f,0,-1.5f,3,6,3),ModelTransform.pivot(0,9,0));
-        rightLeg.addChild("foot",box(32,80,-1.5f,0,-3,3,2,5),ModelTransform.pivot(0,13,0));
-        ModelPartData leftLeg=root.addChild("left_leg",box(48,80,-2.2f,0,-2,4,9,4),ModelTransform.pivot(2,9,0));
-        leftLeg.addChild("shin",box(66,80,-1.5f,0,-1.5f,3,6,3),ModelTransform.pivot(0,9,0));
-        leftLeg.addChild("foot",box(80,80,-1.5f,0,-3,3,2,5),ModelTransform.pivot(0,13,0));
-        leftLeg.addChild("leg_vine",box(98,80,-0.5f,0,-0.5f,1,12,1),ModelTransform.of(1.5f,1,1.4f,0,0,-0.07f));
+        ModelPartData rl=root.addChild("right_leg",b(0,64,-1.5f,0,-2,3,9,4),ModelTransform.pivot(-1.85f,9,0));
+        ModelPartData rs=rl.addChild("shin",b(16,64,-1.5f,0,-1.5f,3,6,3),ModelTransform.pivot(0,8.5f,0));
+        rs.addChild("foot",b(31,64,-1.5f,0,-3,3,2,5),ModelTransform.pivot(0,5.4f,0));
+        ModelPartData ll=root.addChild("left_leg",b(50,64,-1.5f,0,-2,3,9,4),ModelTransform.pivot(1.85f,9,0));
+        ModelPartData ls=ll.addChild("shin",b(66,64,-1.5f,0,-1.5f,3,6,3),ModelTransform.pivot(0,8.5f,0));
+        ls.addChild("foot",b(81,64,-1.5f,0,-3,3,2,5),ModelTransform.pivot(0,5.4f,0));
+        ll.addChild("leg_root",b(0,86,-.5f,0,-.5f,1,12,1),ModelTransform.of(1.35f,0,1.5f,0,0,-.04f));
         return TexturedModelData.of(data,128,128);
     }
-    @Override public void setAngles(VecnaEntity e,float limbAngle,float limbDistance,float age,float headYaw,float headPitch) {
-        super.setAngles(e,limbAngle,limbDistance,age,headYaw,headPitch);
-        // Biped animation may overwrite hat and arm pivots; restore our proportions.
-        head.pivotY=-7; hat.pivotY=-7;
-        rightArm.pivotX=-5; rightArm.pivotY=-3;
-        leftArm.pivotX=5; leftArm.pivotY=-3;
-        rightLeg.pivotX=-2; rightLeg.pivotY=9;
-        leftLeg.pivotX=2; leftLeg.pivotY=9;
-        float breath=MathHelper.sin(age*0.085f);
-        neckVine.roll=0.20f+breath*0.07f;
-        shoulderVine.roll=-0.55f+MathHelper.sin(age*0.12f)*0.07f;
-        spineVine.roll=0.07f+MathHelper.sin(age*0.1f+1)*0.06f;
-        ribVine.roll=-0.55f+breath*0.04f;
-        backTendrilLeft.pitch=-0.55f+MathHelper.sin(age*0.09f)*0.12f;
-        backTendrilRight.pitch=-0.4f+MathHelper.sin(age*0.09f+1.6f)*0.12f;
-        boolean casting=e.isCasting();
-        backTendrilLeft.roll=-0.38f; backTendrilRight.roll=0.52f;
-        if (casting) {
-            leftArm.pitch=-1.60f+MathHelper.sin(age*0.16f)*0.08f;
-            leftArm.yaw=-0.14f; leftArm.roll=-0.20f;
-            backTendrilLeft.roll=-0.62f; backTendrilRight.roll=0.68f;
-            rightArm.pitch=-0.30f; head.pitch+=0.12f;
-        }
-        claw.pitch=casting?-0.22f:0.12f;
-        finger0.pitch=finger1.pitch=finger2.pitch=finger3.pitch=casting?-0.12f+breath*0.07f:0.26f+breath*0.06f;
-        thumb.roll=casting?1.05f:0.9f;
+    @Override public void setAngles(VecnaEntity entity,float limb,float amount,float age,float yaw,float pitch){
+        super.setAngles(entity,limb,amount,age,yaw,pitch);
+        head.pivotY=-7;hat.pivotY=-7;body.pivotY=0;
+        rightArm.pivotX=-4.9f;rightArm.pivotY=-3.5f;leftArm.pivotX=5.1f;leftArm.pivotY=-3.5f;
+        rightLeg.pivotX=-1.85f;leftLeg.pivotX=1.85f;rightLeg.pivotY=leftLeg.pivotY=9;
+        float breath=MathHelper.sin(age*.075f),step=MathHelper.cos(limb*.6662f)*amount;
+        body.pitch=.035f+breath*.017f; head.roll=MathHelper.sin(age*.042f)*.045f;
+        rightArm.pitch=step*.55f-.12f;leftArm.pitch=-step*.45f-.09f;
+        rightArm.roll=.06f;leftArm.roll=-.09f;
+        rightFore.pitch=-.17f;leftFore.pitch=-.13f;
+        rightShin.pitch=Math.max(0,-step)*.45f;leftShin.pitch=Math.max(0,step)*.45f;
+        rootL.pitch=-.50f+breath*.09f;rootR.pitch=-.3f+MathHelper.sin(age*.09f+1)*.07f;
+        rootL.roll=-.32f;rootR.roll=.34f;
+        jaw.pitch=breath*.025f;
+        boolean casting=entity.isCasting();
+        if(casting){leftArm.pitch=-1.42f;leftArm.yaw=-.13f;leftArm.roll=-.24f;leftFore.pitch=-.25f;rightArm.pitch=-.35f;rootL.roll=-.58f;rootR.roll=.6f;jaw.pitch=.08f;head.pitch+=.08f;}
+        leftHand.pitch=casting?-.20f:.12f;
+        for(int i=0;i<5;i++)fingers[i].pitch=(casting?-.05f:.25f)+MathHelper.sin(age*.1f+i)*.07f;
     }
 }

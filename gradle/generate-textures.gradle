@@ -1,3 +1,4 @@
+apply from: 'gradle/vecna-atlas.gradle'
 import groovy.json.JsonSlurper
 import java.awt.image.BufferedImage
 import javax.imageio.ImageIO
@@ -7,6 +8,8 @@ def palette = project.layout.projectDirectory.file('textures/palette.json')
 def output = project.layout.buildDirectory.dir('generated/iznankaTextures')
 tasks.register('generateIznankaTextures') {
     inputs.file(palette)
+    inputs.file(project.layout.projectDirectory.file('textures/vecna_atlas.json'))
+    inputs.file(project.layout.projectDirectory.file('gradle/vecna-atlas.gradle'))
     inputs.file(project.layout.projectDirectory.file('textures/tools.json'))
     inputs.file(project.layout.projectDirectory.file('textures/buildings.json'))
     inputs.file(project.layout.projectDirectory.file('gradle/generate-textures.gradle'))
@@ -218,6 +221,7 @@ tasks.register('generateIznankaTextures') {
             def state=readJson('assets/minecraft/blockstates/'+source+'.json')
             rewrite(state)
             writeJson('blockstates/'+id+'.json',state)
+            if(spec.item==false) return
             def item=readJson('assets/minecraft/models/item/'+source+'.json')
             if(item.parent)item.parent=cloneModel(item.parent as String)
             if(item.textures)item.textures.replaceAll { k,v -> cloneTexture(v as String) }
@@ -230,6 +234,7 @@ tasks.register('generateIznankaTextures') {
         }
         println("Generated "+manifest.size()+" building variants, "+madeModels.size()+" model files and "+madeTextures.size()+" mirrored textures")
         } finally { vanilla.close() }
+        project.ext.paintVecnaAtlas(output.get().asFile)
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
         if(entries.size()!=222) throw new GradleException('Unexpected number of Iznanka textures')
     }
