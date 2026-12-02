@@ -360,6 +360,9 @@
     "iznanka:mirror_raw_gold_block",
     "iznanka:mirror_raw_copper_block",
     "iznanka:mirror_bone_block",
-    "iznanka:mirror_snow_block"
+    "iznanka:mirror_snow_block",
+    "iznanka:mirror_furnace",
+    "iznanka:mirror_blast_furnace",
+    "iznanka:mirror_stonecutter"
   ]
 }

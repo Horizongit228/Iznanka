@@ -11,6 +11,7 @@ public final class MirrorBuildingBlocks {
     public static final List<Block> CUTOUT = new ArrayList<>();
     public static final List<Block> TRANSLUCENT = new ArrayList<>();
     private MirrorBuildingBlocks() {}
+    public static final Map<Block,Block> NEW_REPLACEMENTS = new LinkedHashMap<>();
     public static void registerAll() {
         add("stripped_oak_log", "mirror_stripped_oak_log", "pillar", "", "");
         add("oak_wood", "mirror_oak_wood", "pillar", "", "");
@@ -434,6 +435,66 @@ public final class MirrorBuildingBlocks {
         add("bookshelf", "mirror_bookshelf", "cube", "", "");
         add("snow_block", "mirror_snow_block", "cube", "", "");
     }
+    public static void registerExtra() {
+        add("dirt_path", "mirror_dirt_path", "path", "", "");
+        add("farmland", "mirror_farmland", "farmland", "", "");
+        add("crafting_table", "mirror_crafting_table", "crafting", "", "");
+        add("furnace", "mirror_furnace", "furnace", "", "");
+        add("blast_furnace", "mirror_blast_furnace", "blast", "", "");
+        add("smoker", "mirror_smoker", "smoker", "", "");
+        add("fletching_table", "mirror_fletching_table", "fletching", "", "");
+        add("cartography_table", "mirror_cartography_table", "cartography", "", "");
+        add("smithing_table", "mirror_smithing_table", "smithing", "", "");
+        add("stonecutter", "mirror_stonecutter", "stonecutter", "", "");
+        add("loom", "mirror_loom", "loom", "", "");
+        add("jukebox", "mirror_jukebox", "jukebox", "", "");
+        add("mycelium", "mirror_mycelium", "snowy", "", "");
+        add("snow", "mirror_snow", "snow", "", "");
+        add("brown_mushroom_block", "mirror_brown_mushroom_block", "mushroom", "", "");
+        add("red_mushroom_block", "mirror_red_mushroom_block", "mushroom", "", "");
+        add("mushroom_stem", "mirror_mushroom_stem", "mushroom", "", "");
+        add("melon", "mirror_melon", "cube", "", "");
+        add("pumpkin", "mirror_pumpkin", "cube", "", "");
+        add("carved_pumpkin", "mirror_carved_pumpkin", "facing", "", "");
+        add("jack_o_lantern", "mirror_jack_o_lantern", "facing", "", "");
+        add("moss_carpet", "mirror_moss_carpet", "carpet", "", "");
+        add("azalea_leaves", "mirror_azalea_leaves", "leaves", "", "");
+        add("flowering_azalea_leaves", "mirror_flowering_azalea_leaves", "leaves", "", "");
+        allowEntity(net.minecraft.block.entity.BlockEntityType.FURNACE,"mirror_furnace");
+        allowEntity(net.minecraft.block.entity.BlockEntityType.BLAST_FURNACE,"mirror_blast_furnace");
+        allowEntity(net.minecraft.block.entity.BlockEntityType.SMOKER,"mirror_smoker");
+        allowEntity(net.minecraft.block.entity.BlockEntityType.JUKEBOX,"mirror_jukebox");
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("dirt_path")),Registries.BLOCK.get(Iznanka.id("mirror_dirt_path")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("farmland")),Registries.BLOCK.get(Iznanka.id("mirror_farmland")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("crafting_table")),Registries.BLOCK.get(Iznanka.id("mirror_crafting_table")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("furnace")),Registries.BLOCK.get(Iznanka.id("mirror_furnace")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("blast_furnace")),Registries.BLOCK.get(Iznanka.id("mirror_blast_furnace")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("smoker")),Registries.BLOCK.get(Iznanka.id("mirror_smoker")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("fletching_table")),Registries.BLOCK.get(Iznanka.id("mirror_fletching_table")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("cartography_table")),Registries.BLOCK.get(Iznanka.id("mirror_cartography_table")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("smithing_table")),Registries.BLOCK.get(Iznanka.id("mirror_smithing_table")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("stonecutter")),Registries.BLOCK.get(Iznanka.id("mirror_stonecutter")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("loom")),Registries.BLOCK.get(Iznanka.id("mirror_loom")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("jukebox")),Registries.BLOCK.get(Iznanka.id("mirror_jukebox")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("mycelium")),Registries.BLOCK.get(Iznanka.id("mirror_mycelium")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("snow")),Registries.BLOCK.get(Iznanka.id("mirror_snow")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("brown_mushroom_block")),Registries.BLOCK.get(Iznanka.id("mirror_brown_mushroom_block")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("red_mushroom_block")),Registries.BLOCK.get(Iznanka.id("mirror_red_mushroom_block")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("mushroom_stem")),Registries.BLOCK.get(Iznanka.id("mirror_mushroom_stem")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("melon")),Registries.BLOCK.get(Iznanka.id("mirror_melon")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("pumpkin")),Registries.BLOCK.get(Iznanka.id("mirror_pumpkin")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("carved_pumpkin")),Registries.BLOCK.get(Iznanka.id("mirror_carved_pumpkin")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("jack_o_lantern")),Registries.BLOCK.get(Iznanka.id("mirror_jack_o_lantern")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("moss_carpet")),Registries.BLOCK.get(Iznanka.id("mirror_moss_carpet")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("azalea_leaves")),Registries.BLOCK.get(Iznanka.id("mirror_azalea_leaves")));
+        NEW_REPLACEMENTS.put(Registries.BLOCK.get(Identifier.ofVanilla("flowering_azalea_leaves")),Registries.BLOCK.get(Iznanka.id("mirror_flowering_azalea_leaves")));
+    }
+    private static void allowEntity(net.minecraft.block.entity.BlockEntityType<?> type,String name) {
+        var access=(io.github.horizongit228.iznanka.mixin.BlockEntityTypeAccess)(Object)type;
+        Set<Block> blocks=new HashSet<>(access.iznanka$getBlocks());
+        blocks.add(Registries.BLOCK.get(Iznanka.id(name)));
+        access.iznanka$setBlocks(Set.copyOf(blocks));
+    }
     private static void add(String source,String name,String kind,String set,String baseName) {
         Block original=Registries.BLOCK.get(Identifier.ofVanilla(source));
         if (original==Blocks.AIR) throw new IllegalStateException("Missing vanilla building block "+source);
@@ -454,6 +515,23 @@ public final class MirrorBuildingBlocks {
             case "powder" -> new MirrorPowder(Iznanka.CORRUPTION.getOrDefault(Registries.BLOCK.get(Identifier.ofVanilla(baseName)),Registries.BLOCK.get(Identifier.ofVanilla(baseName))),settings);
             case "grate" -> new MirrorGrate(settings);
             case "bulb" -> new MirrorBulb(settings);
+            case "path" -> new ExtraDirtPathBlock(settings);
+            case "farmland" -> new ExtraFarmlandBlock(settings);
+            case "crafting" -> new ExtraCraftingTableBlock(settings);
+            case "furnace" -> new ExtraFurnaceBlock(settings);
+            case "blast" -> new ExtraBlastFurnaceBlock(settings);
+            case "smoker" -> new ExtraSmokerBlock(settings);
+            case "fletching" -> new ExtraFletchingTableBlock(settings);
+            case "cartography" -> new ExtraCartographyTableBlock(settings);
+            case "smithing" -> new ExtraSmithingTableBlock(settings);
+            case "stonecutter" -> new ExtraStonecutterBlock(settings);
+            case "loom" -> new ExtraLoomBlock(settings);
+            case "jukebox" -> new ExtraJukeboxBlock(settings);
+            case "snowy" -> new ExtraSnowyBlock(settings);
+            case "snow" -> new ExtraSnowBlock(settings);
+            case "mushroom" -> new ExtraMushroomBlock(settings);
+            case "facing" -> new ExtraCarvedPumpkinBlock(settings);
+            case "leaves" -> new ExtraLeavesBlock(settings);
             default -> new Block(settings);
         };
         Registry.register(Registries.BLOCK,Iznanka.id(name),block);
@@ -461,7 +539,7 @@ public final class MirrorBuildingBlocks {
         REPLACEMENTS.put(original,block);
         Iznanka.CORRUPTION.put(original,block);
         if (kind.equals("glass")||kind.equals("stained_glass")||kind.equals("stained_pane")||kind.equals("tinted_glass")) TRANSLUCENT.add(block);
-        else if (kind.equals("pane")||kind.equals("trapdoor")||kind.equals("grate")) CUTOUT.add(block);
+        else if (kind.equals("pane")||kind.equals("trapdoor")||kind.equals("grate")||kind.equals("leaves")) CUTOUT.add(block);
     }
     private static WoodType woodType(String name) {
         return switch(name) {
@@ -508,4 +586,21 @@ public final class MirrorBuildingBlocks {
     private static final class MirrorCarpet extends CarpetBlock { MirrorCarpet(Settings s){super(s);} }
     private static final class MirrorPowder extends ConcretePowderBlock { MirrorPowder(Block solid,Settings s){super(solid,s);} }
     private static final class MirrorBulb extends BulbBlock { MirrorBulb(Settings s){super(s);} }
+    private static final class ExtraDirtPathBlock extends DirtPathBlock { ExtraDirtPathBlock(Settings s){super(s);} }
+    private static final class ExtraFarmlandBlock extends FarmlandBlock { ExtraFarmlandBlock(Settings s){super(s);} }
+    private static final class ExtraCraftingTableBlock extends CraftingTableBlock { ExtraCraftingTableBlock(Settings s){super(s);} }
+    private static final class ExtraFurnaceBlock extends FurnaceBlock { ExtraFurnaceBlock(Settings s){super(s);} }
+    private static final class ExtraBlastFurnaceBlock extends BlastFurnaceBlock { ExtraBlastFurnaceBlock(Settings s){super(s);} }
+    private static final class ExtraSmokerBlock extends SmokerBlock { ExtraSmokerBlock(Settings s){super(s);} }
+    private static final class ExtraFletchingTableBlock extends FletchingTableBlock { ExtraFletchingTableBlock(Settings s){super(s);} }
+    private static final class ExtraCartographyTableBlock extends CartographyTableBlock { ExtraCartographyTableBlock(Settings s){super(s);} }
+    private static final class ExtraSmithingTableBlock extends SmithingTableBlock { ExtraSmithingTableBlock(Settings s){super(s);} }
+    private static final class ExtraStonecutterBlock extends StonecutterBlock { ExtraStonecutterBlock(Settings s){super(s);} }
+    private static final class ExtraLoomBlock extends LoomBlock { ExtraLoomBlock(Settings s){super(s);} }
+    private static final class ExtraJukeboxBlock extends JukeboxBlock { ExtraJukeboxBlock(Settings s){super(s);} }
+    private static final class ExtraSnowyBlock extends SnowyBlock { ExtraSnowyBlock(Settings s){super(s);} }
+    private static final class ExtraSnowBlock extends SnowBlock { ExtraSnowBlock(Settings s){super(s);} }
+    private static final class ExtraMushroomBlock extends MushroomBlock { ExtraMushroomBlock(Settings s){super(s);} }
+    private static final class ExtraCarvedPumpkinBlock extends CarvedPumpkinBlock { ExtraCarvedPumpkinBlock(Settings s){super(s);} }
+    private static final class ExtraLeavesBlock extends LeavesBlock { ExtraLeavesBlock(Settings s){super(s);} }
 }

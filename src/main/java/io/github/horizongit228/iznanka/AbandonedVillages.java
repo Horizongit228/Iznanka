@@ -14,12 +14,12 @@ import net.minecraft.world.chunk.WorldChunk;
 import java.util.*;
 
 public final class AbandonedVillages {
-    private static final Map<ServerWorld, LinkedHashSet<ChunkPos>> PENDING = new WeakHashMap<>();
+    private static final Map<ServerWorld, LinkedHashMap<ChunkPos,Boolean>> PENDING = new WeakHashMap<>();
     private AbandonedVillages(){}
-    public static void queue(ServerWorld world,WorldChunk chunk) {
+    public static void queue(ServerWorld world,WorldChunk chunk,boolean damage) {
         var registry=world.getRegistryManager().get(RegistryKeys.STRUCTURE);
         boolean village=chunk.getStructureReferences().keySet().stream().anyMatch(s -> isVillage(registry.getId(s)));
-        if(village) PENDING.computeIfAbsent(world,w->new LinkedHashSet<>()).add(chunk.getPos());
+        if(village) PENDING.computeIfAbsent(world,w->new LinkedHashMap<>()).put(chunk.getPos(),damage);
     }
     private static boolean isVillage(Identifier id) {
         return id!=null && id.getNamespace().equals("minecraft") && id.getPath().startsWith("village_");
@@ -34,8 +34,8 @@ public final class AbandonedVillages {
         }
         var pending=PENDING.get(world);
         if(pending==null||pending.isEmpty())return;
-        var it=pending.iterator();
-        ChunkPos pos=it.next();it.remove();
+        var it=pending.entrySet().iterator();
+        var entry=it.next();ChunkPos pos=entry.getKey();boolean damage=entry.getValue();it.remove();
         WorldChunk chunk=world.getChunkManager().getWorldChunk(pos.x,pos.z);
         if(chunk==null)return;
         var registry=world.getRegistryManager().get(RegistryKeys.STRUCTURE);
@@ -48,12 +48,14 @@ public final class AbandonedVillages {
         for(BlockBox box:rooms) {
             int fromX=Math.max(minX,box.getMinX()),toX=Math.min(minX+15,box.getMaxX());
             int fromZ=Math.max(minZ,box.getMinZ()),toZ=Math.min(minZ+15,box.getMaxZ());
-            int fromY=Math.max(world.getBottomY(),box.getMinY()+1),toY=Math.min(world.getTopY()-1,box.getMaxY());
+            int fromY=Math.max(world.getBottomY(),box.getMinY()),toY=Math.min(world.getTopY()-1,box.getMaxY());
             for(int y=fromY;y<=toY;y++)for(int x=fromX;x<=toX;x++)for(int z=fromZ;z<=toZ;z++){
                 p.set(x,y,z);
                 BlockState state=world.getBlockState(p);
                 if(state.hasBlockEntity()||!world.getFluidState(p).isEmpty())continue;
                 Block b=state.getBlock();
+                if(b instanceof DoorBlock) { world.setBlockState(p,Blocks.AIR.getDefaultState(),Block.NOTIFY_ALL); continue; }
+                if(!damage)continue;
                 String name=net.minecraft.registry.Registries.BLOCK.getId(b).getPath();
                 boolean glass=name.contains("glass")||name.contains("iron_bars");
                 boolean building=b instanceof StairsBlock||b instanceof SlabBlock||b instanceof FenceBlock

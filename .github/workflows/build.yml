@@ -40,7 +40,10 @@ jobs:
                   assert 'assets/iznanka/blockstates/'+b['id']+'.json' in names, b['id']
                   assert 'assets/iznanka/models/item/'+b['id']+'.json' in names, b['id']
                   assert 'data/iznanka/loot_table/blocks/'+b['id']+'.json' in names, b['id']
-              print(f'Checked {len(buildings)} building variants')
+              tools = json.loads(pathlib.Path('textures/tools.json').read_text())
+              for t in tools:
+                  assert 'assets/iznanka/models/item/'+t['id']+'.json' in names, t['id']
+              print(f'Checked {len(buildings)} building variants and {len(tools)} tool/material models')
               assert 'assets/iznanka/textures/entity/vecna.png' in names
               assert 'data/iznanka/advancement/story/crossing.json' in names
               print(f'Checked {len(palette)} block textures and Vecna atlas')

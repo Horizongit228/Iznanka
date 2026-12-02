@@ -392,19 +392,10 @@ public final class Iznanka implements ModInitializer {
         CORRUPTION.put(Blocks.NETHER_QUARTZ_ORE, INFECTED_NETHER_QUARTZ_ORE);
         CORRUPTION.put(Blocks.ANCIENT_DEBRIS, INFECTED_ANCIENT_DEBRIS);
         MirrorBuildingBlocks.registerAll();
+        MirrorBuildingBlocks.registerExtra();
+        InfectedTools.register();
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
-        Registry.register(Registries.ITEM_GROUP, id("main"), FabricItemGroup.builder()
-            .icon(() -> new ItemStack(HIVE_CORE))
-            .displayName(Text.translatable("itemGroup.iznanka.main"))
-            .entries((context, entries) -> {
-                ITEMS.values().forEach(item -> entries.add(item));
-                entries.add(RIFT_KEY);
-                entries.add(ECHO_FRAGMENT);
-                entries.add(HIVE_SIGNAL);
-                entries.add(FRACTURED_SEAL);
-                entries.add(MEMORY_ANCHOR);
-                entries.add(VECNA_EGG);
-            }).build());
+        IznankaTabs.register();
         ServerChunkEvents.CHUNK_LOAD.register(Iznanka::corrupt);
         ServerTickEvents.END_WORLD_TICK.register(Iznanka::atmosphere);
         ServerTickEvents.END_WORLD_TICK.register(AbandonedVillages::tick);
@@ -439,24 +430,40 @@ public final class Iznanka implements ModInitializer {
         long key = chunk.getPos().toLong();
         boolean fresh = !state.contains(key);
         CorruptionState buildingState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v1");
-        if (!fresh && buildingState.contains(key)) return;
-        Map<Block,Block> replacements = fresh ? CORRUPTION : MirrorBuildingBlocks.REPLACEMENTS;
+        CorruptionState extraState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v2");
+        if (!fresh && extraState.contains(key)) return;
+        Map<Block,Block> replacements = fresh ? CORRUPTION : !buildingState.contains(key) ? MirrorBuildingBlocks.REPLACEMENTS : MirrorBuildingBlocks.NEW_REPLACEMENTS;
+        if (!fresh) {
+            replacements = new LinkedHashMap<>(replacements);
+            replacements.put(Blocks.GRASS_BLOCK, DEAD_GRASS);
+            replacements.put(Blocks.DIRT, INFECTED_DIRT);
+        }
+        final Map<Block,Block> selected = replacements;
         // Old chunks gain missing building variants once. Only newly generated villages are damaged.
-        for (var section : chunk.getSectionArray()) {
-            if (section.isEmpty() || !section.hasAny(b -> replacements.containsKey(b.getBlock()))) continue;
+        var sections=chunk.getSectionArray();
+        for (int sectionIndex=0;sectionIndex<sections.length;sectionIndex++) {
+            var section=sections[sectionIndex];
+            if (section.isEmpty() || !section.hasAny(b -> selected.containsKey(b.getBlock()))) continue;
             for (int y=0;y<16;y++) for (int z=0;z<16;z++) for (int x=0;x<16;x++) {
                 BlockState old = section.getBlockState(x,y,z);
-                Block replacement = replacements.get(old.getBlock());
+                Block replacement = selected.get(old.getBlock());
                 if (replacement == null) continue;
                 BlockState next = replacement.getDefaultState();
                 for (Property<?> property : old.getProperties()) next = transfer(old, next, property);
-                section.setBlockState(x,y,z,next);
+                if (old.hasBlockEntity()) {
+                    // Same vanilla entity type supports the new block; preserve inventories and cached state.
+                    BlockPos pos=new BlockPos(chunk.getPos().getStartX()+x,world.getBottomY()+sectionIndex*16+y,chunk.getPos().getStartZ()+z);
+                    var entity=chunk.getBlockEntity(pos);
+                    section.setBlockState(x,y,z,next);
+                    if (entity!=null) entity.setCachedState(next);
+                } else section.setBlockState(x,y,z,next);
             }
         }
         chunk.setNeedsSaving(true);
         state.add(key);
         buildingState.add(key);
-        if (fresh) AbandonedVillages.queue(world,chunk);
+        extraState.add(key);
+        AbandonedVillages.queue(world,chunk,fresh);
     }
 
     private static <T extends Comparable<T>> BlockState transfer(BlockState old, BlockState next, Property<T> property) {

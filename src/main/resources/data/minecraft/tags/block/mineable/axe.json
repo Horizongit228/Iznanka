@@ -126,6 +126,20 @@
     "iznanka:mirror_warped_trapdoor",
     "iznanka:mirror_hay_block",
     "iznanka:mirror_dried_kelp_block",
-    "iznanka:mirror_bookshelf"
+    "iznanka:mirror_bookshelf",
+    "iznanka:mirror_crafting_table",
+    "iznanka:mirror_smoker",
+    "iznanka:mirror_fletching_table",
+    "iznanka:mirror_cartography_table",
+    "iznanka:mirror_smithing_table",
+    "iznanka:mirror_loom",
+    "iznanka:mirror_jukebox",
+    "iznanka:mirror_brown_mushroom_block",
+    "iznanka:mirror_red_mushroom_block",
+    "iznanka:mirror_mushroom_stem",
+    "iznanka:mirror_melon",
+    "iznanka:mirror_pumpkin",
+    "iznanka:mirror_carved_pumpkin",
+    "iznanka:mirror_jack_o_lantern"
   ]
 }

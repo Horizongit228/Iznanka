@@ -5,7 +5,8 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "PortalSealMixin",
-    "PlayerTravelMixin"
+    "PlayerTravelMixin",
+    "BlockEntityTypeAccess"
   ],
   "injectors": {
     "defaultRequire": 1

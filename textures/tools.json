@@ -1,0 +1,50 @@
+[
+  {
+    "id": "infected_iron_sword",
+    "source": "iron_sword"
+  },
+  {
+    "id": "infected_iron_pickaxe",
+    "source": "iron_pickaxe"
+  },
+  {
+    "id": "infected_iron_axe",
+    "source": "iron_axe"
+  },
+  {
+    "id": "infected_iron_shovel",
+    "source": "iron_shovel"
+  },
+  {
+    "id": "infected_iron_hoe",
+    "source": "iron_hoe"
+  },
+  {
+    "id": "infected_diamond_sword",
+    "source": "diamond_sword"
+  },
+  {
+    "id": "infected_diamond_pickaxe",
+    "source": "diamond_pickaxe"
+  },
+  {
+    "id": "infected_diamond_axe",
+    "source": "diamond_axe"
+  },
+  {
+    "id": "infected_diamond_shovel",
+    "source": "diamond_shovel"
+  },
+  {
+    "id": "infected_diamond_hoe",
+    "source": "diamond_hoe"
+  },
+  {
+    "id": "infected_iron_ingot",
+    "source": "iron_ingot"
+  },
+  {
+    "id": "infected_diamond",
+    "source": "diamond"
+  }
+]

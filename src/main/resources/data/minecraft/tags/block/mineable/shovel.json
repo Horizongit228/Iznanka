@@ -26,6 +26,10 @@
     "iznanka:mirror_brown_concrete_powder",
     "iznanka:mirror_green_concrete_powder",
     "iznanka:mirror_red_concrete_powder",
-    "iznanka:mirror_black_concrete_powder"
+    "iznanka:mirror_black_concrete_powder",
+    "iznanka:mirror_dirt_path",
+    "iznanka:mirror_farmland",
+    "iznanka:mirror_mycelium",
+    "iznanka:mirror_snow"
   ]
 }

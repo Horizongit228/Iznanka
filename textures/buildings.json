@@ -3366,5 +3366,197 @@
     "tool": "pickaxe",
     "set": "",
     "base": ""
+  },
+  {
+    "source": "dirt_path",
+    "id": "mirror_dirt_path",
+    "kind": "path",
+    "tool": "shovel",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "farmland",
+    "id": "mirror_farmland",
+    "kind": "farmland",
+    "tool": "shovel",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "crafting_table",
+    "id": "mirror_crafting_table",
+    "kind": "crafting",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "furnace",
+    "id": "mirror_furnace",
+    "kind": "furnace",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "blast_furnace",
+    "id": "mirror_blast_furnace",
+    "kind": "blast",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smoker",
+    "id": "mirror_smoker",
+    "kind": "smoker",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "fletching_table",
+    "id": "mirror_fletching_table",
+    "kind": "fletching",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cartography_table",
+    "id": "mirror_cartography_table",
+    "kind": "cartography",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smithing_table",
+    "id": "mirror_smithing_table",
+    "kind": "smithing",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stonecutter",
+    "id": "mirror_stonecutter",
+    "kind": "stonecutter",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "loom",
+    "id": "mirror_loom",
+    "kind": "loom",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "jukebox",
+    "id": "mirror_jukebox",
+    "kind": "jukebox",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mycelium",
+    "id": "mirror_mycelium",
+    "kind": "snowy",
+    "tool": "shovel",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "snow",
+    "id": "mirror_snow",
+    "kind": "snow",
+    "tool": "shovel",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "brown_mushroom_block",
+    "id": "mirror_brown_mushroom_block",
+    "kind": "mushroom",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_mushroom_block",
+    "id": "mirror_red_mushroom_block",
+    "kind": "mushroom",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mushroom_stem",
+    "id": "mirror_mushroom_stem",
+    "kind": "mushroom",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "melon",
+    "id": "mirror_melon",
+    "kind": "cube",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "pumpkin",
+    "id": "mirror_pumpkin",
+    "kind": "cube",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "carved_pumpkin",
+    "id": "mirror_carved_pumpkin",
+    "kind": "facing",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "jack_o_lantern",
+    "id": "mirror_jack_o_lantern",
+    "kind": "facing",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "moss_carpet",
+    "id": "mirror_moss_carpet",
+    "kind": "carpet",
+    "tool": "hoe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "azalea_leaves",
+    "id": "mirror_azalea_leaves",
+    "kind": "leaves",
+    "tool": "hoe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "flowering_azalea_leaves",
+    "id": "mirror_flowering_azalea_leaves",
+    "kind": "leaves",
+    "tool": "hoe",
+    "set": "",
+    "base": ""
   }
 ]
