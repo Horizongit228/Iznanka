@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:infected_gold_ore",
+    "iznanka:infected_deepslate_gold_ore",
+    "iznanka:infected_nether_gold_ore"
+  ]
+}

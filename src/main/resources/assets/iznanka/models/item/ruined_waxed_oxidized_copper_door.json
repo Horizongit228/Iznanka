@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "iznanka:block/ruined_waxed_oxidized_copper_door_bottom"
+  }
+}

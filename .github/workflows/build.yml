@@ -22,13 +22,18 @@ jobs:
         run: |
           python3 - <<'PY'
           import zipfile, pathlib, json
-          jar = pathlib.Path('build/libs/iznanka-0.3.1-alpha.jar')
+          version = next(s.split('=',1)[1] for s in pathlib.Path('gradle.properties').read_text().splitlines() if s.startswith('mod_version='))
+          jar = pathlib.Path(f'build/libs/iznanka-{version}.jar')
           with zipfile.ZipFile(jar) as z:
               names = set(z.namelist())
               palette = json.loads(pathlib.Path('textures/palette.json').read_text())
               for p in palette:
                   assert 'assets/iznanka/textures/block/'+p['id']+'.png' in names, p['id']
+              for p in palette:
+                  if 'door' in p:
+                      assert 'assets/iznanka/blockstates/'+p['door']+'.json' in names, p['door']
               assert 'assets/iznanka/textures/entity/vecna.png' in names
+              assert 'data/iznanka/advancement/story/crossing.json' in names
               print(f'Checked {len(palette)} block textures and Vecna atlas')
           PY
       - uses: actions/upload-artifact@v4

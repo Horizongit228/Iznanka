@@ -21,6 +21,7 @@ import net.minecraft.sound.SoundEvents;
 import net.minecraft.text.Text;
 import net.minecraft.util.*;
 import net.minecraft.util.math.BlockPos;
+import net.minecraft.util.math.intprovider.UniformIntProvider;
 import net.minecraft.world.World;
 import net.minecraft.world.Heightmap;
 import net.minecraft.world.chunk.WorldChunk;
@@ -164,6 +165,51 @@ public final class Iznanka implements ModInitializer {
     public static final Block BLACK_MYCELIUM = register("black_mycelium", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
     public static final Block FOSSILIZED_TENDRILS = register("fossilized_tendrils", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
     public static final Block HIVE_BONE = register("hive_bone", new Block(AbstractBlock.Settings.copy(Blocks.NETHERRACK)));
+    public static final Block RUINED_OAK_DOOR = register("ruined_oak_door", new IznankaDoor(BlockSetType.OAK, AbstractBlock.Settings.copy(Blocks.OAK_DOOR)));
+    public static final Block RUINED_SPRUCE_DOOR = register("ruined_spruce_door", new IznankaDoor(BlockSetType.SPRUCE, AbstractBlock.Settings.copy(Blocks.SPRUCE_DOOR)));
+    public static final Block RUINED_BIRCH_DOOR = register("ruined_birch_door", new IznankaDoor(BlockSetType.BIRCH, AbstractBlock.Settings.copy(Blocks.BIRCH_DOOR)));
+    public static final Block RUINED_JUNGLE_DOOR = register("ruined_jungle_door", new IznankaDoor(BlockSetType.JUNGLE, AbstractBlock.Settings.copy(Blocks.JUNGLE_DOOR)));
+    public static final Block RUINED_ACACIA_DOOR = register("ruined_acacia_door", new IznankaDoor(BlockSetType.ACACIA, AbstractBlock.Settings.copy(Blocks.ACACIA_DOOR)));
+    public static final Block RUINED_DARK_OAK_DOOR = register("ruined_dark_oak_door", new IznankaDoor(BlockSetType.DARK_OAK, AbstractBlock.Settings.copy(Blocks.DARK_OAK_DOOR)));
+    public static final Block RUINED_MANGROVE_DOOR = register("ruined_mangrove_door", new IznankaDoor(BlockSetType.MANGROVE, AbstractBlock.Settings.copy(Blocks.MANGROVE_DOOR)));
+    public static final Block RUINED_CHERRY_DOOR = register("ruined_cherry_door", new IznankaDoor(BlockSetType.CHERRY, AbstractBlock.Settings.copy(Blocks.CHERRY_DOOR)));
+    public static final Block RUINED_BAMBOO_DOOR = register("ruined_bamboo_door", new IznankaDoor(BlockSetType.BAMBOO, AbstractBlock.Settings.copy(Blocks.BAMBOO_DOOR)));
+    public static final Block RUINED_CRIMSON_DOOR = register("ruined_crimson_door", new IznankaDoor(BlockSetType.CRIMSON, AbstractBlock.Settings.copy(Blocks.CRIMSON_DOOR)));
+    public static final Block RUINED_WARPED_DOOR = register("ruined_warped_door", new IznankaDoor(BlockSetType.WARPED, AbstractBlock.Settings.copy(Blocks.WARPED_DOOR)));
+    public static final Block RUINED_IRON_DOOR = register("ruined_iron_door", new IznankaDoor(BlockSetType.IRON, AbstractBlock.Settings.copy(Blocks.IRON_DOOR)));
+    public static final Block RUINED_COPPER_DOOR = register("ruined_copper_door", new IznankaDoor(BlockSetType.COPPER, AbstractBlock.Settings.copy(Blocks.COPPER_DOOR)));
+    public static final Block RUINED_WAXED_COPPER_DOOR = register("ruined_waxed_copper_door", new IznankaDoor(BlockSetType.COPPER, AbstractBlock.Settings.copy(Blocks.WAXED_COPPER_DOOR)));
+    public static final Block RUINED_EXPOSED_COPPER_DOOR = register("ruined_exposed_copper_door", new IznankaDoor(BlockSetType.COPPER, AbstractBlock.Settings.copy(Blocks.EXPOSED_COPPER_DOOR)));
+    public static final Block RUINED_WAXED_EXPOSED_COPPER_DOOR = register("ruined_waxed_exposed_copper_door", new IznankaDoor(BlockSetType.COPPER, AbstractBlock.Settings.copy(Blocks.WAXED_EXPOSED_COPPER_DOOR)));
+    public static final Block RUINED_WEATHERED_COPPER_DOOR = register("ruined_weathered_copper_door", new IznankaDoor(BlockSetType.COPPER, AbstractBlock.Settings.copy(Blocks.WEATHERED_COPPER_DOOR)));
+    public static final Block RUINED_WAXED_WEATHERED_COPPER_DOOR = register("ruined_waxed_weathered_copper_door", new IznankaDoor(BlockSetType.COPPER, AbstractBlock.Settings.copy(Blocks.WAXED_WEATHERED_COPPER_DOOR)));
+    public static final Block RUINED_OXIDIZED_COPPER_DOOR = register("ruined_oxidized_copper_door", new IznankaDoor(BlockSetType.COPPER, AbstractBlock.Settings.copy(Blocks.OXIDIZED_COPPER_DOOR)));
+    public static final Block RUINED_WAXED_OXIDIZED_COPPER_DOOR = register("ruined_waxed_oxidized_copper_door", new IznankaDoor(BlockSetType.COPPER, AbstractBlock.Settings.copy(Blocks.WAXED_OXIDIZED_COPPER_DOOR)));
+    public static final Block INFECTED_ICE = register("infected_ice", new IceBlock(AbstractBlock.Settings.copy(Blocks.ICE)));
+    public static final Block INFECTED_PACKED_ICE = register("infected_packed_ice", new Block(AbstractBlock.Settings.copy(Blocks.PACKED_ICE)));
+    public static final Block INFECTED_BLUE_ICE = register("infected_blue_ice", new Block(AbstractBlock.Settings.copy(Blocks.BLUE_ICE)));
+    public static final Block INFECTED_FROSTED_ICE = register("infected_frosted_ice", new FrostedIceBlock(AbstractBlock.Settings.copy(Blocks.FROSTED_ICE)));
+    public static final Block INFECTED_COAL_ORE = register("infected_coal_ore", new ExperienceDroppingBlock(UniformIntProvider.create(0, 2), AbstractBlock.Settings.copy(Blocks.COAL_ORE)));
+    public static final Block INFECTED_DEEPSLATE_COAL_ORE = register("infected_deepslate_coal_ore", new ExperienceDroppingBlock(UniformIntProvider.create(0, 2), AbstractBlock.Settings.copy(Blocks.DEEPSLATE_COAL_ORE)));
+    public static final Block INFECTED_IRON_ORE = register("infected_iron_ore", new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block INFECTED_DEEPSLATE_IRON_ORE = register("infected_deepslate_iron_ore", new Block(AbstractBlock.Settings.copy(Blocks.DEEPSLATE_IRON_ORE)));
+    public static final Block INFECTED_COPPER_ORE = register("infected_copper_ore", new Block(AbstractBlock.Settings.copy(Blocks.COPPER_ORE)));
+    public static final Block INFECTED_DEEPSLATE_COPPER_ORE = register("infected_deepslate_copper_ore", new Block(AbstractBlock.Settings.copy(Blocks.DEEPSLATE_COPPER_ORE)));
+    public static final Block INFECTED_GOLD_ORE = register("infected_gold_ore", new Block(AbstractBlock.Settings.copy(Blocks.GOLD_ORE)));
+    public static final Block INFECTED_DEEPSLATE_GOLD_ORE = register("infected_deepslate_gold_ore", new Block(AbstractBlock.Settings.copy(Blocks.DEEPSLATE_GOLD_ORE)));
+    public static final Block INFECTED_REDSTONE_ORE = register("infected_redstone_ore", new RedstoneOreBlock(AbstractBlock.Settings.copy(Blocks.REDSTONE_ORE)));
+    public static final Block INFECTED_DEEPSLATE_REDSTONE_ORE = register("infected_deepslate_redstone_ore", new RedstoneOreBlock(AbstractBlock.Settings.copy(Blocks.DEEPSLATE_REDSTONE_ORE)));
+    public static final Block INFECTED_LAPIS_ORE = register("infected_lapis_ore", new ExperienceDroppingBlock(UniformIntProvider.create(2, 5), AbstractBlock.Settings.copy(Blocks.LAPIS_ORE)));
+    public static final Block INFECTED_DEEPSLATE_LAPIS_ORE = register("infected_deepslate_lapis_ore", new ExperienceDroppingBlock(UniformIntProvider.create(2, 5), AbstractBlock.Settings.copy(Blocks.DEEPSLATE_LAPIS_ORE)));
+    public static final Block INFECTED_DIAMOND_ORE = register("infected_diamond_ore", new ExperienceDroppingBlock(UniformIntProvider.create(3, 7), AbstractBlock.Settings.copy(Blocks.DIAMOND_ORE)));
+    public static final Block INFECTED_DEEPSLATE_DIAMOND_ORE = register("infected_deepslate_diamond_ore", new ExperienceDroppingBlock(UniformIntProvider.create(3, 7), AbstractBlock.Settings.copy(Blocks.DEEPSLATE_DIAMOND_ORE)));
+    public static final Block INFECTED_EMERALD_ORE = register("infected_emerald_ore", new ExperienceDroppingBlock(UniformIntProvider.create(3, 7), AbstractBlock.Settings.copy(Blocks.EMERALD_ORE)));
+    public static final Block INFECTED_DEEPSLATE_EMERALD_ORE = register("infected_deepslate_emerald_ore", new ExperienceDroppingBlock(UniformIntProvider.create(3, 7), AbstractBlock.Settings.copy(Blocks.DEEPSLATE_EMERALD_ORE)));
+    public static final Block INFECTED_NETHER_GOLD_ORE = register("infected_nether_gold_ore", new ExperienceDroppingBlock(UniformIntProvider.create(0, 1), AbstractBlock.Settings.copy(Blocks.NETHER_GOLD_ORE)));
+    public static final Block INFECTED_NETHER_QUARTZ_ORE = register("infected_nether_quartz_ore", new ExperienceDroppingBlock(UniformIntProvider.create(2, 5), AbstractBlock.Settings.copy(Blocks.NETHER_QUARTZ_ORE)));
+    public static final Block INFECTED_ANCIENT_DEBRIS = register("infected_ancient_debris", new Block(AbstractBlock.Settings.copy(Blocks.ANCIENT_DEBRIS)));
+    public static final Item ECHO_FRAGMENT = Registry.register(Registries.ITEM, id("echo_fragment"), new Item(new Item.Settings()));
+    public static final Item HIVE_SIGNAL = Registry.register(Registries.ITEM, id("hive_signal"), new Item(new Item.Settings().maxCount(1)));
     public static final Item RIFT_KEY = Registry.register(Registries.ITEM, id("rift_key"),
             new Item(new Item.Settings().maxCount(1)));
     public static final EntityType<VecnaEntity> VECNA = Registry.register(Registries.ENTITY_TYPE, id("vecna"),
@@ -300,6 +346,49 @@ public final class Iznanka implements ModInitializer {
         CORRUPTION.put(Blocks.STONE_BRICK_SLAB, RUINED_BRICK_SLAB);
         CORRUPTION.put(Blocks.COBBLESTONE_SLAB, INFECTED_COBBLE_SLAB);
         CORRUPTION.put(Blocks.OAK_SLAB, ROTTEN_OAK_SLAB);
+        CORRUPTION.put(Blocks.OAK_DOOR, RUINED_OAK_DOOR);
+        CORRUPTION.put(Blocks.SPRUCE_DOOR, RUINED_SPRUCE_DOOR);
+        CORRUPTION.put(Blocks.BIRCH_DOOR, RUINED_BIRCH_DOOR);
+        CORRUPTION.put(Blocks.JUNGLE_DOOR, RUINED_JUNGLE_DOOR);
+        CORRUPTION.put(Blocks.ACACIA_DOOR, RUINED_ACACIA_DOOR);
+        CORRUPTION.put(Blocks.DARK_OAK_DOOR, RUINED_DARK_OAK_DOOR);
+        CORRUPTION.put(Blocks.MANGROVE_DOOR, RUINED_MANGROVE_DOOR);
+        CORRUPTION.put(Blocks.CHERRY_DOOR, RUINED_CHERRY_DOOR);
+        CORRUPTION.put(Blocks.BAMBOO_DOOR, RUINED_BAMBOO_DOOR);
+        CORRUPTION.put(Blocks.CRIMSON_DOOR, RUINED_CRIMSON_DOOR);
+        CORRUPTION.put(Blocks.WARPED_DOOR, RUINED_WARPED_DOOR);
+        CORRUPTION.put(Blocks.IRON_DOOR, RUINED_IRON_DOOR);
+        CORRUPTION.put(Blocks.COPPER_DOOR, RUINED_COPPER_DOOR);
+        CORRUPTION.put(Blocks.WAXED_COPPER_DOOR, RUINED_WAXED_COPPER_DOOR);
+        CORRUPTION.put(Blocks.EXPOSED_COPPER_DOOR, RUINED_EXPOSED_COPPER_DOOR);
+        CORRUPTION.put(Blocks.WAXED_EXPOSED_COPPER_DOOR, RUINED_WAXED_EXPOSED_COPPER_DOOR);
+        CORRUPTION.put(Blocks.WEATHERED_COPPER_DOOR, RUINED_WEATHERED_COPPER_DOOR);
+        CORRUPTION.put(Blocks.WAXED_WEATHERED_COPPER_DOOR, RUINED_WAXED_WEATHERED_COPPER_DOOR);
+        CORRUPTION.put(Blocks.OXIDIZED_COPPER_DOOR, RUINED_OXIDIZED_COPPER_DOOR);
+        CORRUPTION.put(Blocks.WAXED_OXIDIZED_COPPER_DOOR, RUINED_WAXED_OXIDIZED_COPPER_DOOR);
+        CORRUPTION.put(Blocks.ICE, INFECTED_ICE);
+        CORRUPTION.put(Blocks.PACKED_ICE, INFECTED_PACKED_ICE);
+        CORRUPTION.put(Blocks.BLUE_ICE, INFECTED_BLUE_ICE);
+        CORRUPTION.put(Blocks.FROSTED_ICE, INFECTED_FROSTED_ICE);
+        CORRUPTION.put(Blocks.COAL_ORE, INFECTED_COAL_ORE);
+        CORRUPTION.put(Blocks.DEEPSLATE_COAL_ORE, INFECTED_DEEPSLATE_COAL_ORE);
+        CORRUPTION.put(Blocks.IRON_ORE, INFECTED_IRON_ORE);
+        CORRUPTION.put(Blocks.DEEPSLATE_IRON_ORE, INFECTED_DEEPSLATE_IRON_ORE);
+        CORRUPTION.put(Blocks.COPPER_ORE, INFECTED_COPPER_ORE);
+        CORRUPTION.put(Blocks.DEEPSLATE_COPPER_ORE, INFECTED_DEEPSLATE_COPPER_ORE);
+        CORRUPTION.put(Blocks.GOLD_ORE, INFECTED_GOLD_ORE);
+        CORRUPTION.put(Blocks.DEEPSLATE_GOLD_ORE, INFECTED_DEEPSLATE_GOLD_ORE);
+        CORRUPTION.put(Blocks.REDSTONE_ORE, INFECTED_REDSTONE_ORE);
+        CORRUPTION.put(Blocks.DEEPSLATE_REDSTONE_ORE, INFECTED_DEEPSLATE_REDSTONE_ORE);
+        CORRUPTION.put(Blocks.LAPIS_ORE, INFECTED_LAPIS_ORE);
+        CORRUPTION.put(Blocks.DEEPSLATE_LAPIS_ORE, INFECTED_DEEPSLATE_LAPIS_ORE);
+        CORRUPTION.put(Blocks.DIAMOND_ORE, INFECTED_DIAMOND_ORE);
+        CORRUPTION.put(Blocks.DEEPSLATE_DIAMOND_ORE, INFECTED_DEEPSLATE_DIAMOND_ORE);
+        CORRUPTION.put(Blocks.EMERALD_ORE, INFECTED_EMERALD_ORE);
+        CORRUPTION.put(Blocks.DEEPSLATE_EMERALD_ORE, INFECTED_DEEPSLATE_EMERALD_ORE);
+        CORRUPTION.put(Blocks.NETHER_GOLD_ORE, INFECTED_NETHER_GOLD_ORE);
+        CORRUPTION.put(Blocks.NETHER_QUARTZ_ORE, INFECTED_NETHER_QUARTZ_ORE);
+        CORRUPTION.put(Blocks.ANCIENT_DEBRIS, INFECTED_ANCIENT_DEBRIS);
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
         Registry.register(Registries.ITEM_GROUP, id("main"), FabricItemGroup.builder()
             .icon(() -> new ItemStack(HIVE_CORE))
@@ -307,12 +396,19 @@ public final class Iznanka implements ModInitializer {
             .entries((context, entries) -> {
                 ITEMS.values().forEach(item -> entries.add(item));
                 entries.add(RIFT_KEY);
+                entries.add(ECHO_FRAGMENT);
+                entries.add(HIVE_SIGNAL);
                 entries.add(VECNA_EGG);
             }).build());
         ServerChunkEvents.CHUNK_LOAD.register(Iznanka::corrupt);
         ServerTickEvents.END_WORLD_TICK.register(Iznanka::atmosphere);
         UseItemCallback.EVENT.register((player, world, hand) -> {
             ItemStack stack = player.getStackInHand(hand);
+            if (stack.isOf(HIVE_SIGNAL)) {
+                if (player.isSpectator() || !world.getRegistryKey().equals(UPSIDE_DOWN)) return TypedActionResult.fail(stack);
+                if (player instanceof ServerPlayerEntity sp && !summonSignal(sp, stack)) return TypedActionResult.fail(stack);
+                return TypedActionResult.success(stack, world.isClient);
+            }
             if (!stack.isOf(RIFT_KEY)) return TypedActionResult.pass(stack);
             if (player.isSpectator() || player.getItemCooldownManager().isCoolingDown(RIFT_KEY))
                 return TypedActionResult.fail(stack);
@@ -353,6 +449,31 @@ public final class Iznanka implements ModInitializer {
             return next.with(property, old.get(property));
         }
         return next;
+    }
+
+    private static boolean summonSignal(ServerPlayerEntity player, ItemStack stack) {
+        ServerWorld world = player.getServerWorld();
+        if (player.getItemCooldownManager().isCoolingDown(HIVE_SIGNAL)) return false;
+        if (!world.getEntitiesByClass(VecnaEntity.class, player.getBoundingBox().expand(64), VecnaEntity::isAlive).isEmpty()) {
+            player.sendMessage(Text.translatable("story.iznanka.already_near"), true);
+            return false;
+        }
+        BlockPos pos = findSafe(world, player.getBlockPos().offset(player.getHorizontalFacing(), 5));
+        if (pos == null || pos.getSquaredDistance(player.getBlockPos()) < 9) {
+            player.sendMessage(Text.translatable("story.iznanka.no_room"), true);
+            return false;
+        }
+        VecnaEntity boss = VECNA.create(world);
+        if (boss == null) return false;
+        boss.refreshPositionAndAngles(pos.getX()+0.5,pos.getY(),pos.getZ()+0.5,player.getYaw()+180,0);
+        if (!world.isSpaceEmpty(boss) || !world.spawnEntity(boss)) return false;
+        boss.setPersistent();
+        boss.setTarget(player);
+        if (!player.isCreative()) stack.decrement(1);
+        player.getItemCooldownManager().set(HIVE_SIGNAL, 100);
+        world.playSound(null, pos, SoundEvents.BLOCK_BELL_USE, SoundCategory.HOSTILE, 1.5f, 0.5f);
+        player.sendMessage(Text.translatable("story.iznanka.summoned"), false);
+        return true;
     }
 
     private static boolean travel(ServerPlayerEntity player) {

@@ -17,6 +17,17 @@
     "iznanka:dead_mangrove_log",
     "iznanka:rotten_cherry_planks",
     "iznanka:dead_cherry_log",
-    "iznanka:rotten_oak_slab"
+    "iznanka:rotten_oak_slab",
+    "iznanka:ruined_oak_door",
+    "iznanka:ruined_spruce_door",
+    "iznanka:ruined_birch_door",
+    "iznanka:ruined_jungle_door",
+    "iznanka:ruined_acacia_door",
+    "iznanka:ruined_dark_oak_door",
+    "iznanka:ruined_mangrove_door",
+    "iznanka:ruined_cherry_door",
+    "iznanka:ruined_bamboo_door",
+    "iznanka:ruined_crimson_door",
+    "iznanka:ruined_warped_door"
   ]
 }

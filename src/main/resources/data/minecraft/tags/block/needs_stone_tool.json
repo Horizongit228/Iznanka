@@ -1,6 +1,12 @@
 {
   "replace": false,
   "values": [
-    "iznanka:blood_crystal"
+    "iznanka:blood_crystal",
+    "iznanka:infected_iron_ore",
+    "iznanka:infected_deepslate_iron_ore",
+    "iznanka:infected_copper_ore",
+    "iznanka:infected_deepslate_copper_ore",
+    "iznanka:infected_lapis_ore",
+    "iznanka:infected_deepslate_lapis_ore"
   ]
 }

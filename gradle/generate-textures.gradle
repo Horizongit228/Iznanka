@@ -36,10 +36,14 @@ tasks.register('generateIznankaTextures') {
                     int rr=(argb>>>16)&255,gg=(argb>>>8)&255,bb=argb&255
                     double l=0.2126*rr+0.7152*gg+0.0722*bb
                     // Preserve masonry joints, leaf silhouettes, and grass blades; only shift the palette.
-                    double n=spec.tint=='plant'?1.04:1.00
-                    int red=(int)Math.min(255,l*n*1.12+23)
-                    int green=(int)Math.min(255,l*n*0.43+5)
-                    int blue=(int)Math.min(255,l*n*0.24+3)
+                    double n=spec.tint=='plant'?0.98:0.94
+                    int red=(int)Math.min(255,l*n*1.07+19)
+                    int green=(int)Math.min(255,l*n*0.24+3)
+                    int blue=(int)Math.min(255,l*n*0.34+5)
+                    if (spec.tint == 'ice') { red=(int)Math.min(255,l*0.75+18); green=(int)(l*0.30+8); blue=(int)(l*0.43+10) }
+                    if (spec.tint == 'ore' && Math.max(rr,Math.max(gg,bb))-Math.min(rr,Math.min(gg,bb))>38) {
+                        red=(int)(red*0.68+rr*0.32); green=(int)(green*0.65+gg*0.35); blue=(int)(blue*0.65+bb*0.35)
+                    }
                     tinted.setRGB(x,y,(alpha<<24)|(red<<16)|(green<<8)|blue)
                 }
                 ImageIO.write(tinted,'PNG',new File(target,spec.id+'.png'))
@@ -112,9 +116,31 @@ tasks.register('generateIznankaTextures') {
             def check=ImageIO.read(png)
             if(check.width!=16 || check.height!=frames*16) throw new GradleException('Invalid texture: '+id)
         }
+        // Reuse the exact vanilla door variant rotations and hinge geometry with our own textures.
+        entries.findAll { it.door }.each { spec ->
+            String original=spec.doorSource, id=spec.door
+            def stateEntry=vanilla.getEntry('assets/minecraft/blockstates/'+original+'.json')
+            if(stateEntry==null) throw new GradleException('Missing door blockstate '+original)
+            String stateText
+            vanilla.getInputStream(stateEntry).withCloseable { stateText=it.getText('UTF-8') }
+            def variants=new JsonSlurper().parseText(stateText).variants
+            def models=variants.values().collectMany { it instanceof List ? it : [it] }.collect { it.model }.toSet()
+            File root=new File(output.get().asFile,'assets/iznanka')
+            File states=new File(root,'blockstates'); states.mkdirs()
+            File blockModels=new File(root,'models/block'); blockModels.mkdirs()
+            new File(states,id+'.json').setText(stateText.replace('minecraft:block/'+original,'iznanka:block/'+id),'UTF-8')
+            models.each { ref ->
+                String name=ref.substring(ref.lastIndexOf('/')+1)
+                def modelEntry=vanilla.getEntry('assets/minecraft/models/block/'+name+'.json')
+                if(modelEntry==null) throw new GradleException('Missing door model '+name)
+                String modelText
+                vanilla.getInputStream(modelEntry).withCloseable { modelText=it.getText('UTF-8') }
+                new File(blockModels,name.replace(original,id)+'.json').setText(modelText.replace('minecraft:block/'+original,'iznanka:block/'+id),'UTF-8')
+            }
+        }
         } finally { vanilla.close() }
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
-        if(entries.size()!=140) throw new GradleException('Unexpected number of Iznanka textures')
+        if(entries.size()!=206) throw new GradleException('Unexpected number of Iznanka textures')
     }
 }
 project.sourceSets.main.resources.srcDir(project.files(output).builtBy(project.tasks.named('generateIznankaTextures')))

@@ -1,0 +1,33 @@
+{
+  "parent": "iznanka:story/crossing",
+  "display": {
+    "icon": {
+      "id": "iznanka:hive_signal"
+    },
+    "title": {
+      "translate": "advancement.iznanka.signal.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.signal.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "iznanka:hive_signal"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "iznanka:story/signal"
+  }
+}

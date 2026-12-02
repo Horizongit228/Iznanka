@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:infected_gold_ore",
+    "iznanka:infected_deepslate_gold_ore",
+    "iznanka:infected_redstone_ore",
+    "iznanka:infected_deepslate_redstone_ore",
+    "iznanka:infected_diamond_ore",
+    "iznanka:infected_deepslate_diamond_ore",
+    "iznanka:infected_emerald_ore",
+    "iznanka:infected_deepslate_emerald_ore"
+  ]
+}

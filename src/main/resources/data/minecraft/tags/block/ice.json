@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:infected_ice",
+    "iznanka:infected_packed_ice",
+    "iznanka:infected_blue_ice",
+    "iznanka:infected_frosted_ice"
+  ]
+}

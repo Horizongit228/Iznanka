@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:ruined_oak_door",
+    "iznanka:ruined_spruce_door",
+    "iznanka:ruined_birch_door",
+    "iznanka:ruined_jungle_door",
+    "iznanka:ruined_acacia_door",
+    "iznanka:ruined_dark_oak_door",
+    "iznanka:ruined_mangrove_door",
+    "iznanka:ruined_cherry_door",
+    "iznanka:ruined_bamboo_door",
+    "iznanka:ruined_crimson_door",
+    "iznanka:ruined_warped_door",
+    "iznanka:ruined_iron_door",
+    "iznanka:ruined_copper_door",
+    "iznanka:ruined_waxed_copper_door",
+    "iznanka:ruined_exposed_copper_door",
+    "iznanka:ruined_waxed_exposed_copper_door",
+    "iznanka:ruined_weathered_copper_door",
+    "iznanka:ruined_waxed_weathered_copper_door",
+    "iznanka:ruined_oxidized_copper_door",
+    "iznanka:ruined_waxed_oxidized_copper_door"
+  ]
+}

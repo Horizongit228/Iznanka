@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "iznanka:rift_key"
+    },
+    "title": {
+      "translate": "advancement.iznanka.key.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.key.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "iznanka:textures/block/ruined_stone_bricks.png"
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "iznanka:rift_key"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "iznanka:story/key"
+  }
+}
