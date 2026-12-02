@@ -7,6 +7,7 @@ def palette = project.layout.projectDirectory.file('textures/palette.json')
 def output = project.layout.buildDirectory.dir('generated/iznankaTextures')
 tasks.register('generateIznankaTextures') {
     inputs.file(palette)
+    inputs.file(project.layout.projectDirectory.file('textures/buildings.json'))
     inputs.file(project.layout.projectDirectory.file('gradle/generate-textures.gradle'))
     outputs.dir(output)
     doLast {
@@ -138,6 +139,81 @@ tasks.register('generateIznankaTextures') {
                 new File(blockModels,name.replace(original,id)+'.json').setText(modelText.replace('minecraft:block/'+original,'iznanka:block/'+id),'UTF-8')
             }
         }
+        // Mirror full vanilla model graphs and texture alpha, not simplified cubes.
+        def manifest=new JsonSlurper().parse(project.file('textures/buildings.json'))
+        File assets=new File(output.get().asFile,'assets/iznanka')
+        def readJson={ String path ->
+            def e=vanilla.getEntry(path)
+            if(e==null) throw new GradleException('Missing vanilla resource: '+path)
+            vanilla.getInputStream(e).withCloseable { new JsonSlurper().parse(it) }
+        }
+        def writeJson={ String path,Object obj ->
+            File file=new File(assets,path);file.parentFile.mkdirs()
+            file.setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(obj)),'UTF-8')
+        }
+        def madeTextures=[] as Set, madeModels=[] as Set
+        def strip={ String ref -> ref.startsWith('minecraft:')?ref.substring(10):ref }
+        def cloneTexture={ String ref ->
+            String path=strip(ref)
+            if(path.startsWith('#')||path.contains(':')) return ref
+            def entry=vanilla.getEntry('assets/minecraft/textures/'+path+'.png')
+            if(entry==null) return ref
+            String dest='mirror_'+path.replace('/','_')
+            if(madeTextures.add(dest)) {
+                BufferedImage original
+                vanilla.getInputStream(entry).withCloseable { original=ImageIO.read(it) }
+                BufferedImage image=new BufferedImage(original.width,original.height,BufferedImage.TYPE_INT_ARGB)
+                for(int y=0;y<original.height;y++)for(int x=0;x<original.width;x++){
+                    int argb=original.getRGB(x,y),alpha=(argb>>>24)&255
+                    int rr=(argb>>>16)&255,gg=(argb>>>8)&255,bb=argb&255
+                    double l=rr*0.2126+gg*0.7152+bb*0.0722
+                    int red=(int)Math.min(255,l*1.01+18)
+                    int green=(int)Math.min(255,l*0.24+3)
+                    int blue=(int)Math.min(255,l*0.32+5)
+                    image.setRGB(x,y,(alpha<<24)|(red<<16)|(green<<8)|blue)
+                }
+                ImageIO.write(image,'PNG',new File(target,dest+'.png'))
+                def meta=vanilla.getEntry('assets/minecraft/textures/'+path+'.png.mcmeta')
+                if(meta!=null) vanilla.getInputStream(meta).withCloseable { stream -> new File(target,dest+'.png.mcmeta').bytes=stream.bytes }
+            }
+            return 'iznanka:block/'+dest
+        }
+        Closure cloneModel
+        cloneModel={ String ref ->
+            String path=strip(ref)
+            if(path.contains(':')||path.startsWith('builtin/'))return ref
+            def entry=vanilla.getEntry('assets/minecraft/models/'+path+'.json')
+            if(entry==null)return ref
+            String dest='block/mirror_model_'+path.replace('/','_')
+            if(madeModels.add(dest)){
+                def json=readJson('assets/minecraft/models/'+path+'.json')
+                if(json.parent)json.parent=cloneModel(json.parent as String)
+                if(json.textures)json.textures.replaceAll { k,v -> cloneTexture(v as String) }
+                writeJson('models/'+dest+'.json',json)
+            }
+            return 'iznanka:'+dest
+        }
+        Closure rewrite
+        rewrite={ Object value ->
+            if(value instanceof Map){
+                value.each { k,v ->
+                    if(k=='model'&&v instanceof String)value[k]=cloneModel(v)
+                    else rewrite(v)
+                }
+            }else if(value instanceof List)value.each { rewrite(it) }
+        }
+        manifest.each { spec ->
+            String source=spec.source,id=spec.id
+            def state=readJson('assets/minecraft/blockstates/'+source+'.json')
+            rewrite(state)
+            writeJson('blockstates/'+id+'.json',state)
+            def item=readJson('assets/minecraft/models/item/'+source+'.json')
+            if(item.parent)item.parent=cloneModel(item.parent as String)
+            if(item.textures)item.textures.replaceAll { k,v -> cloneTexture(v as String) }
+            if(item.overrides)rewrite(item.overrides)
+            writeJson('models/item/'+id+'.json',item)
+        }
+        println("Generated "+manifest.size()+" building variants, "+madeModels.size()+" model files and "+madeTextures.size()+" mirrored textures")
         } finally { vanilla.close() }
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
         if(entries.size()!=207) throw new GradleException('Unexpected number of Iznanka textures')

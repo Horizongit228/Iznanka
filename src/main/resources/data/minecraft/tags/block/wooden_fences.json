@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:mirror_oak_fence",
+    "iznanka:mirror_spruce_fence",
+    "iznanka:mirror_birch_fence",
+    "iznanka:mirror_jungle_fence",
+    "iznanka:mirror_acacia_fence",
+    "iznanka:mirror_dark_oak_fence",
+    "iznanka:mirror_mangrove_fence",
+    "iznanka:mirror_cherry_fence",
+    "iznanka:mirror_bamboo_fence",
+    "iznanka:mirror_crimson_fence",
+    "iznanka:mirror_warped_fence"
+  ]
+}

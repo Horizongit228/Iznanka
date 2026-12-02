@@ -32,6 +32,12 @@ jobs:
               for p in palette:
                   if 'door' in p:
                       assert 'assets/iznanka/blockstates/'+p['door']+'.json' in names, p['door']
+              buildings = json.loads(pathlib.Path('textures/buildings.json').read_text())
+              for b in buildings:
+                  assert 'assets/iznanka/blockstates/'+b['id']+'.json' in names, b['id']
+                  assert 'assets/iznanka/models/item/'+b['id']+'.json' in names, b['id']
+                  assert 'data/iznanka/loot_table/blocks/'+b['id']+'.json' in names, b['id']
+              print(f'Checked {len(buildings)} building variants')
               assert 'assets/iznanka/textures/entity/vecna.png' in names
               assert 'data/iznanka/advancement/story/crossing.json' in names
               print(f'Checked {len(palette)} block textures and Vecna atlas')

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:mirror_white_carpet",
+    "iznanka:mirror_orange_carpet",
+    "iznanka:mirror_magenta_carpet",
+    "iznanka:mirror_light_blue_carpet",
+    "iznanka:mirror_yellow_carpet",
+    "iznanka:mirror_lime_carpet",
+    "iznanka:mirror_pink_carpet",
+    "iznanka:mirror_gray_carpet",
+    "iznanka:mirror_light_gray_carpet",
+    "iznanka:mirror_cyan_carpet",
+    "iznanka:mirror_purple_carpet",
+    "iznanka:mirror_blue_carpet",
+    "iznanka:mirror_brown_carpet",
+    "iznanka:mirror_green_carpet",
+    "iznanka:mirror_red_carpet",
+    "iznanka:mirror_black_carpet"
+  ]
+}

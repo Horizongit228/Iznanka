@@ -1,0 +1,3370 @@
+[
+  {
+    "source": "stripped_oak_log",
+    "id": "mirror_stripped_oak_log",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oak_wood",
+    "id": "mirror_oak_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_oak_wood",
+    "id": "mirror_stripped_oak_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oak_planks",
+    "id": "mirror_oak_planks",
+    "kind": "cube",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oak_stairs",
+    "id": "mirror_oak_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "oak_planks"
+  },
+  {
+    "source": "oak_fence",
+    "id": "mirror_oak_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oak_fence_gate",
+    "id": "mirror_oak_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "OAK",
+    "base": ""
+  },
+  {
+    "source": "oak_trapdoor",
+    "id": "mirror_oak_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "OAK",
+    "base": ""
+  },
+  {
+    "source": "stripped_spruce_log",
+    "id": "mirror_stripped_spruce_log",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "spruce_wood",
+    "id": "mirror_spruce_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_spruce_wood",
+    "id": "mirror_stripped_spruce_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "spruce_stairs",
+    "id": "mirror_spruce_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "spruce_planks"
+  },
+  {
+    "source": "spruce_slab",
+    "id": "mirror_spruce_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "spruce_fence",
+    "id": "mirror_spruce_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "spruce_fence_gate",
+    "id": "mirror_spruce_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "SPRUCE",
+    "base": ""
+  },
+  {
+    "source": "spruce_trapdoor",
+    "id": "mirror_spruce_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "SPRUCE",
+    "base": ""
+  },
+  {
+    "source": "stripped_birch_log",
+    "id": "mirror_stripped_birch_log",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "birch_wood",
+    "id": "mirror_birch_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_birch_wood",
+    "id": "mirror_stripped_birch_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "birch_stairs",
+    "id": "mirror_birch_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "birch_planks"
+  },
+  {
+    "source": "birch_slab",
+    "id": "mirror_birch_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "birch_fence",
+    "id": "mirror_birch_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "birch_fence_gate",
+    "id": "mirror_birch_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "BIRCH",
+    "base": ""
+  },
+  {
+    "source": "birch_trapdoor",
+    "id": "mirror_birch_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "BIRCH",
+    "base": ""
+  },
+  {
+    "source": "stripped_jungle_log",
+    "id": "mirror_stripped_jungle_log",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "jungle_wood",
+    "id": "mirror_jungle_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_jungle_wood",
+    "id": "mirror_stripped_jungle_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "jungle_stairs",
+    "id": "mirror_jungle_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "jungle_planks"
+  },
+  {
+    "source": "jungle_slab",
+    "id": "mirror_jungle_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "jungle_fence",
+    "id": "mirror_jungle_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "jungle_fence_gate",
+    "id": "mirror_jungle_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "JUNGLE",
+    "base": ""
+  },
+  {
+    "source": "jungle_trapdoor",
+    "id": "mirror_jungle_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "JUNGLE",
+    "base": ""
+  },
+  {
+    "source": "stripped_acacia_log",
+    "id": "mirror_stripped_acacia_log",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "acacia_wood",
+    "id": "mirror_acacia_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_acacia_wood",
+    "id": "mirror_stripped_acacia_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "acacia_stairs",
+    "id": "mirror_acacia_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "acacia_planks"
+  },
+  {
+    "source": "acacia_slab",
+    "id": "mirror_acacia_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "acacia_fence",
+    "id": "mirror_acacia_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "acacia_fence_gate",
+    "id": "mirror_acacia_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "ACACIA",
+    "base": ""
+  },
+  {
+    "source": "acacia_trapdoor",
+    "id": "mirror_acacia_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "ACACIA",
+    "base": ""
+  },
+  {
+    "source": "stripped_dark_oak_log",
+    "id": "mirror_stripped_dark_oak_log",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "dark_oak_wood",
+    "id": "mirror_dark_oak_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_dark_oak_wood",
+    "id": "mirror_stripped_dark_oak_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "dark_oak_stairs",
+    "id": "mirror_dark_oak_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "dark_oak_planks"
+  },
+  {
+    "source": "dark_oak_slab",
+    "id": "mirror_dark_oak_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "dark_oak_fence",
+    "id": "mirror_dark_oak_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "dark_oak_fence_gate",
+    "id": "mirror_dark_oak_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "DARK_OAK",
+    "base": ""
+  },
+  {
+    "source": "dark_oak_trapdoor",
+    "id": "mirror_dark_oak_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "DARK_OAK",
+    "base": ""
+  },
+  {
+    "source": "stripped_mangrove_log",
+    "id": "mirror_stripped_mangrove_log",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mangrove_wood",
+    "id": "mirror_mangrove_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_mangrove_wood",
+    "id": "mirror_stripped_mangrove_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mangrove_stairs",
+    "id": "mirror_mangrove_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "mangrove_planks"
+  },
+  {
+    "source": "mangrove_slab",
+    "id": "mirror_mangrove_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mangrove_fence",
+    "id": "mirror_mangrove_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mangrove_fence_gate",
+    "id": "mirror_mangrove_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "MANGROVE",
+    "base": ""
+  },
+  {
+    "source": "mangrove_trapdoor",
+    "id": "mirror_mangrove_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "MANGROVE",
+    "base": ""
+  },
+  {
+    "source": "stripped_cherry_log",
+    "id": "mirror_stripped_cherry_log",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cherry_wood",
+    "id": "mirror_cherry_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_cherry_wood",
+    "id": "mirror_stripped_cherry_wood",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cherry_stairs",
+    "id": "mirror_cherry_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "cherry_planks"
+  },
+  {
+    "source": "cherry_slab",
+    "id": "mirror_cherry_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cherry_fence",
+    "id": "mirror_cherry_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cherry_fence_gate",
+    "id": "mirror_cherry_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "CHERRY",
+    "base": ""
+  },
+  {
+    "source": "cherry_trapdoor",
+    "id": "mirror_cherry_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "CHERRY",
+    "base": ""
+  },
+  {
+    "source": "bamboo_block",
+    "id": "mirror_bamboo_block",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_bamboo_block",
+    "id": "mirror_stripped_bamboo_block",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "bamboo_mosaic",
+    "id": "mirror_bamboo_mosaic",
+    "kind": "cube",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "bamboo_mosaic_stairs",
+    "id": "mirror_bamboo_mosaic_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "bamboo_mosaic"
+  },
+  {
+    "source": "bamboo_mosaic_slab",
+    "id": "mirror_bamboo_mosaic_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "bamboo_planks",
+    "id": "mirror_bamboo_planks",
+    "kind": "cube",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "bamboo_stairs",
+    "id": "mirror_bamboo_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "bamboo_planks"
+  },
+  {
+    "source": "bamboo_slab",
+    "id": "mirror_bamboo_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "bamboo_fence",
+    "id": "mirror_bamboo_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "bamboo_fence_gate",
+    "id": "mirror_bamboo_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "BAMBOO",
+    "base": ""
+  },
+  {
+    "source": "bamboo_trapdoor",
+    "id": "mirror_bamboo_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "BAMBOO",
+    "base": ""
+  },
+  {
+    "source": "stripped_crimson_stem",
+    "id": "mirror_stripped_crimson_stem",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "crimson_hyphae",
+    "id": "mirror_crimson_hyphae",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_crimson_hyphae",
+    "id": "mirror_stripped_crimson_hyphae",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "crimson_stem",
+    "id": "mirror_crimson_stem",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "crimson_planks",
+    "id": "mirror_crimson_planks",
+    "kind": "cube",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "crimson_stairs",
+    "id": "mirror_crimson_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "crimson_planks"
+  },
+  {
+    "source": "crimson_slab",
+    "id": "mirror_crimson_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "crimson_fence",
+    "id": "mirror_crimson_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "crimson_fence_gate",
+    "id": "mirror_crimson_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "CRIMSON",
+    "base": ""
+  },
+  {
+    "source": "crimson_trapdoor",
+    "id": "mirror_crimson_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "CRIMSON",
+    "base": ""
+  },
+  {
+    "source": "stripped_warped_stem",
+    "id": "mirror_stripped_warped_stem",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "warped_hyphae",
+    "id": "mirror_warped_hyphae",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stripped_warped_hyphae",
+    "id": "mirror_stripped_warped_hyphae",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "warped_stem",
+    "id": "mirror_warped_stem",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "warped_planks",
+    "id": "mirror_warped_planks",
+    "kind": "cube",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "warped_stairs",
+    "id": "mirror_warped_stairs",
+    "kind": "stairs",
+    "tool": "axe",
+    "set": "",
+    "base": "warped_planks"
+  },
+  {
+    "source": "warped_slab",
+    "id": "mirror_warped_slab",
+    "kind": "slab",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "warped_fence",
+    "id": "mirror_warped_fence",
+    "kind": "fence",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "warped_fence_gate",
+    "id": "mirror_warped_fence_gate",
+    "kind": "gate",
+    "tool": "axe",
+    "set": "WARPED",
+    "base": ""
+  },
+  {
+    "source": "warped_trapdoor",
+    "id": "mirror_warped_trapdoor",
+    "kind": "trapdoor",
+    "tool": "axe",
+    "set": "WARPED",
+    "base": ""
+  },
+  {
+    "source": "stone_stairs",
+    "id": "mirror_stone_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "stone"
+  },
+  {
+    "source": "cobblestone_stairs",
+    "id": "mirror_cobblestone_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "cobblestone"
+  },
+  {
+    "source": "cobblestone_wall",
+    "id": "mirror_cobblestone_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mossy_cobblestone_stairs",
+    "id": "mirror_mossy_cobblestone_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "mossy_cobblestone"
+  },
+  {
+    "source": "mossy_cobblestone_slab",
+    "id": "mirror_mossy_cobblestone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mossy_cobblestone_wall",
+    "id": "mirror_mossy_cobblestone_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "stone_brick_stairs",
+    "id": "mirror_stone_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "stone_bricks"
+  },
+  {
+    "source": "stone_brick_wall",
+    "id": "mirror_stone_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mossy_stone_brick_stairs",
+    "id": "mirror_mossy_stone_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "mossy_stone_bricks"
+  },
+  {
+    "source": "mossy_stone_brick_slab",
+    "id": "mirror_mossy_stone_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mossy_stone_brick_wall",
+    "id": "mirror_mossy_stone_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "brick_stairs",
+    "id": "mirror_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "bricks"
+  },
+  {
+    "source": "brick_slab",
+    "id": "mirror_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "brick_wall",
+    "id": "mirror_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "granite_stairs",
+    "id": "mirror_granite_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "granite"
+  },
+  {
+    "source": "granite_slab",
+    "id": "mirror_granite_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "granite_wall",
+    "id": "mirror_granite_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_granite_stairs",
+    "id": "mirror_polished_granite_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "polished_granite"
+  },
+  {
+    "source": "polished_granite_slab",
+    "id": "mirror_polished_granite_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "diorite_stairs",
+    "id": "mirror_diorite_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "diorite"
+  },
+  {
+    "source": "diorite_slab",
+    "id": "mirror_diorite_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "diorite_wall",
+    "id": "mirror_diorite_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_diorite_stairs",
+    "id": "mirror_polished_diorite_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "polished_diorite"
+  },
+  {
+    "source": "polished_diorite_slab",
+    "id": "mirror_polished_diorite_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "andesite_stairs",
+    "id": "mirror_andesite_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "andesite"
+  },
+  {
+    "source": "andesite_slab",
+    "id": "mirror_andesite_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "andesite_wall",
+    "id": "mirror_andesite_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_andesite_stairs",
+    "id": "mirror_polished_andesite_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "polished_andesite"
+  },
+  {
+    "source": "polished_andesite_slab",
+    "id": "mirror_polished_andesite_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "sandstone_stairs",
+    "id": "mirror_sandstone_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "sandstone"
+  },
+  {
+    "source": "sandstone_slab",
+    "id": "mirror_sandstone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "sandstone_wall",
+    "id": "mirror_sandstone_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smooth_sandstone",
+    "id": "mirror_smooth_sandstone",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smooth_sandstone_stairs",
+    "id": "mirror_smooth_sandstone_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "smooth_sandstone"
+  },
+  {
+    "source": "smooth_sandstone_slab",
+    "id": "mirror_smooth_sandstone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_sandstone_stairs",
+    "id": "mirror_red_sandstone_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "red_sandstone"
+  },
+  {
+    "source": "red_sandstone_slab",
+    "id": "mirror_red_sandstone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_sandstone_wall",
+    "id": "mirror_red_sandstone_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smooth_red_sandstone",
+    "id": "mirror_smooth_red_sandstone",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smooth_red_sandstone_stairs",
+    "id": "mirror_smooth_red_sandstone_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "smooth_red_sandstone"
+  },
+  {
+    "source": "smooth_red_sandstone_slab",
+    "id": "mirror_smooth_red_sandstone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cobbled_deepslate_stairs",
+    "id": "mirror_cobbled_deepslate_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "cobbled_deepslate"
+  },
+  {
+    "source": "cobbled_deepslate_slab",
+    "id": "mirror_cobbled_deepslate_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cobbled_deepslate_wall",
+    "id": "mirror_cobbled_deepslate_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_deepslate_stairs",
+    "id": "mirror_polished_deepslate_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "polished_deepslate"
+  },
+  {
+    "source": "polished_deepslate_slab",
+    "id": "mirror_polished_deepslate_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_deepslate_wall",
+    "id": "mirror_polished_deepslate_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "deepslate_brick_stairs",
+    "id": "mirror_deepslate_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "deepslate_bricks"
+  },
+  {
+    "source": "deepslate_brick_slab",
+    "id": "mirror_deepslate_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "deepslate_brick_wall",
+    "id": "mirror_deepslate_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "deepslate_tile_stairs",
+    "id": "mirror_deepslate_tile_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "deepslate_tiles"
+  },
+  {
+    "source": "deepslate_tile_slab",
+    "id": "mirror_deepslate_tile_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "deepslate_tile_wall",
+    "id": "mirror_deepslate_tile_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "tuff_stairs",
+    "id": "mirror_tuff_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "tuff"
+  },
+  {
+    "source": "tuff_slab",
+    "id": "mirror_tuff_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "tuff_wall",
+    "id": "mirror_tuff_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_tuff_stairs",
+    "id": "mirror_polished_tuff_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "polished_tuff"
+  },
+  {
+    "source": "polished_tuff_slab",
+    "id": "mirror_polished_tuff_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_tuff_wall",
+    "id": "mirror_polished_tuff_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "tuff_brick_stairs",
+    "id": "mirror_tuff_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "tuff_bricks"
+  },
+  {
+    "source": "tuff_brick_slab",
+    "id": "mirror_tuff_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "tuff_brick_wall",
+    "id": "mirror_tuff_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mud_brick_stairs",
+    "id": "mirror_mud_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "mud_bricks"
+  },
+  {
+    "source": "mud_brick_slab",
+    "id": "mirror_mud_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "mud_brick_wall",
+    "id": "mirror_mud_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "blackstone_stairs",
+    "id": "mirror_blackstone_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "blackstone"
+  },
+  {
+    "source": "blackstone_slab",
+    "id": "mirror_blackstone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "blackstone_wall",
+    "id": "mirror_blackstone_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_blackstone",
+    "id": "mirror_polished_blackstone",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_blackstone_stairs",
+    "id": "mirror_polished_blackstone_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "polished_blackstone"
+  },
+  {
+    "source": "polished_blackstone_slab",
+    "id": "mirror_polished_blackstone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_blackstone_wall",
+    "id": "mirror_polished_blackstone_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_blackstone_bricks",
+    "id": "mirror_polished_blackstone_bricks",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_blackstone_brick_stairs",
+    "id": "mirror_polished_blackstone_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "polished_blackstone_bricks"
+  },
+  {
+    "source": "polished_blackstone_brick_slab",
+    "id": "mirror_polished_blackstone_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_blackstone_brick_wall",
+    "id": "mirror_polished_blackstone_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "nether_bricks",
+    "id": "mirror_nether_bricks",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "nether_brick_stairs",
+    "id": "mirror_nether_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "nether_bricks"
+  },
+  {
+    "source": "nether_brick_slab",
+    "id": "mirror_nether_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "nether_brick_wall",
+    "id": "mirror_nether_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_nether_bricks",
+    "id": "mirror_red_nether_bricks",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_nether_brick_stairs",
+    "id": "mirror_red_nether_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "red_nether_bricks"
+  },
+  {
+    "source": "red_nether_brick_slab",
+    "id": "mirror_red_nether_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_nether_brick_wall",
+    "id": "mirror_red_nether_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "end_stone_bricks",
+    "id": "mirror_end_stone_bricks",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "end_stone_brick_stairs",
+    "id": "mirror_end_stone_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "end_stone_bricks"
+  },
+  {
+    "source": "end_stone_brick_slab",
+    "id": "mirror_end_stone_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "end_stone_brick_wall",
+    "id": "mirror_end_stone_brick_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "purpur_block",
+    "id": "mirror_purpur_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "purpur_stairs",
+    "id": "mirror_purpur_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "purpur_block"
+  },
+  {
+    "source": "purpur_slab",
+    "id": "mirror_purpur_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "quartz_block",
+    "id": "mirror_quartz_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "quartz_stairs",
+    "id": "mirror_quartz_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "quartz_block"
+  },
+  {
+    "source": "quartz_slab",
+    "id": "mirror_quartz_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smooth_quartz",
+    "id": "mirror_smooth_quartz",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smooth_quartz_stairs",
+    "id": "mirror_smooth_quartz_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "smooth_quartz"
+  },
+  {
+    "source": "smooth_quartz_slab",
+    "id": "mirror_smooth_quartz_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "prismarine",
+    "id": "mirror_prismarine",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "prismarine_stairs",
+    "id": "mirror_prismarine_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "prismarine"
+  },
+  {
+    "source": "prismarine_slab",
+    "id": "mirror_prismarine_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "prismarine_wall",
+    "id": "mirror_prismarine_wall",
+    "kind": "wall",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "prismarine_bricks",
+    "id": "mirror_prismarine_bricks",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "prismarine_brick_stairs",
+    "id": "mirror_prismarine_brick_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "prismarine_bricks"
+  },
+  {
+    "source": "prismarine_brick_slab",
+    "id": "mirror_prismarine_brick_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "dark_prismarine",
+    "id": "mirror_dark_prismarine",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "dark_prismarine_stairs",
+    "id": "mirror_dark_prismarine_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "dark_prismarine"
+  },
+  {
+    "source": "dark_prismarine_slab",
+    "id": "mirror_dark_prismarine_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smooth_stone_slab",
+    "id": "mirror_smooth_stone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cut_sandstone_slab",
+    "id": "mirror_cut_sandstone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cut_red_sandstone_slab",
+    "id": "mirror_cut_red_sandstone_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "white_terracotta",
+    "id": "mirror_white_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "white_glazed_terracotta",
+    "id": "mirror_white_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "white_concrete_powder",
+    "id": "mirror_white_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "white_concrete"
+  },
+  {
+    "source": "white_stained_glass",
+    "id": "mirror_white_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "white_stained_glass_pane",
+    "id": "mirror_white_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "white_carpet",
+    "id": "mirror_white_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "orange_terracotta",
+    "id": "mirror_orange_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "orange_glazed_terracotta",
+    "id": "mirror_orange_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "orange_concrete_powder",
+    "id": "mirror_orange_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "orange_concrete"
+  },
+  {
+    "source": "orange_stained_glass",
+    "id": "mirror_orange_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "orange_stained_glass_pane",
+    "id": "mirror_orange_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "orange_carpet",
+    "id": "mirror_orange_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "magenta_terracotta",
+    "id": "mirror_magenta_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "magenta_glazed_terracotta",
+    "id": "mirror_magenta_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "magenta_concrete",
+    "id": "mirror_magenta_concrete",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "magenta_concrete_powder",
+    "id": "mirror_magenta_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "magenta_concrete"
+  },
+  {
+    "source": "magenta_stained_glass",
+    "id": "mirror_magenta_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "magenta_stained_glass_pane",
+    "id": "mirror_magenta_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "magenta_carpet",
+    "id": "mirror_magenta_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_blue_terracotta",
+    "id": "mirror_light_blue_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_blue_glazed_terracotta",
+    "id": "mirror_light_blue_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_blue_concrete",
+    "id": "mirror_light_blue_concrete",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_blue_concrete_powder",
+    "id": "mirror_light_blue_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "light_blue_concrete"
+  },
+  {
+    "source": "light_blue_stained_glass",
+    "id": "mirror_light_blue_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_blue_stained_glass_pane",
+    "id": "mirror_light_blue_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_blue_carpet",
+    "id": "mirror_light_blue_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "yellow_terracotta",
+    "id": "mirror_yellow_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "yellow_glazed_terracotta",
+    "id": "mirror_yellow_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "yellow_concrete_powder",
+    "id": "mirror_yellow_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "yellow_concrete"
+  },
+  {
+    "source": "yellow_stained_glass",
+    "id": "mirror_yellow_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "yellow_stained_glass_pane",
+    "id": "mirror_yellow_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "yellow_carpet",
+    "id": "mirror_yellow_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "lime_terracotta",
+    "id": "mirror_lime_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "lime_glazed_terracotta",
+    "id": "mirror_lime_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "lime_concrete",
+    "id": "mirror_lime_concrete",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "lime_concrete_powder",
+    "id": "mirror_lime_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "lime_concrete"
+  },
+  {
+    "source": "lime_stained_glass",
+    "id": "mirror_lime_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "lime_stained_glass_pane",
+    "id": "mirror_lime_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "lime_carpet",
+    "id": "mirror_lime_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "pink_terracotta",
+    "id": "mirror_pink_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "pink_glazed_terracotta",
+    "id": "mirror_pink_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "pink_concrete",
+    "id": "mirror_pink_concrete",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "pink_concrete_powder",
+    "id": "mirror_pink_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "pink_concrete"
+  },
+  {
+    "source": "pink_stained_glass",
+    "id": "mirror_pink_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "pink_stained_glass_pane",
+    "id": "mirror_pink_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "pink_carpet",
+    "id": "mirror_pink_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "gray_terracotta",
+    "id": "mirror_gray_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "gray_glazed_terracotta",
+    "id": "mirror_gray_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "gray_concrete_powder",
+    "id": "mirror_gray_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "gray_concrete"
+  },
+  {
+    "source": "gray_stained_glass",
+    "id": "mirror_gray_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "gray_stained_glass_pane",
+    "id": "mirror_gray_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "gray_carpet",
+    "id": "mirror_gray_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_gray_terracotta",
+    "id": "mirror_light_gray_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_gray_glazed_terracotta",
+    "id": "mirror_light_gray_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_gray_concrete",
+    "id": "mirror_light_gray_concrete",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_gray_concrete_powder",
+    "id": "mirror_light_gray_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "light_gray_concrete"
+  },
+  {
+    "source": "light_gray_stained_glass",
+    "id": "mirror_light_gray_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_gray_stained_glass_pane",
+    "id": "mirror_light_gray_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "light_gray_carpet",
+    "id": "mirror_light_gray_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cyan_terracotta",
+    "id": "mirror_cyan_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cyan_glazed_terracotta",
+    "id": "mirror_cyan_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cyan_concrete",
+    "id": "mirror_cyan_concrete",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cyan_concrete_powder",
+    "id": "mirror_cyan_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "cyan_concrete"
+  },
+  {
+    "source": "cyan_stained_glass",
+    "id": "mirror_cyan_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cyan_stained_glass_pane",
+    "id": "mirror_cyan_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cyan_carpet",
+    "id": "mirror_cyan_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "purple_terracotta",
+    "id": "mirror_purple_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "purple_glazed_terracotta",
+    "id": "mirror_purple_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "purple_concrete_powder",
+    "id": "mirror_purple_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "purple_concrete"
+  },
+  {
+    "source": "purple_stained_glass",
+    "id": "mirror_purple_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "purple_stained_glass_pane",
+    "id": "mirror_purple_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "purple_carpet",
+    "id": "mirror_purple_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "blue_terracotta",
+    "id": "mirror_blue_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "blue_glazed_terracotta",
+    "id": "mirror_blue_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "blue_concrete_powder",
+    "id": "mirror_blue_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "blue_concrete"
+  },
+  {
+    "source": "blue_stained_glass",
+    "id": "mirror_blue_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "blue_stained_glass_pane",
+    "id": "mirror_blue_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "blue_carpet",
+    "id": "mirror_blue_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "brown_terracotta",
+    "id": "mirror_brown_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "brown_glazed_terracotta",
+    "id": "mirror_brown_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "brown_concrete_powder",
+    "id": "mirror_brown_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "brown_concrete"
+  },
+  {
+    "source": "brown_stained_glass",
+    "id": "mirror_brown_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "brown_stained_glass_pane",
+    "id": "mirror_brown_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "brown_carpet",
+    "id": "mirror_brown_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "green_terracotta",
+    "id": "mirror_green_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "green_glazed_terracotta",
+    "id": "mirror_green_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "green_concrete_powder",
+    "id": "mirror_green_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "green_concrete"
+  },
+  {
+    "source": "green_stained_glass",
+    "id": "mirror_green_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "green_stained_glass_pane",
+    "id": "mirror_green_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "green_carpet",
+    "id": "mirror_green_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_terracotta",
+    "id": "mirror_red_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_glazed_terracotta",
+    "id": "mirror_red_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_concrete_powder",
+    "id": "mirror_red_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "red_concrete"
+  },
+  {
+    "source": "red_stained_glass",
+    "id": "mirror_red_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_stained_glass_pane",
+    "id": "mirror_red_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "red_carpet",
+    "id": "mirror_red_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "black_terracotta",
+    "id": "mirror_black_terracotta",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "black_glazed_terracotta",
+    "id": "mirror_black_glazed_terracotta",
+    "kind": "glazed",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "black_concrete_powder",
+    "id": "mirror_black_concrete_powder",
+    "kind": "powder",
+    "tool": "shovel",
+    "set": "",
+    "base": "black_concrete"
+  },
+  {
+    "source": "black_stained_glass",
+    "id": "mirror_black_stained_glass",
+    "kind": "stained_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "black_stained_glass_pane",
+    "id": "mirror_black_stained_glass_pane",
+    "kind": "stained_pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "black_carpet",
+    "id": "mirror_black_carpet",
+    "kind": "carpet",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "glass",
+    "id": "mirror_glass",
+    "kind": "glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "glass_pane",
+    "id": "mirror_glass_pane",
+    "kind": "pane",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "tinted_glass",
+    "id": "mirror_tinted_glass",
+    "kind": "tinted_glass",
+    "tool": "",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "iron_bars",
+    "id": "mirror_iron_bars",
+    "kind": "pane",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "iron_trapdoor",
+    "id": "mirror_iron_trapdoor",
+    "kind": "trapdoor",
+    "tool": "pickaxe",
+    "set": "IRON",
+    "base": ""
+  },
+  {
+    "source": "nether_brick_fence",
+    "id": "mirror_nether_brick_fence",
+    "kind": "fence",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "copper_block",
+    "id": "mirror_copper_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cut_copper",
+    "id": "mirror_cut_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "chiseled_copper",
+    "id": "mirror_chiseled_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "copper_grate",
+    "id": "mirror_copper_grate",
+    "kind": "grate",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "copper_bulb",
+    "id": "mirror_copper_bulb",
+    "kind": "bulb",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cut_copper_stairs",
+    "id": "mirror_cut_copper_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "cut_copper"
+  },
+  {
+    "source": "cut_copper_slab",
+    "id": "mirror_cut_copper_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "copper_trapdoor",
+    "id": "mirror_copper_trapdoor",
+    "kind": "trapdoor",
+    "tool": "pickaxe",
+    "set": "COPPER",
+    "base": ""
+  },
+  {
+    "source": "waxed_copper_block",
+    "id": "mirror_waxed_copper_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_cut_copper",
+    "id": "mirror_waxed_cut_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_chiseled_copper",
+    "id": "mirror_waxed_chiseled_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_copper_grate",
+    "id": "mirror_waxed_copper_grate",
+    "kind": "grate",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_copper_bulb",
+    "id": "mirror_waxed_copper_bulb",
+    "kind": "bulb",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_cut_copper_stairs",
+    "id": "mirror_waxed_cut_copper_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "waxed_cut_copper"
+  },
+  {
+    "source": "waxed_cut_copper_slab",
+    "id": "mirror_waxed_cut_copper_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_copper_trapdoor",
+    "id": "mirror_waxed_copper_trapdoor",
+    "kind": "trapdoor",
+    "tool": "pickaxe",
+    "set": "COPPER",
+    "base": ""
+  },
+  {
+    "source": "exposed_copper",
+    "id": "mirror_exposed_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "exposed_cut_copper",
+    "id": "mirror_exposed_cut_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "exposed_chiseled_copper",
+    "id": "mirror_exposed_chiseled_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "exposed_copper_grate",
+    "id": "mirror_exposed_copper_grate",
+    "kind": "grate",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "exposed_copper_bulb",
+    "id": "mirror_exposed_copper_bulb",
+    "kind": "bulb",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "exposed_cut_copper_stairs",
+    "id": "mirror_exposed_cut_copper_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "exposed_cut_copper"
+  },
+  {
+    "source": "exposed_cut_copper_slab",
+    "id": "mirror_exposed_cut_copper_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "exposed_copper_trapdoor",
+    "id": "mirror_exposed_copper_trapdoor",
+    "kind": "trapdoor",
+    "tool": "pickaxe",
+    "set": "COPPER",
+    "base": ""
+  },
+  {
+    "source": "waxed_exposed_copper",
+    "id": "mirror_waxed_exposed_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_exposed_cut_copper",
+    "id": "mirror_waxed_exposed_cut_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_exposed_chiseled_copper",
+    "id": "mirror_waxed_exposed_chiseled_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_exposed_copper_grate",
+    "id": "mirror_waxed_exposed_copper_grate",
+    "kind": "grate",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_exposed_copper_bulb",
+    "id": "mirror_waxed_exposed_copper_bulb",
+    "kind": "bulb",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_exposed_cut_copper_stairs",
+    "id": "mirror_waxed_exposed_cut_copper_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "waxed_exposed_cut_copper"
+  },
+  {
+    "source": "waxed_exposed_cut_copper_slab",
+    "id": "mirror_waxed_exposed_cut_copper_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_exposed_copper_trapdoor",
+    "id": "mirror_waxed_exposed_copper_trapdoor",
+    "kind": "trapdoor",
+    "tool": "pickaxe",
+    "set": "COPPER",
+    "base": ""
+  },
+  {
+    "source": "weathered_copper",
+    "id": "mirror_weathered_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "weathered_cut_copper",
+    "id": "mirror_weathered_cut_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "weathered_chiseled_copper",
+    "id": "mirror_weathered_chiseled_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "weathered_copper_grate",
+    "id": "mirror_weathered_copper_grate",
+    "kind": "grate",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "weathered_copper_bulb",
+    "id": "mirror_weathered_copper_bulb",
+    "kind": "bulb",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "weathered_cut_copper_stairs",
+    "id": "mirror_weathered_cut_copper_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "weathered_cut_copper"
+  },
+  {
+    "source": "weathered_cut_copper_slab",
+    "id": "mirror_weathered_cut_copper_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "weathered_copper_trapdoor",
+    "id": "mirror_weathered_copper_trapdoor",
+    "kind": "trapdoor",
+    "tool": "pickaxe",
+    "set": "COPPER",
+    "base": ""
+  },
+  {
+    "source": "waxed_weathered_copper",
+    "id": "mirror_waxed_weathered_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_weathered_cut_copper",
+    "id": "mirror_waxed_weathered_cut_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_weathered_chiseled_copper",
+    "id": "mirror_waxed_weathered_chiseled_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_weathered_copper_grate",
+    "id": "mirror_waxed_weathered_copper_grate",
+    "kind": "grate",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_weathered_copper_bulb",
+    "id": "mirror_waxed_weathered_copper_bulb",
+    "kind": "bulb",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_weathered_cut_copper_stairs",
+    "id": "mirror_waxed_weathered_cut_copper_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "waxed_weathered_cut_copper"
+  },
+  {
+    "source": "waxed_weathered_cut_copper_slab",
+    "id": "mirror_waxed_weathered_cut_copper_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_weathered_copper_trapdoor",
+    "id": "mirror_waxed_weathered_copper_trapdoor",
+    "kind": "trapdoor",
+    "tool": "pickaxe",
+    "set": "COPPER",
+    "base": ""
+  },
+  {
+    "source": "oxidized_copper",
+    "id": "mirror_oxidized_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oxidized_cut_copper",
+    "id": "mirror_oxidized_cut_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oxidized_chiseled_copper",
+    "id": "mirror_oxidized_chiseled_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oxidized_copper_grate",
+    "id": "mirror_oxidized_copper_grate",
+    "kind": "grate",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oxidized_copper_bulb",
+    "id": "mirror_oxidized_copper_bulb",
+    "kind": "bulb",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oxidized_cut_copper_stairs",
+    "id": "mirror_oxidized_cut_copper_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "oxidized_cut_copper"
+  },
+  {
+    "source": "oxidized_cut_copper_slab",
+    "id": "mirror_oxidized_cut_copper_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "oxidized_copper_trapdoor",
+    "id": "mirror_oxidized_copper_trapdoor",
+    "kind": "trapdoor",
+    "tool": "pickaxe",
+    "set": "COPPER",
+    "base": ""
+  },
+  {
+    "source": "waxed_oxidized_copper",
+    "id": "mirror_waxed_oxidized_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_oxidized_cut_copper",
+    "id": "mirror_waxed_oxidized_cut_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_oxidized_chiseled_copper",
+    "id": "mirror_waxed_oxidized_chiseled_copper",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_oxidized_copper_grate",
+    "id": "mirror_waxed_oxidized_copper_grate",
+    "kind": "grate",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_oxidized_copper_bulb",
+    "id": "mirror_waxed_oxidized_copper_bulb",
+    "kind": "bulb",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_oxidized_cut_copper_stairs",
+    "id": "mirror_waxed_oxidized_cut_copper_stairs",
+    "kind": "stairs",
+    "tool": "pickaxe",
+    "set": "",
+    "base": "waxed_oxidized_cut_copper"
+  },
+  {
+    "source": "waxed_oxidized_cut_copper_slab",
+    "id": "mirror_waxed_oxidized_cut_copper_slab",
+    "kind": "slab",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "waxed_oxidized_copper_trapdoor",
+    "id": "mirror_waxed_oxidized_copper_trapdoor",
+    "kind": "trapdoor",
+    "tool": "pickaxe",
+    "set": "COPPER",
+    "base": ""
+  },
+  {
+    "source": "quartz_pillar",
+    "id": "mirror_quartz_pillar",
+    "kind": "pillar",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "chiseled_quartz_block",
+    "id": "mirror_chiseled_quartz_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "quartz_bricks",
+    "id": "mirror_quartz_bricks",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "purpur_pillar",
+    "id": "mirror_purpur_pillar",
+    "kind": "pillar",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "polished_basalt",
+    "id": "mirror_polished_basalt",
+    "kind": "pillar",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "basalt",
+    "id": "mirror_basalt",
+    "kind": "pillar",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "smooth_basalt",
+    "id": "mirror_smooth_basalt",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "gilded_blackstone",
+    "id": "mirror_gilded_blackstone",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "chiseled_polished_blackstone",
+    "id": "mirror_chiseled_polished_blackstone",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cracked_polished_blackstone_bricks",
+    "id": "mirror_cracked_polished_blackstone_bricks",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "chiseled_nether_bricks",
+    "id": "mirror_chiseled_nether_bricks",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "cracked_nether_bricks",
+    "id": "mirror_cracked_nether_bricks",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "nether_wart_block",
+    "id": "mirror_nether_wart_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "warped_wart_block",
+    "id": "mirror_warped_wart_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "end_stone",
+    "id": "mirror_end_stone",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "netherrack",
+    "id": "mirror_netherrack",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "soul_sand",
+    "id": "mirror_soul_sand",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "soul_soil",
+    "id": "mirror_soul_soil",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "magma_block",
+    "id": "mirror_magma_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "crying_obsidian",
+    "id": "mirror_crying_obsidian",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "amethyst_block",
+    "id": "mirror_amethyst_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "sponge",
+    "id": "mirror_sponge",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "wet_sponge",
+    "id": "mirror_wet_sponge",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "glowstone",
+    "id": "mirror_glowstone",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "sea_lantern",
+    "id": "mirror_sea_lantern",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "ochre_froglight",
+    "id": "mirror_ochre_froglight",
+    "kind": "pillar",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "verdant_froglight",
+    "id": "mirror_verdant_froglight",
+    "kind": "pillar",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "pearlescent_froglight",
+    "id": "mirror_pearlescent_froglight",
+    "kind": "pillar",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "coal_block",
+    "id": "mirror_coal_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "iron_block",
+    "id": "mirror_iron_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "gold_block",
+    "id": "mirror_gold_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "diamond_block",
+    "id": "mirror_diamond_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "emerald_block",
+    "id": "mirror_emerald_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "lapis_block",
+    "id": "mirror_lapis_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "redstone_block",
+    "id": "mirror_redstone_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "netherite_block",
+    "id": "mirror_netherite_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "raw_iron_block",
+    "id": "mirror_raw_iron_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "raw_gold_block",
+    "id": "mirror_raw_gold_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "raw_copper_block",
+    "id": "mirror_raw_copper_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "hay_block",
+    "id": "mirror_hay_block",
+    "kind": "pillar",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "bone_block",
+    "id": "mirror_bone_block",
+    "kind": "pillar",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "dried_kelp_block",
+    "id": "mirror_dried_kelp_block",
+    "kind": "cube",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "bookshelf",
+    "id": "mirror_bookshelf",
+    "kind": "cube",
+    "tool": "axe",
+    "set": "",
+    "base": ""
+  },
+  {
+    "source": "snow_block",
+    "id": "mirror_snow_block",
+    "kind": "cube",
+    "tool": "pickaxe",
+    "set": "",
+    "base": ""
+  }
+]

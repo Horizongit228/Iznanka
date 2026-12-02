@@ -391,6 +391,7 @@ public final class Iznanka implements ModInitializer {
         CORRUPTION.put(Blocks.NETHER_GOLD_ORE, INFECTED_NETHER_GOLD_ORE);
         CORRUPTION.put(Blocks.NETHER_QUARTZ_ORE, INFECTED_NETHER_QUARTZ_ORE);
         CORRUPTION.put(Blocks.ANCIENT_DEBRIS, INFECTED_ANCIENT_DEBRIS);
+        MirrorBuildingBlocks.registerAll();
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
         Registry.register(Registries.ITEM_GROUP, id("main"), FabricItemGroup.builder()
             .icon(() -> new ItemStack(HIVE_CORE))
@@ -406,6 +407,7 @@ public final class Iznanka implements ModInitializer {
             }).build());
         ServerChunkEvents.CHUNK_LOAD.register(Iznanka::corrupt);
         ServerTickEvents.END_WORLD_TICK.register(Iznanka::atmosphere);
+        ServerTickEvents.END_WORLD_TICK.register(AbandonedVillages::tick);
         UseItemCallback.EVENT.register((player, world, hand) -> {
             ItemStack stack = player.getStackInHand(hand);
             if (stack.isOf(MEMORY_ANCHOR)) {
@@ -435,14 +437,16 @@ public final class Iznanka implements ModInitializer {
         if (!world.getRegistryKey().equals(UPSIDE_DOWN)) return;
         CorruptionState state = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_corruption");
         long key = chunk.getPos().toLong();
-        if (state.contains(key)) return;
-        // Only replace like-for-like full blocks and leaves. Preserve axis, distance and waterlogging.
-        // No neighboring chunk loads, block entities or terrain generation changes.
+        boolean fresh = !state.contains(key);
+        CorruptionState buildingState = world.getPersistentStateManager().getOrCreate(CorruptionState.TYPE, "iznanka_building_v1");
+        if (!fresh && buildingState.contains(key)) return;
+        Map<Block,Block> replacements = fresh ? CORRUPTION : MirrorBuildingBlocks.REPLACEMENTS;
+        // Old chunks gain missing building variants once. Only newly generated villages are damaged.
         for (var section : chunk.getSectionArray()) {
-            if (section.isEmpty() || !section.hasAny(b -> CORRUPTION.containsKey(b.getBlock()))) continue;
+            if (section.isEmpty() || !section.hasAny(b -> replacements.containsKey(b.getBlock()))) continue;
             for (int y=0;y<16;y++) for (int z=0;z<16;z++) for (int x=0;x<16;x++) {
                 BlockState old = section.getBlockState(x,y,z);
-                Block replacement = CORRUPTION.get(old.getBlock());
+                Block replacement = replacements.get(old.getBlock());
                 if (replacement == null) continue;
                 BlockState next = replacement.getDefaultState();
                 for (Property<?> property : old.getProperties()) next = transfer(old, next, property);
@@ -451,6 +455,8 @@ public final class Iznanka implements ModInitializer {
         }
         chunk.setNeedsSaving(true);
         state.add(key);
+        buildingState.add(key);
+        if (fresh) AbandonedVillages.queue(world,chunk);
     }
 
     private static <T extends Comparable<T>> BlockState transfer(BlockState old, BlockState next, Property<T> property) {

@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:mirror_cobblestone_wall",
+    "iznanka:mirror_mossy_cobblestone_wall",
+    "iznanka:mirror_stone_brick_wall",
+    "iznanka:mirror_mossy_stone_brick_wall",
+    "iznanka:mirror_brick_wall",
+    "iznanka:mirror_granite_wall",
+    "iznanka:mirror_diorite_wall",
+    "iznanka:mirror_andesite_wall",
+    "iznanka:mirror_sandstone_wall",
+    "iznanka:mirror_red_sandstone_wall",
+    "iznanka:mirror_cobbled_deepslate_wall",
+    "iznanka:mirror_polished_deepslate_wall",
+    "iznanka:mirror_deepslate_brick_wall",
+    "iznanka:mirror_deepslate_tile_wall",
+    "iznanka:mirror_tuff_wall",
+    "iznanka:mirror_polished_tuff_wall",
+    "iznanka:mirror_tuff_brick_wall",
+    "iznanka:mirror_mud_brick_wall",
+    "iznanka:mirror_blackstone_wall",
+    "iznanka:mirror_polished_blackstone_wall",
+    "iznanka:mirror_polished_blackstone_brick_wall",
+    "iznanka:mirror_nether_brick_wall",
+    "iznanka:mirror_red_nether_brick_wall",
+    "iznanka:mirror_end_stone_brick_wall",
+    "iznanka:mirror_prismarine_wall"
+  ]
+}

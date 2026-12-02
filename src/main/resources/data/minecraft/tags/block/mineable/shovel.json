@@ -10,6 +10,22 @@
     "iznanka:rotted_coarse_dirt",
     "iznanka:rooted_flesh_soil",
     "iznanka:withered_podzol",
-    "iznanka:infected_mud"
+    "iznanka:infected_mud",
+    "iznanka:mirror_white_concrete_powder",
+    "iznanka:mirror_orange_concrete_powder",
+    "iznanka:mirror_magenta_concrete_powder",
+    "iznanka:mirror_light_blue_concrete_powder",
+    "iznanka:mirror_yellow_concrete_powder",
+    "iznanka:mirror_lime_concrete_powder",
+    "iznanka:mirror_pink_concrete_powder",
+    "iznanka:mirror_gray_concrete_powder",
+    "iznanka:mirror_light_gray_concrete_powder",
+    "iznanka:mirror_cyan_concrete_powder",
+    "iznanka:mirror_purple_concrete_powder",
+    "iznanka:mirror_blue_concrete_powder",
+    "iznanka:mirror_brown_concrete_powder",
+    "iznanka:mirror_green_concrete_powder",
+    "iznanka:mirror_red_concrete_powder",
+    "iznanka:mirror_black_concrete_powder"
   ]
 }

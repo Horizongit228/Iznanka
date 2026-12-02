@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "iznanka:mirror_oak_trapdoor",
+    "iznanka:mirror_spruce_trapdoor",
+    "iznanka:mirror_birch_trapdoor",
+    "iznanka:mirror_jungle_trapdoor",
+    "iznanka:mirror_acacia_trapdoor",
+    "iznanka:mirror_dark_oak_trapdoor",
+    "iznanka:mirror_mangrove_trapdoor",
+    "iznanka:mirror_cherry_trapdoor",
+    "iznanka:mirror_bamboo_trapdoor",
+    "iznanka:mirror_crimson_trapdoor",
+    "iznanka:mirror_warped_trapdoor",
+    "iznanka:mirror_iron_trapdoor",
+    "iznanka:mirror_copper_trapdoor",
+    "iznanka:mirror_waxed_copper_trapdoor",
+    "iznanka:mirror_exposed_copper_trapdoor",
+    "iznanka:mirror_waxed_exposed_copper_trapdoor",
+    "iznanka:mirror_weathered_copper_trapdoor",
+    "iznanka:mirror_waxed_weathered_copper_trapdoor",
+    "iznanka:mirror_oxidized_copper_trapdoor",
+    "iznanka:mirror_waxed_oxidized_copper_trapdoor"
+  ]
+}
