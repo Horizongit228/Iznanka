@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:compass"
+    },
+    {
+      "item": "iznanka:echo_fragment"
+    },
+    {
+      "item": "iznanka:nerve_shard"
+    }
+  ],
+  "result": {
+    "id": "iznanka:hive_compass",
+    "count": 1
+  }
+}

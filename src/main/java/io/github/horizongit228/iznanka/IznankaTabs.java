@@ -42,5 +42,6 @@ public final class IznankaTabs {
         var story=new ArrayList<Item>(List.of(Iznanka.RIFT_KEY,Iznanka.ECHO_FRAGMENT,Iznanka.HIVE_SIGNAL,Iznanka.FRACTURED_SEAL,Iznanka.MEMORY_ANCHOR,Iznanka.VECNA_EGG));
         story.addAll(RuinsLore.ITEMS);
         group("story",Iznanka.RIFT_KEY,story);
+        group("survival",HiveSurvival.SPORE_FILTER,HiveSurvival.ITEMS);
     }
 }

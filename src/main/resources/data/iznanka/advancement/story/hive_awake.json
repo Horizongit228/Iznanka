@@ -1,0 +1,25 @@
+{
+  "parent": "iznanka:story/crossing",
+  "display": {
+    "icon": {
+      "id": "iznanka:nerve_shard"
+    },
+    "title": {
+      "translate": "advancement.iznanka.hive_awake.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.hive_awake.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "iznanka:story/hive_awake"
+  }
+}

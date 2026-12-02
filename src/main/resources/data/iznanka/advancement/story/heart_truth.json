@@ -1,0 +1,25 @@
+{
+  "parent": "iznanka:story/memory",
+  "display": {
+    "icon": {
+      "id": "iznanka:heart_relic"
+    },
+    "title": {
+      "translate": "advancement.iznanka.heart_truth.title"
+    },
+    "description": {
+      "translate": "advancement.iznanka.heart_truth.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "progress": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "iznanka:story/heart_truth"
+  }
+}

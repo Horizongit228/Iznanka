@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "iznanka:block/echo_obelisk"
+    },
+    "facing=down": {
+      "model": "iznanka:block/echo_obelisk",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "iznanka:block/echo_obelisk",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "iznanka:block/echo_obelisk",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "iznanka:block/echo_obelisk",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "iznanka:block/echo_obelisk",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

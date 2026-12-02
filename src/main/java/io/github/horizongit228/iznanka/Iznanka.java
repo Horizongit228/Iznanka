@@ -398,6 +398,8 @@ public final class Iznanka implements ModInitializer {
         VecnaSounds.register();
         FabricDefaultAttributeRegistry.register(VECNA, VecnaEntity.attributes());
         LivingEnvironment.register();
+        HiveZones.register();
+        HiveSurvival.register();
         RuinsLore.register();
         RiftTransition.register();
         NetherIgnitionScene.register();
@@ -515,6 +517,7 @@ public final class Iznanka implements ModInitializer {
         if (boss == null) return false;
         boss.refreshPositionAndAngles(pos.getX()+0.5,pos.getY(),pos.getZ()+0.5,player.getYaw()+180,0);
         if (!world.isSpaceEmpty(boss) || !world.spawnEntity(boss)) return false;
+        boss.setHealth(boss.getMaxHealth());
         boss.setPersistent();
         boss.setTarget(player);
         if (!player.isCreative()) stack.decrement(1);

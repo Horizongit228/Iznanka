@@ -71,6 +71,13 @@ public final class VecnaEntity extends ZombieEntity {
             world.spawnParticles(ParticleTypes.CRIMSON_SPORE,getX(),getY()+1,getZ(),80,1.2,1.4,1.2,0.04);
             for(var player:world.getPlayers())if(squaredDistanceTo(player)<32*32)player.sendMessage(Text.translatable("story.iznanka.vecna_phase_"+current),true);
         }
+        if(combatPhase>=2&&age%100==0&&!isCasting()&&getTarget() instanceof ServerPlayerEntity target&&squaredDistanceTo(target)<24*24){
+            world.playSound(null,getBlockPos(),VecnaSounds.IMPACT,SoundCategory.HOSTILE,0.55f,0.7f);
+            world.spawnParticles(ParticleTypes.CRIMSON_SPORE,getX(),getY()+0.4,getZ(),65,2.4,0.2,2.4,0.03);
+            for(var p:world.getPlayers())if(!p.isCreative()&&!p.isSpectator()&&squaredDistanceTo(p)<16&&canSee(p)){
+                var push=p.getPos().subtract(getPos()).normalize().multiply(0.5);p.addVelocity(push.x,0.19,push.z);p.velocityModified=true;
+            }
+        }
         if(age%10==0)world.spawnParticles(ParticleTypes.CRIMSON_SPORE,getX(),getY()+1.4,getZ(),6,0.45,0.75,0.45,0.012);
         if (warning > 0) {
             var victim=world.getPlayerByUuid(cursed);

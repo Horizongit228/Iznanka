@@ -2153,5 +2153,117 @@
     "low": "2c0d19",
     "high": "b54863",
     "frames": 6
+  },
+  {
+    "id": "nerve_junction",
+    "style": "vein",
+    "low": "21080f",
+    "high": "a62643",
+    "frames": 8
+  },
+  {
+    "id": "hive_heart",
+    "style": "core",
+    "low": "27070d",
+    "high": "f34454",
+    "frames": 10
+  },
+  {
+    "id": "echo_obelisk",
+    "style": "layer",
+    "low": "21151c",
+    "high": "947075",
+    "frames": 1
+  },
+  {
+    "id": "root_barricade",
+    "style": "bark",
+    "low": "20080e",
+    "high": "9f3343",
+    "frames": 1
+  },
+  {
+    "id": "hive_cyst",
+    "style": "cell",
+    "low": "310a15",
+    "high": "b42d4a",
+    "frames": 8
+  },
+  {
+    "id": "hanging_root_net",
+    "style": "vein",
+    "low": "210a10",
+    "high": "8d3748",
+    "frames": 6
+  },
+  {
+    "id": "spore_chimney",
+    "style": "spore",
+    "low": "2c101a",
+    "high": "b55b70",
+    "frames": 8
+  },
+  {
+    "id": "bone_fragments",
+    "style": "layer",
+    "low": "292027",
+    "high": "a28d83",
+    "frames": 1
+  },
+  {
+    "id": "veined_stalactite",
+    "style": "bark",
+    "low": "200a10",
+    "high": "a53647",
+    "frames": 1
+  },
+  {
+    "id": "spore_anemone",
+    "style": "spore",
+    "low": "31101e",
+    "high": "cc5c74",
+    "frames": 8
+  },
+  {
+    "id": "watching_mask",
+    "style": "core",
+    "low": "251018",
+    "high": "b93a4c",
+    "frames": 8
+  },
+  {
+    "id": "nerve_bridge",
+    "style": "vein",
+    "low": "210910",
+    "high": "a42e48",
+    "frames": 8
+  },
+  {
+    "id": "hive_shell_arch",
+    "style": "cell",
+    "low": "2b0d17",
+    "high": "894052",
+    "frames": 1
+  },
+  {
+    "id": "black_spore_mat",
+    "style": "spore",
+    "low": "190b14",
+    "high": "78324b",
+    "frames": 6
+  },
+  {
+    "id": "vein_blossom",
+    "style": "core",
+    "low": "2a0a13",
+    "high": "dc344e",
+    "frames": 8
+  },
+  {
+    "id": "calcified_cocoon",
+    "style": "layer",
+    "low": "272027",
+    "high": "9a716e",
+    "frames": 1
   }
 ]

@@ -105,7 +105,8 @@ public final class RuinedStructures {
         }
         if(needsCache&&!madeCache[0])for(BlockPos p:spaces)if(cache(world,p,family,rng)){madeCache[0]=true;break;}
         int growths=0;
-        for(BlockPos p:spaces){if(growths>=64)break;if(decorate(world,p,rng))growths++;}
+        int limit=HiveZones.region(new BlockPos(pos.getStartX(),0,pos.getStartZ()))==2?76:48;
+        for(BlockPos p:spaces){if(growths>=limit)break;if(decorate(world,p,rng))growths++;}
         return budget-attempts;
     }
     public static void tick(ServerWorld world){

@@ -34,9 +34,9 @@ final class GrowthGeometry {
                     case UP -> Block.createCuboidShape(x,y,z,X,Y,Z);
                     case DOWN -> Block.createCuboidShape(x,16-Y,16-Z,X,16-y,16-z);
                     case NORTH -> Block.createCuboidShape(x,z,16-Y,X,Z,16-y);
-                    case EAST -> Block.createCuboidShape(y,z,x,Y,Z,X);
+                    case EAST -> Block.createCuboidShape(y,z,16-X,Y,Z,16-x);
                     case SOUTH -> Block.createCuboidShape(16-X,z,y,16-x,Z,Y);
-                    case WEST -> Block.createCuboidShape(16-Y,z,16-X,16-y,Z,16-x);
+                    case WEST -> Block.createCuboidShape(16-Y,z,x,16-y,Z,X);
                 };
                 result=VoxelShapes.union(result,part);
             }

@@ -237,11 +237,29 @@ tasks.register('generateIznankaTextures') {
             writeJson('models/item/'+spec.id+'.json',[parent:'minecraft:item/handheld',textures:[layer0:sprite]])
         }
         println("Generated "+manifest.size()+" building variants, "+madeModels.size()+" model files and "+madeTextures.size()+" mirrored textures")
+        // Crawler uses its own red-black skin, preserving the original spider UV layout.
+        def spiderEntry=vanilla.getEntry('assets/minecraft/textures/entity/spider/spider.png')
+        if(spiderEntry==null)throw new GradleException('Missing spider UV reference')
+        BufferedImage spider
+        vanilla.getInputStream(spiderEntry).withCloseable { spider=ImageIO.read(it) }
+        BufferedImage crawler=new BufferedImage(spider.width,spider.height,BufferedImage.TYPE_INT_ARGB)
+        for(int y=0;y<spider.height;y++)for(int x=0;x<spider.width;x++){
+            int argb=spider.getRGB(x,y),alpha=(argb>>>24)&255
+            int rr=(argb>>>16)&255,gg=(argb>>>8)&255,bb=argb&255
+            double l=rr*0.2126+gg*0.7152+bb*0.0722
+            boolean ridge=Math.abs(Math.sin(x*0.8+Math.sin(y*0.5)*1.8))<0.24
+            int red=(int)Math.min(255,l*0.75+(ridge?45:12))
+            int green=(int)Math.min(255,l*0.25+8)
+            int blue=(int)Math.min(255,l*0.35+10)
+            crawler.setRGB(x,y,(alpha<<24)|(red<<16)|(green<<8)|blue)
+        }
+        File crawlerFile=new File(output.get().asFile,'assets/iznanka/textures/entity/hive_crawler.png')
+        crawlerFile.parentFile.mkdirs();ImageIO.write(crawler,'PNG',crawlerFile)
         } finally { vanilla.close() }
         project.ext.paintVecnaAtlas(output.get().asFile)
         project.ext.paintStoryItems(output.get().asFile)
         if(entries.collect { it.id }.toSet().size()!=entries.size()) throw new GradleException('Duplicate texture ID')
-        if(entries.size()!=246) throw new GradleException('Unexpected number of Iznanka textures')
+        if(entries.size()!=262) throw new GradleException('Unexpected number of Iznanka textures')
     }
 }
 project.sourceSets.main.resources.srcDir(project.files(output).builtBy(project.tasks.named('generateIznankaTextures')))

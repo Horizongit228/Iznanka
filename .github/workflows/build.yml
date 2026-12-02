@@ -69,6 +69,11 @@ jobs:
                   path = 'assets/iznanka/sounds/vecna/'+sound+'.ogg'
                   assert path in names and z.read(path)[:4] == b'OggS', path
               assert 'assets/iznanka/sounds.json' in names
+              for growth in ["nerve_junction","hive_heart","echo_obelisk","root_barricade","hive_cyst","hanging_root_net","spore_chimney","bone_fragments","veined_stalactite","spore_anemone","watching_mask","nerve_bridge","hive_shell_arch","black_spore_mat","vein_blossom","calcified_cocoon"]:
+                  assert 'assets/iznanka/models/block/'+growth+'.json' in names, growth
+                  assert 'assets/iznanka/blockstates/'+growth+'.json' in names, growth
+              assert 'assets/iznanka/textures/entity/hive_crawler.png' in names
+              assert 'data/iznanka/advancement/story/heart_truth.json' in names
               atlas = z.read('assets/iznanka/textures/entity/vecna_reborn.png')
               assert int.from_bytes(atlas[16:20],'big') == 512 and int.from_bytes(atlas[20:24],'big') == 512, 'Vecna atlas resolution'
               assert 'data/iznanka/advancement/story/crossing.json' in names

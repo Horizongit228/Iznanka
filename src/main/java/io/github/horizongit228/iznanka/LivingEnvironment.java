@@ -64,6 +64,22 @@ public final class LivingEnvironment {
     public static Block ROTTING_ROOT_BUNDLE;
     public static Block VEIN_COLUMN;
     public static Block CRIMSON_MOLD;
+    public static Block NERVE_JUNCTION;
+    public static Block HIVE_HEART;
+    public static Block ECHO_OBELISK;
+    public static Block ROOT_BARRICADE;
+    public static Block HIVE_CYST;
+    public static Block HANGING_ROOT_NET;
+    public static Block SPORE_CHIMNEY;
+    public static Block BONE_FRAGMENTS;
+    public static Block VEINED_STALACTITE;
+    public static Block SPORE_ANEMONE;
+    public static Block WATCHING_MASK;
+    public static Block NERVE_BRIDGE;
+    public static Block HIVE_SHELL_ARCH;
+    public static Block BLACK_SPORE_MAT;
+    public static Block VEIN_BLOSSOM;
+    public static Block CALCIFIED_COCOON;
     private LivingEnvironment(){}
     public static void register(){
         CLINGING_VINES=add("clinging_vines",0,4,true);
@@ -100,6 +116,22 @@ public final class LivingEnvironment {
         ROTTING_ROOT_BUNDLE=add("rotting_root_bundle",0,13,true);
         VEIN_COLUMN=add("vein_column",0,16,true);
         CRIMSON_MOLD=add("crimson_mold",0,4,true);
+        NERVE_JUNCTION=add("nerve_junction",3,16,true);
+        HIVE_HEART=add("hive_heart",8,16,true);
+        ECHO_OBELISK=add("echo_obelisk",2,16,false);
+        ROOT_BARRICADE=add("root_barricade",0,16,false);
+        HIVE_CYST=add("hive_cyst",3,16,true);
+        HANGING_ROOT_NET=add("hanging_root_net",0,16,true);
+        SPORE_CHIMNEY=add("spore_chimney",3,16,true);
+        BONE_FRAGMENTS=add("bone_fragments",0,16,false);
+        VEINED_STALACTITE=add("veined_stalactite",0,16,false);
+        SPORE_ANEMONE=add("spore_anemone",3,16,true);
+        WATCHING_MASK=add("watching_mask",2,16,true);
+        NERVE_BRIDGE=add("nerve_bridge",0,16,true);
+        HIVE_SHELL_ARCH=add("hive_shell_arch",0,16,false);
+        BLACK_SPORE_MAT=add("black_spore_mat",0,16,true);
+        VEIN_BLOSSOM=add("vein_blossom",5,16,true);
+        CALCIFIED_COCOON=add("calcified_cocoon",0,16,false);
         ServerChunkEvents.CHUNK_LOAD.register((world,chunk)->{
             if(world.getRegistryKey().equals(Iznanka.UPSIDE_DOWN))
                 PENDING.computeIfAbsent(world,w->new LinkedHashSet<>()).add(chunk.getPos());
@@ -135,7 +167,7 @@ public final class LivingEnvironment {
             if(player.isSpectator())continue;
             long time=world.getTime();
             Random random=world.getRandom();
-            if(time%40==0) strike(world,player,random);
+            if(time%(HiveZones.region(player.getBlockPos())==2?40:80)==0) strike(world,player,random);
             Long next=NEXT_AMBIENT.get(player);
             if(next==null||time>=next){
                 NEXT_AMBIENT.put(player,time+120+random.nextInt(180));
@@ -197,13 +229,13 @@ public final class LivingEnvironment {
     }
     static Block chooseGrowth(Direction out,Random random){
         Block[] options;
-        if(out==Direction.DOWN) options=new Block[]{HANGING_TENDRILS,SPORE_BLOSSOM,ORGANIC_COCOON,CORRUPTED_BELL_VINES,HANGING_SPORE_SACS,VEIN_LANTERN,HIVE_CURTAIN,TENDON_WEB,INFECTED_LAMP,ROTTING_ROOT_BUNDLE};
-        else if(out==Direction.UP) options=new Block[]{HIVE_EGG,HIVE_BULB,RED_ROOT_SPIKE,RIB_CAGE,VEIN_MAT,VEIN_MAT,FLESHY_PILLAR,SPORE_CLUSTER,HIVE_PUSTULE,CLOCK_SHARD_BLOCK,ARTERY_ROOTS,CREEPING_MEMBRANE,FLESH_NEST,BONE_ARCH,SPORE_PILLAR,PULSING_HEART_MASS,VEIN_COLUMN,CRIMSON_MOLD};
-        else options=new Block[]{CLINGING_VINES,CLINGING_VINES,WEBBED_MEMBRANE,VEIN_MAT,WALL_EYES,HIVE_PUSTULE,WATCHER_GROWTH,ARTERY_ROOTS,CREEPING_MEMBRANE,VEIN_LANTERN,WALL_TENDRILS,EYE_CLUSTER,ROTTING_ROOT_BUNDLE,TENDON_WEB,CRIMSON_MOLD};
+        if(out==Direction.DOWN) options=new Block[]{HANGING_TENDRILS,SPORE_BLOSSOM,ORGANIC_COCOON,CORRUPTED_BELL_VINES,HANGING_SPORE_SACS,VEIN_LANTERN,HIVE_CURTAIN,TENDON_WEB,INFECTED_LAMP,ROTTING_ROOT_BUNDLE,HANGING_ROOT_NET,VEINED_STALACTITE,CALCIFIED_COCOON};
+        else if(out==Direction.UP) options=new Block[]{HIVE_EGG,HIVE_BULB,RED_ROOT_SPIKE,RIB_CAGE,VEIN_MAT,VEIN_MAT,FLESHY_PILLAR,SPORE_CLUSTER,HIVE_PUSTULE,CLOCK_SHARD_BLOCK,ARTERY_ROOTS,CREEPING_MEMBRANE,FLESH_NEST,BONE_ARCH,SPORE_PILLAR,PULSING_HEART_MASS,VEIN_COLUMN,CRIMSON_MOLD,NERVE_JUNCTION,ECHO_OBELISK,ROOT_BARRICADE,HIVE_CYST,SPORE_CHIMNEY,BONE_FRAGMENTS,SPORE_ANEMONE,HIVE_SHELL_ARCH,BLACK_SPORE_MAT,VEIN_BLOSSOM};
+        else options=new Block[]{CLINGING_VINES,CLINGING_VINES,WEBBED_MEMBRANE,VEIN_MAT,WALL_EYES,HIVE_PUSTULE,WATCHER_GROWTH,ARTERY_ROOTS,CREEPING_MEMBRANE,VEIN_LANTERN,WALL_TENDRILS,EYE_CLUSTER,ROTTING_ROOT_BUNDLE,TENDON_WEB,CRIMSON_MOLD,WATCHING_MASK,NERVE_BRIDGE,HIVE_CYST,NERVE_JUNCTION,VEIN_BLOSSOM};
         return options[random.nextInt(options.length)];
     }
     // A red branching particle bolt, not a destructive vanilla lightning entity.
-    private static void strike(ServerWorld world,ServerPlayerEntity player,Random random){
+    static void strike(ServerWorld world,ServerPlayerEntity player,Random random){
         double x=player.getX()+random.nextInt(43)-21,z=player.getZ()+random.nextInt(43)-21;
         double y=Math.min(world.getTopY()-2,player.getY()+29);
         

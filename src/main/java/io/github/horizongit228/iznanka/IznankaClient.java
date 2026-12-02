@@ -26,6 +26,8 @@ public final class IznankaClient implements ClientModInitializer {
         LivingEnvironment.GROWTHS.forEach(b -> BlockRenderLayerMap.INSTANCE.putBlock(b,RenderLayer.getCutout()));
         MirrorFluidVisuals.register();
         RiftTransitionHud.register();
+        HiveStatusHud.register();
+        EntityRendererRegistry.register(HiveSurvival.CRAWLER,HiveCrawlerRenderer::new);
         EntityModelLayerRegistry.registerModelLayer(VecnaModel.LAYER, VecnaModel::modelData);
         EntityRendererRegistry.register(Iznanka.VECNA, VecnaRenderer::new);
     }

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_pane"
+    },
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:white_wool"
+    },
+    {
+      "item": "iznanka:nerve_shard"
+    }
+  ],
+  "result": {
+    "id": "iznanka:spore_filter",
+    "count": 1
+  }
+}

@@ -12,11 +12,16 @@ public final class LivingAtmosphere {
     public static Vec3d fogColor(){
         var world=MinecraftClient.getInstance().world;
         double t=world==null?0:world.getTime()*0.012;
-        return new Vec3d(0.19+0.035*Math.sin(t)+pulse(),0.009,0.022+0.004*Math.sin(t));
+        var player=MinecraftClient.getInstance().player;
+        int zone=player==null?0:HiveZones.region(player.getBlockPos());
+        double red=zone==2?0.25:zone==1?0.17:0.11;
+        return new Vec3d(red+0.025*Math.sin(t)+pulse(),zone==1?0.018:0.008,zone==1?0.04:0.022);
     }
     public static float fogDistance(){
         var world=MinecraftClient.getInstance().world;
         double t=world==null?0:world.getTime()*0.009;
-        return (float)(46+16*Math.sin(t));
+        var player=MinecraftClient.getInstance().player;
+        int zone=player==null?0:HiveZones.region(player.getBlockPos());
+        return (float)((zone==2?32:zone==1?48:64)+10*Math.sin(t));
     }
 }
