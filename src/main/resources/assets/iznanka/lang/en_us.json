@@ -1,0 +1,17 @@
+{
+  "item.iznanka.rift_key": "Rift Key",
+  "item.iznanka.vecna_spawn_egg": "Vecna Spawn Egg",
+  "entity.iznanka.vecna": "Vecna",
+  "message.iznanka.wrong_dimension": "The rift only works in the Overworld and the Upside Down.",
+  "message.iznanka.no_safe_exit": "No safe exit on the other side.",
+  "message.iznanka.enter": "You entered the Upside Down.",
+  "message.iznanka.exit": "You returned.",
+  "message.iznanka.curse": "You hear the chime of a clock…",
+  "block.iznanka.dead_grass": "Dead Grass",
+  "block.iznanka.infected_dirt": "Infected Dirt",
+  "block.iznanka.infected_stone": "Infected Stone",
+  "block.iznanka.infected_deepslate": "Infected Deepslate",
+  "block.iznanka.dead_log": "Dead Log",
+  "block.iznanka.dead_leaves": "Dead Leaves",
+  "block.iznanka.rotten_planks": "Rotten Planks"
+}

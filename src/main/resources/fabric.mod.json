@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "iznanka",
+  "version": "${version}",
+  "name": "Iznanka",
+  "description": "A corrupted mirror of the Overworld.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.horizongit228.iznanka.Iznanka"
+    ],
+    "client": [
+      "io.github.horizongit228.iznanka.IznankaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

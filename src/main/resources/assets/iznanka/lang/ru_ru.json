@@ -1,0 +1,17 @@
+{
+  "item.iznanka.rift_key": "Ключ разлома",
+  "item.iznanka.vecna_spawn_egg": "Яйцо призыва Векны",
+  "entity.iznanka.vecna": "Векна",
+  "message.iznanka.wrong_dimension": "Разлом работает только в обычном мире и Изнанке.",
+  "message.iznanka.no_safe_exit": "По ту сторону нет безопасного выхода.",
+  "message.iznanka.enter": "Ты в Изнанке.",
+  "message.iznanka.exit": "Ты вернулся.",
+  "message.iznanka.curse": "Ты слышишь бой часов…",
+  "block.iznanka.dead_grass": "Мёртвая трава",
+  "block.iznanka.infected_dirt": "Заражённая земля",
+  "block.iznanka.infected_stone": "Заражённый камень",
+  "block.iznanka.infected_deepslate": "Заражённый глубинный сланец",
+  "block.iznanka.dead_log": "Мёртвое бревно",
+  "block.iznanka.dead_leaves": "Мёртвая листва",
+  "block.iznanka.rotten_planks": "Гнилые доски"
+}
