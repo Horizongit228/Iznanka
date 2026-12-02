@@ -22,9 +22,9 @@
         "north": {
           "texture": "#membrane",
           "uv": [
-            0,
-            0,
             16,
+            0,
+            0,
             16
           ]
         },

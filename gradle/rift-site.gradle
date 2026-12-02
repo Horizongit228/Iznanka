@@ -9,20 +9,27 @@ ext.paintRiftSite = { File root ->
         double t=f*2.0*Math.PI/frames
         for(int y=0;y<cell*4;y++)for(int x=0;x<cell*3;x++){
             double nx=(x-47.5)/47.5,ny=(y-63.5)/63.5
-            double edge=Math.pow(Math.abs(nx),2.6)+Math.pow(Math.abs(ny),3.2)
-            double wobble=0.07*Math.sin(ny*12+t)+0.04*Math.sin(nx*19-t)
+            double edge=Math.pow(Math.abs(nx+0.045*Math.sin(ny*9)),4.0)+Math.pow(Math.abs(ny),4.8)
+            double wobble=0.035*Math.sin(ny*12+t)+0.025*Math.sin(nx*19-t)
             double dist=1-edge+wobble
             int rr,gg,bb
             if(dist<0.03){rr=37;gg=10;bb=16}
             else {
-                double wave=Math.sin(ny*19+nx*8+Math.sin(nx*13-t)*2.1+t)
-                double ridge=Math.abs(Math.sin(nx*24+Math.sin(ny*14+t)*2.2+t))
-                double pulse=(Math.sin(t+ny*5)*0.5+0.5)
-                double crack=Math.abs(nx+0.12*Math.sin(ny*10+t*0.8))
-                if(dist<0.20){rr=(int)(65+35*wave+45*pulse);gg=13;bb=23}
-                else if(ridge<0.14||crack<0.025){rr=(int)(170+55*pulse);gg=(int)(32+23*pulse);bb=(int)(47+25*pulse)}
-                else {rr=(int)(70+36*wave+42*pulse+Math.min(1,dist)*25);gg=(int)(10+5*pulse);bb=(int)(22+11*pulse)}
-                if(ridge>0.14&&ridge<0.28){rr-=27;gg-=4;bb-=6}
+                // Evaluate the membrane in global coordinates, never repeat a pattern per tile.
+                double spine=0.11*Math.sin(ny*5.2+t*0.0)+0.045*Math.sin(ny*16.0)
+                double crack=Math.abs(nx-spine+0.018*Math.sin(t+ny*8))
+                double mesh=Math.min(Math.abs(Math.sin(nx*13.0+ny*7.0+Math.sin(ny*9.0)*1.5+0.25*Math.sin(t))),
+                    Math.abs(Math.sin(nx*9.0-ny*11.0+Math.sin(nx*8.0+ny*3.0)*1.2+0.22*Math.cos(t))))
+                double flesh=Math.sin(nx*8.7+Math.sin(ny*5.0)*2.6)*Math.sin(ny*9.7+Math.sin(nx*6.0)*1.3)
+                double pulse=0.5+0.5*Math.sin(t-ny*4.5)
+                double halo=Math.exp(-crack*6.0)
+                double grain=Math.sin(x*2.39+y*1.83)*Math.cos(y*2.13-x*0.31)*5.0
+                rr=(int)(57+28*flesh+31*pulse+72*halo+grain);gg=(int)(9+7*pulse+9*halo);bb=(int)(17+8*pulse+12*halo)
+                if(mesh<0.16){rr-=27;gg-=5;bb-=7}
+                else if(mesh<0.32){rr+=21;gg+=3;bb+=5}
+                if(crack<0.025){rr=(int)(210+35*pulse);gg=(int)(55+22*pulse);bb=(int)(62+20*pulse)}
+                if(dist<0.14){rr=(int)(38+rr*0.37);gg=10;bb=17}
+
             }
             int pixel=Integer.MIN_VALUE|0x7f000000|(Math.max(0,Math.min(255,rr))<<16)|(Math.max(0,Math.min(255,gg))<<8)|Math.max(0,Math.min(255,bb))
             int tile=(3-y.intdiv(cell))*3+x.intdiv(cell)

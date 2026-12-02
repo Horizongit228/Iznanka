@@ -41,6 +41,9 @@ public final class VecnaEntity extends ZombieEntity {
     private int combatPhase = 1;
     private UUID cursed;
     public VecnaEntity(EntityType<? extends ZombieEntity> type, World world) { super(type,world); }
+    // Zombie inheritance must never create a child-sized boss, even via spawn eggs or IsBaby NBT.
+    @Override public boolean isBaby(){return false;}
+    @Override public void setBaby(boolean baby){super.setBaby(false);}
     public static DefaultAttributeContainer.Builder attributes() {
         return ZombieEntity.createZombieAttributes()
                 .add(EntityAttributes.GENERIC_MAX_HEALTH, 220)
@@ -59,6 +62,7 @@ public final class VecnaEntity extends ZombieEntity {
     @Override public void onStoppedTrackingBy(ServerPlayerEntity player) { super.onStoppedTrackingBy(player); bar.removePlayer(player); }
 
     @Override public void tick() {
+        if(!getWorld().isClient&&super.isBaby())setBaby(false);
         super.tick();
         if (!(getWorld() instanceof ServerWorld world)) return;
         if (isApparition()) { if(age>=100) discard(); return; }

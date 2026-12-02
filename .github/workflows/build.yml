@@ -94,6 +94,9 @@ jobs:
                   assert path in names and path+'.mcmeta' in names
                   png = z.read(path)
                   assert int.from_bytes(png[16:20],'big') == 32 and int.from_bytes(png[20:24],'big') == 1024
+                  model = json.loads(z.read(f'assets/iznanka/models/block/rift_membrane_{tile}.json'))
+                  assert model['elements'][0]['faces']['north']['uv'] == [16,0,0,16]
+                  assert model['elements'][0]['faces']['south']['uv'] == [0,0,16,16]
               assert 'data/iznanka/recipe/surface_rift.json' not in names
               for mob in ['demogorgon','demodog','demobat']:
                   tex = 'assets/iznanka/textures/entity/'+mob+'.png'
